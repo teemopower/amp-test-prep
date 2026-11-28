@@ -137,5 +137,12 @@ workflows:
               sys.exit(1)
           print('OK: package com.adaptationapps.amprep, BILLING permission present')
           EOF
+
+      - name: Build release APK (for installing on a test phone)
+        # Same signing config as the AAB. Not for Play upload — the AAB is.
+        script: |
+          cd android
+          ./gradlew :app:assembleRelease --no-daemon
     artifacts:
       - android/app/build/outputs/bundle/release/app-release.aab
+      - android/app/build/outputs/apk/release/app-release.apk

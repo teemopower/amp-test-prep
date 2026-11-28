@@ -7,7 +7,7 @@
  * Reads content/{general,airframe,powerplant}.json (plus any extra tests
  * listed in --tests: [{ id, label, examQuestions, examMinutes, passMark,
  * file: "path/to/questions.json" }]) and writes <out-dir>/manifest.json and
- * one <id>.json per test. Copy <out-dir> to docs/amp-test-prep/content/ in
+ * one <id>.json per test. Copy <out-dir> to amp-test-prep/content/ (repo root) in
  * the teemopower.github.io repo and push; installed apps pick it up on next
  * launch. The manifest version is one higher than the published one (read
  * from <out-dir>/manifest.json if present) and the bundled one.

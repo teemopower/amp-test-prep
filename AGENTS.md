@@ -106,7 +106,7 @@ file per test. Rules for publishers:
   8 MB per file. A new test gets Study areas and a mock exam automatically.
 - Build the files with `node scripts/build-remote-content.mjs <out-dir> [--tests tests.json]`
   (validates, refuses reorders, bumps the version), then copy them to
-  `docs/amp-test-prep/content/` in the teemopower.github.io repo.
+  `amp-test-prep/content/` (repo root) in the teemopower.github.io repo.
 - The download is cached on device (expo-file-system) and loads offline.
   Users can also tap Progress → "Check for new questions". Skipped on web.
 

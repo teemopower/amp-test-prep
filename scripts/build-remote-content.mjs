@@ -64,6 +64,7 @@ const version = Math.max(bundledVersion, previous?.version ?? 0) + 1;
 mkdirSync(out, { recursive: true });
 let failed = false;
 const manifestTests = [];
+const pending = [];
 for (const t of tests) {
   if (!ID.test(t.id)) throw new Error(`bad test id "${t.id}"`);
   for (const k of ['examQuestions', 'examMinutes']) if (!Number.isInteger(t[k]) || t[k] < 1) throw new Error(`${t.id}: ${k}`);
@@ -91,7 +92,7 @@ for (const t of tests) {
   }
   const json = JSON.stringify(questions);
   if (json.length > 8_000_000) throw new Error(`${name} is over 8 MB`);
-  if (!failed) writeFileSync(prevFile, json);
+  pending.push([prevFile, json]);
   manifestTests.push({ id: t.id, label: t.label, examQuestions: t.examQuestions, examMinutes: t.examMinutes, passMark: t.passMark, file: name });
   console.log(`${t.id}: ${questions.length} questions`);
 }
@@ -99,5 +100,6 @@ if (failed) {
   console.error('\nNothing written. Fix the problems above and run again.');
   process.exit(1);
 }
+for (const [file, json] of pending) writeFileSync(file, json);
 writeFileSync(join(out, 'manifest.json'), JSON.stringify({ schema: 1, version, tests: manifestTests }, null, 2) + '\n');
 console.log(`\nWrote manifest v${version} to ${out}`);

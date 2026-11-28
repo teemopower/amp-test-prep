@@ -40,6 +40,24 @@ export type RestoreResult =
   | { ok: true; isPro: boolean }
   | { ok: false; reason: 'unconfigured' | 'error'; message?: string };
 
+/** FNV-1a of the normalized review code (letters and digits, upper case). Kept as a hash: the repo is public. */
+const REVIEW_CODE_HASH = 0xea63296f;
+
+function fnv1a(text: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i += 1) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h >>> 0;
+}
+
+/** True when `input` is the Play review code. Spaces, dashes and case are ignored. */
+export function isReviewCode(input: string): boolean {
+  const normalized = input.toUpperCase().replace(/[^A-Z0-9]/g, '');
+  return normalized.length > 0 && fnv1a(normalized) === REVIEW_CODE_HASH;
+}
+
 export const UNCONFIGURED_MESSAGE =
   'Payments are not set up yet — the RevenueCat project and the Play product still need to be created.';
 

@@ -74,6 +74,8 @@ interface AppState {
   examInProgress: ExamInProgress | null;
   /** Mirrors the RevenueCat entitlement (see payments.ts); RevenueCat stays the source of truth. */
   isPro: boolean;
+  /** Full Access unlocked with the review code (Play reviewers can't make purchases). */
+  codeUnlocked: boolean;
 
   recordAnswer: (questionId: string, correct: boolean) => void;
   toggleFlag: (questionId: string) => void;
@@ -82,6 +84,7 @@ interface AppState {
   setExam: (exam: ExamInProgress | null) => void;
   patchExam: (patch: Partial<ExamInProgress>) => void;
   setPro: (isPro: boolean) => void;
+  unlockWithCode: () => void;
   resetProgress: () => void;
 }
 
@@ -118,6 +121,7 @@ export const useAppStore = create<AppState>()(
       lastSession: null,
       examInProgress: null,
       isPro: false,
+      codeUnlocked: false,
 
       recordAnswer: (questionId, correct) => {
         const now = new Date();
@@ -172,7 +176,9 @@ export const useAppStore = create<AppState>()(
         const exam = get().examInProgress;
         if (exam) set({ examInProgress: { ...exam, ...patch } });
       },
-      setPro: (isPro) => set({ isPro }),
+      // A store refresh must not take away a code unlock.
+      setPro: (isPro) => set({ isPro: isPro || get().codeUnlocked }),
+      unlockWithCode: () => set({ codeUnlocked: true, isPro: true }),
       resetProgress: () => set({ progress: {}, mistakes: {}, dailyLog: {}, lastSession: null }),
     }),
     {
@@ -188,6 +194,7 @@ export const useAppStore = create<AppState>()(
         lastSession: state.lastSession,
         examInProgress: state.examInProgress,
         isPro: state.isPro,
+        codeUnlocked: state.codeUnlocked,
       }),
       // v1 stored settings as { theme, timedMode }: keep the theme, fill the new fields.
       migrate: (persisted) => persisted as AppState,

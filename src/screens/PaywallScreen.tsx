@@ -4,13 +4,13 @@
  * when RevenueCat is not configured yet (see src/payments.ts).
  */
 import { useState } from 'react';
-import { Text, View } from 'react-native';
+import { Pressable, Text, TextInput, View } from 'react-native';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import { FREE_QUESTIONS_PER_TEST } from '../content/types';
 import { useContent } from '../content/loader';
-import { FULL_ACCESS_PRICE, purchaseFullAccess, restorePurchases, UNCONFIGURED_MESSAGE } from '../payments';
+import { FULL_ACCESS_PRICE, isReviewCode, purchaseFullAccess, restorePurchases, UNCONFIGURED_MESSAGE } from '../payments';
 import { useAppStore } from '../store';
-import { fonts, spacing } from '../theme';
+import { fonts, radius, spacing } from '../theme';
 import { Button, Card, Icon, IconButton, Screen, useTheme } from '../components/ui';
 import type { RootStackParamList } from '../navigation/AppNavigator';
 
@@ -37,6 +37,19 @@ export default function PaywallScreen() {
   const isPro = useAppStore((s) => s.isPro);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
+  const [codeOpen, setCodeOpen] = useState(false);
+  const [code, setCode] = useState('');
+  const unlockWithCode = useAppStore((s) => s.unlockWithCode);
+
+  const applyCode = () => {
+    if (isReviewCode(code)) {
+      unlockWithCode();
+      setCodeOpen(false);
+      setMessage('Code accepted. Full Access is unlocked on this device.');
+    } else {
+      setMessage("That code isn't valid.");
+    }
+  };
   const total = content.questions.length;
   const testNames = content.tests.map((t) => t.label).join(', ');
 
@@ -96,6 +109,37 @@ export default function PaywallScreen() {
             <Text style={{ fontFamily: fonts.ui, fontSize: 14, lineHeight: 21, color: theme.muted, textAlign: 'center' }}>
               Free: the first {FREE_QUESTIONS_PER_TEST} questions of every test.
             </Text>
+            {codeOpen ? (
+              <View style={{ flexDirection: 'row', gap: 8 }}>
+                <TextInput
+                  value={code}
+                  onChangeText={setCode}
+                  placeholder="Enter code"
+                  placeholderTextColor={theme.muted}
+                  autoCapitalize="characters"
+                  autoCorrect={false}
+                  onSubmitEditing={applyCode}
+                  accessibilityLabel="Access code"
+                  style={{
+                    flex: 1,
+                    minHeight: 48,
+                    borderRadius: radius.lg,
+                    borderWidth: 1,
+                    borderColor: theme.border,
+                    backgroundColor: theme.surface,
+                    paddingHorizontal: 14,
+                    fontFamily: fonts.uiSemi,
+                    fontSize: 16,
+                    color: theme.text,
+                  }}
+                />
+                <Button label="Apply" variant="secondary" onPress={applyCode} disabled={!code.trim()} />
+              </View>
+            ) : (
+              <Pressable accessibilityRole="button" onPress={() => setCodeOpen(true)} hitSlop={12} style={{ alignSelf: 'center', minHeight: 32, justifyContent: 'center' }}>
+                <Text style={{ fontFamily: fonts.uiBold, fontSize: 14, color: theme.muted }}>Have a code?</Text>
+              </Pressable>
+            )}
           </>
         )}
         {message ? (

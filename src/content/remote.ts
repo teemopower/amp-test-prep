@@ -46,12 +46,18 @@ function cacheFile(): File | null {
   return new File(dir, 'remote-bank.json');
 }
 
+class HttpError extends Error {
+  constructor(readonly status: number) {
+    super(`HTTP ${status}`);
+  }
+}
+
 async function fetchText(url: string): Promise<string> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
     const res = await fetch(url, { signal: controller.signal, headers: { 'Cache-Control': 'no-cache' } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.ok) throw new HttpError(res.status);
     const text = await res.text();
     if (text.length > MAX_FILE_CHARS) throw new Error('file too large');
     return text;
@@ -95,7 +101,15 @@ export async function checkForContentUpdate(): Promise<UpdateResult> {
   const current = loadContent();
   try {
     if (Platform.OS === 'web') return { updated: false, version: current.version };
-    const manifest: unknown = JSON.parse(await fetchText(MANIFEST_URL));
+    let manifestText: string;
+    try {
+      manifestText = await fetchText(MANIFEST_URL);
+    } catch (error) {
+      // No manifest published yet: nothing to download, the bundled questions are current.
+      if (error instanceof HttpError && error.status === 404) return { updated: false, version: current.version };
+      throw error;
+    }
+    const manifest: unknown = JSON.parse(manifestText);
     if (typeof manifest !== 'object' || manifest === null) throw new Error('manifest is not an object');
     const m = manifest as Record<string, unknown>;
     if (m.schema !== 1 || typeof m.version !== 'number' || !Array.isArray(m.tests)) {
@@ -134,10 +148,15 @@ export async function checkForContentUpdate(): Promise<UpdateResult> {
     const after = loadContent().counts.total;
     return { updated: true, version: m.version, added: Math.max(0, after - before), errors };
   } catch (error) {
+    // Keep the technical reason in the log; show people something they can act on.
+    console.warn('[content] update check failed:', error);
+    const offline = error instanceof TypeError || (error instanceof Error && error.name === 'AbortError');
     return {
       updated: false,
       version: current.version,
-      message: error instanceof Error ? error.message : 'update failed',
+      message: offline
+        ? "Couldn't reach the question server. Check your connection and try again."
+        : "Couldn't check for new questions right now. Please try again later.",
     };
   }
 }

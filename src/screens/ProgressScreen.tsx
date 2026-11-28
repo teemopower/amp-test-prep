@@ -131,6 +131,12 @@ export default function ProgressScreen() {
             subtitle={due ? `${due} due today` : 'Nothing due today'}
             onPress={() => navigation.navigate('Session', { spec: { kind: 'review' } })}
           />
+          <Row
+            icon="study"
+            title="Practice all mistakes now"
+            subtitle={Object.keys(mistakes).length ? `${Object.keys(mistakes).length} saved, due or not` : 'None saved'}
+            onPress={() => navigation.navigate('Session', { spec: { kind: 'allMistakes' } })}
+          />
           <Row icon="flag" title="Flagged questions" subtitle={flaggedIds.length ? `${flaggedIds.length} saved` : 'None yet'} onPress={() => navigation.navigate('Flagged')} />
         </View>
 

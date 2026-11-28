@@ -37,6 +37,7 @@ export default function SessionScreen() {
   const [done, setDone] = useState(false);
 
   const total = session.questions.length;
+  const savedCount = useAppStore((s) => Object.keys(s.mistakes).length);
   const current = session.questions[index];
   const close = () => navigation.goBack();
 
@@ -48,6 +49,12 @@ export default function SessionScreen() {
         footer={
           <View style={{ paddingHorizontal: spacing.md, gap: 8 }}>
             {locked ? <Button label={`Unlock ${session.lockedCount} more questions`} onPress={() => navigation.replace('Paywall', { reason: session.title })} /> : null}
+            {empty && params.spec.kind === 'review' && savedCount > 0 ? (
+              <Button
+                label={`Practice all ${savedCount} saved mistakes now`}
+                onPress={() => navigation.replace('Session', { spec: { kind: 'allMistakes', test: params.spec.kind === 'review' ? params.spec.test : undefined } })}
+              />
+            ) : null}
             <Button label="Done" variant={locked ? 'ghost' : 'ink'} onPress={close} />
           </View>
         }

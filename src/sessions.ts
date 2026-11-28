@@ -20,6 +20,7 @@ import { dueMistakes, type MistakeEntry, type QuestionProgress } from './store';
 export type SessionSpec =
   | { kind: 'area'; test: TestId; area: string }
   | { kind: 'review'; test?: TestId }
+  | { kind: 'allMistakes'; test?: TestId }
   | { kind: 'quick'; test: TestId }
   | { kind: 'ids'; test: TestId; ids: string[]; title: string };
 
@@ -58,6 +59,17 @@ export function buildSession(
       .filter((q): q is Question => !!q && (!spec.test || q.test === spec.test));
     const questions = due.filter((q) => playableIds(content, q.test, isPro, FREE_QUESTIONS_PER_TEST).has(q.id));
     return { title: 'Review mistakes', questions, lockedCount: due.length - questions.length };
+  }
+
+  if (spec.kind === 'allMistakes') {
+    // Everything on the review list, due or not (for cramming). Due ones first.
+    const dueSet = new Set(dueMistakes(mistakes));
+    const all = Object.keys(mistakes)
+      .map((id) => questionById(content, id))
+      .filter((q): q is Question => !!q && (!spec.test || q.test === spec.test));
+    const playable = all.filter((q) => playableIds(content, q.test, isPro, FREE_QUESTIONS_PER_TEST).has(q.id));
+    const ordered = [...playable.filter((q) => dueSet.has(q.id)), ...shuffle(playable.filter((q) => !dueSet.has(q.id)))];
+    return { title: 'All mistakes', questions: ordered, lockedCount: all.length - playable.length };
   }
 
   if (spec.kind === 'quick') {

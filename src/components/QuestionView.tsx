@@ -123,7 +123,7 @@ export function Explanation({ question, correct, contentVersion }: { question: Q
     <Card style={{ marginHorizontal: spacing.md, gap: 8 }}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
         <Eyebrow>Why</Eyebrow>
-        {!correct ? <Eyebrow color={theme.danger}>Review again tomorrow</Eyebrow> : null}
+        {!correct ? <Eyebrow color={theme.danger}>Saved to your review list</Eyebrow> : null}
       </View>
       <Text style={{ fontFamily: fonts.read, fontSize: t.explanation, lineHeight: Math.round(t.explanation * 1.6), color: theme.text }}>
         {question.explanation}

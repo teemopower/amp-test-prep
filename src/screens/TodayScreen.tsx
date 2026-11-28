@@ -47,6 +47,7 @@ export default function TodayScreen() {
   const resuming = !!lastSession && lastSession.test === test.id && lastSession.area === area;
 
   const due = dueMistakes(mistakes).filter((id) => questionById(content, id)?.test === test.id);
+  const savedCount = Object.keys(mistakes).filter((id) => questionById(content, id)?.test === test.id).length;
   const now = new Date();
   const doneToday = dailyLog[localDate(now)] ?? 0;
   const streak = streakDays(dailyLog, now);
@@ -143,6 +144,19 @@ export default function TodayScreen() {
             <Text style={[styles.small, { color: theme.muted }]}>mixed weak areas</Text>
           </Pressable>
         </View>
+        {savedCount > 0 ? (
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => open({ kind: 'allMistakes', test: test.id })}
+            hitSlop={8}
+            style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, minHeight: 44, opacity: pressed ? 0.6 : 1 })}
+          >
+            <Text style={{ fontFamily: fonts.uiBold, fontSize: 15, color: theme.accent }}>
+              Practice all {savedCount} saved {savedCount === 1 ? 'mistake' : 'mistakes'} now
+            </Text>
+            <Icon name="chevron" color={theme.accent} size={16} />
+          </Pressable>
+        ) : null}
 
         <Card style={{ gap: 8 }}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>

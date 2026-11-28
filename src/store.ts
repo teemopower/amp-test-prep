@@ -140,7 +140,9 @@ export const useAppStore = create<AppState>()(
             nextReview: localDate(addDays(now, REVIEW_INTERVALS[0])),
             streak: 0,
           };
-        } else if (mistakes[questionId]) {
+        } else if (mistakes[questionId] && mistakes[questionId].nextReview <= localDate(now)) {
+          // Only a review on or after its due date moves it along; an early right answer
+          // (e.g. cramming with "Practice all mistakes") leaves the schedule as it was.
           const entry = mistakes[questionId];
           const nextStreak = entry.streak + 1;
           if (nextStreak >= REVIEW_INTERVALS.length) {

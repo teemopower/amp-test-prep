@@ -1,0 +1,227 @@
+[
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Transport aircraft have water and waste systems on board: water lines carry water from the potable tanks to the lavatories and galleys, and waste water tanks collect the gray water from the galleys and lavatories.",
+    "id": "AMA-IIO-001",
+    "options": [
+      "Water is used only for the engines",
+      "Potable water is carried to the lavatories and galleys, and gray water from them is collected in waste water tanks",
+      "Waste water is dumped directly overboard in flight"
+    ],
+    "stem": "What are the two main parts of an aircraft water and waste system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Potable water lines carry water from the potable tanks to the lavatories and galleys for drinking, washing, and food service. Potable water must be kept clean and free of contamination.",
+    "id": "AMA-IIO-002",
+    "options": [
+      "To carry drinking water from the potable tanks to the lavatories and galleys",
+      "To carry waste water away from the cabin",
+      "To supply water to the engines"
+    ],
+    "stem": "What is the function of the potable water lines?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Gray water is the waste water from galleys and lavatories (sinks), collected in waste water tanks. It is distinct from toilet waste, which is held in a separate waste tank and serviced on the ground.",
+    "id": "AMA-IIO-003",
+    "options": [
+      "Waste water from the galleys and lavatories, collected in waste water tanks",
+      "Drinking water from the potable tanks",
+      "Water used to wash the outside of the aircraft"
+    ],
+    "stem": "What is gray water on an aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Electrical heaters \u2014 heater blankets, inline heaters, and heater boots \u2014 are used to prevent ice from forming in the water lines of transport aircraft. Thermostats in the water lines supply temperature data to a control unit that turns the heaters on and off.",
+    "id": "AMA-IIO-004",
+    "options": [
+      "Electrical heaters such as heater blankets, inline heaters, and heater boots, controlled by thermostats",
+      "Hot bleed air blown through the water tanks",
+      "Antifreeze added to the potable water"
+    ],
+    "stem": "How are aircraft water lines protected from freezing?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "When the temperature falls below freezing, the electrical heaters turn on and stay on until the temperature reaches a safe temperature. In the water supply line system, heaters turn on below about 45 \u00b0F and off above about 60 \u00b0F.",
+    "id": "AMA-IIO-005",
+    "options": [
+      "The heaters run only on the ground",
+      "The heaters turn on when the temperature falls below freezing and stay on until a safe temperature is reached",
+      "The heaters turn on only above 60 \u00b0F"
+    ],
+    "stem": "When do water line heaters operate?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Heater blankets are used on waste water tanks, and heater blankets are also fitted to the waste tank drain lines and drain masts, so the waste system can be drained on the ground even in cold weather.",
+    "id": "AMA-IIO-006",
+    "options": [
+      "No heaters are used on the waste system",
+      "Hot water is circulated through the waste tanks",
+      "Heater blankets on the waste tanks, drain lines, and drain masts"
+    ],
+    "stem": "How are waste water tanks and drain lines protected from freezing?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Thermostats in the water lines supply temperature data to the control unit, which turns the electrical heaters on and off. Remote temperature sensors provide the same function for the water supply system.",
+    "id": "AMA-IIO-007",
+    "options": [
+      "The pilot turns the heaters on manually at all times",
+      "A pressure switch controls the heaters",
+      "Thermostats and remote temperature sensors supply temperature data to the control unit that switches the heaters"
+    ],
+    "stem": "What controls the water line heaters?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Drain masts are heated outlets that let water drain overboard without freezing on the aircraft skin. They are part of the water and waste system and are protected by heater blankets or heater boots.",
+    "id": "AMA-IIO-008",
+    "options": [
+      "Valves that fill the potable water tanks",
+      "Heated outlets that allow water to drain overboard without freezing on the aircraft",
+      "Pumps that pressurize the water system"
+    ],
+    "stem": "What is a drain mast?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "The waste tank drain valve allows the waste tank to be drained on the ground during servicing. Multiple waste tanks each have their own drain valve, and the valves are operated only by ground servicing personnel with proper equipment.",
+    "id": "AMA-IIO-009",
+    "options": [
+      "To fill the potable water tank",
+      "To pressurize the cabin",
+      "To drain the waste tank on the ground during servicing"
+    ],
+    "stem": "What is the function of the waste tank drain valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "The water supply system includes the potable water tank, water supply lines, inline heaters, and drain heaters. Inline heaters warm the water in the supply lines so it does not freeze and remains available to the lavatories and galleys.",
+    "id": "AMA-IIO-010",
+    "options": [
+      "To warm the water in the supply lines so it does not freeze",
+      "To cool the drinking water",
+      "To filter the waste water"
+    ],
+    "stem": "What is the purpose of a water supply inline heater?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Water tank drain heaters warm the drain hoses from the potable water tank so the tank can be drained for servicing even in cold weather. Without them, water in the drain hose could freeze and block draining.",
+    "id": "AMA-IIO-011",
+    "options": [
+      "To heat the cabin",
+      "To pressurize the water tank",
+      "To warm the tank drain hoses so the potable water tank can be drained in cold weather"
+    ],
+    "stem": "What is the purpose of a water tank drain heater?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Waste tank rinse fittings allow the waste tank to be flushed and cleaned during ground servicing, removing residue and preventing odors and contamination. They are part of the waste system servicing provisions.",
+    "id": "AMA-IIO-012",
+    "options": [
+      "To fill the waste tank with fresh water",
+      "To flush and clean the waste tank during ground servicing",
+      "To drain the potable water tank"
+    ],
+    "stem": "What is the purpose of a waste tank rinse fitting?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Water and waste system lines and drains are among the components protected by ice and rain protection systems, along with wing leading edges, propellers, air data probes, and windows. Their heaters prevent freezing that could block drains or burst lines.",
+    "id": "AMA-IIO-013",
+    "options": [
+      "They only affect passenger comfort",
+      "They can freeze, blocking drains and possibly bursting lines",
+      "They cause the cabin to overheat"
+    ],
+    "stem": "Why is ice protection important for water and waste system lines and drains?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Potable water servicing is done on the ground by filling the potable tanks through the servicing panel with approved drinking water, following the manufacturer's procedures. The water must be clean and the system disinfected per the maintenance schedule.",
+    "id": "AMA-IIO-014",
+    "options": [
+      "By filling the potable tanks on the ground with approved drinking water per the manufacturer's procedures",
+      "By filling the tanks in flight from the air conditioning system",
+      "By adding antifreeze to the tanks"
+    ],
+    "stem": "How is an aircraft potable water system serviced?",
+    "test": "airframe"
+  },
+  {
+    "area": "Water and Waste Systems",
+    "areaCode": "AM.II.O",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "If a water line heater fails, the line can freeze, blocking water to the lavatories and galleys and possibly bursting the line. The technician should troubleshoot the heater, thermostat, and control unit per the manufacturer's procedures and replace the faulty component.",
+    "id": "AMA-IIO-015",
+    "options": [
+      "The cabin will lose pressurization",
+      "The waste tank will overflow immediately",
+      "The line can freeze, blocking water flow and possibly bursting the line"
+    ],
+    "stem": "What happens if a water supply line heater fails in cold weather?",
+    "test": "airframe"
+  }
+]

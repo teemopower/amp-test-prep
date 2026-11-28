@@ -1,0 +1,827 @@
+[
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Pascal's Law states that pressure applied to any part of a confined liquid is transmitted with undiminished intensity to every other part, which is why liquids can distribute force through a hydraulic system.",
+    "id": "AMA-IIF-001",
+    "options": [
+      "Pressure applied to a confined liquid is transmitted with undiminished intensity to every part",
+      "Pressure decreases as it travels through a liquid",
+      "Liquids compress easily under pressure"
+    ],
+    "stem": "What does Pascal's Law state?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Liquids are almost incompressible, so they transmit and distribute forces to actuated units. Gases compress, which is why hydraulic systems use liquid.",
+    "id": "AMA-IIF-002",
+    "options": [
+      "They are easy to compress",
+      "They evaporate quickly",
+      "They are almost incompressible"
+    ],
+    "stem": "Why are liquids, rather than gases, used to transmit force in hydraulic systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Hydraulic systems operate landing gear, flaps, flight control surfaces, and brakes. Engine thrust is not produced by hydraulics.",
+    "id": "AMA-IIF-003",
+    "options": [
+      "Engine thrust",
+      "Landing gear, flaps, flight controls, and brakes",
+      "Cabin lighting"
+    ],
+    "stem": "Which aircraft components are largely operated by hydraulic power systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "System operating pressure may vary from a couple hundred psi in small aircraft and rotorcraft to 5,000 psi in large transports. A typical large transport system operates around 3,000 psi.",
+    "id": "AMA-IIF-004",
+    "options": [
+      "From a couple hundred psi in small aircraft to 5,000 psi in large transports",
+      "Always exactly 3,000 psi on every aircraft",
+      "From 10 psi to 50 psi"
+    ],
+    "stem": "What is the range of operating pressures in aircraft hydraulic systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Viscosity is the internal resistance to flow. A liquid with low viscosity, such as gasoline, flows easily; a high-viscosity liquid, such as tar, flows slowly. Viscosity increases as temperature decreases.",
+    "id": "AMA-IIF-005",
+    "options": [
+      "Internal resistance to flow",
+      "Resistance to combustion",
+      "Ability to resist oxidation"
+    ],
+    "stem": "What is viscosity?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "The Saybolt viscometer measures the time in seconds for 60 milliliters of fluid at 100 \u00b0F to pass through a standard orifice, expressed in Saybolt universal seconds.",
+    "id": "AMA-IIF-006",
+    "options": [
+      "A Saybolt viscometer, measuring the time for 60 ml of fluid at 100 \u00b0F to pass through an orifice",
+      "A pressure gauge",
+      "A hydrometer"
+    ],
+    "stem": "What instrument is used to measure the viscosity of a hydraulic fluid?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Flash point is the temperature at which a liquid gives off vapor in sufficient quantity to ignite momentarily when a flame is applied. A high flash point is desirable because it indicates good resistance to combustion.",
+    "id": "AMA-IIF-007",
+    "options": [
+      "The temperature at which the fluid freezes",
+      "The temperature at which a liquid gives off vapor that ignites momentarily when a flame is applied",
+      "The temperature at which the fluid boils"
+    ],
+    "stem": "What is the flash point of a hydraulic fluid?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Fire point is the temperature at which a substance gives off vapor in sufficient quantity to ignite and continue to burn when exposed to a spark or flame. Like flash point, a high fire point is desirable.",
+    "id": "AMA-IIF-008",
+    "options": [
+      "The temperature at which the fluid solidifies",
+      "The maximum operating temperature of the pump",
+      "The temperature at which vapor ignites and continues to burn when exposed to a spark or flame"
+    ],
+    "stem": "What is the fire point of a hydraulic fluid?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "The three principal categories are minerals, polyalphaolefins, and phosphate esters. Using the wrong category can damage seals and render fire-resistant fluid non-fire-resistant.",
+    "id": "AMA-IIF-009",
+    "options": [
+      "Silicone, water, and alcohol",
+      "Kerosene, gasoline, and diesel",
+      "Minerals, polyalphaolefins, and phosphate esters"
+    ],
+    "stem": "What are the three principal categories of hydraulic fluids?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "MIL-H-5606 is a mineral oil-based fluid dating to the 1940s, processed from petroleum, with an odor like penetrating oil and dyed red. MIL-H-6083 is its rust-inhibited, interchangeable version.",
+    "id": "AMA-IIF-010",
+    "options": [
+      "MIL-H-5606, a petroleum-based mineral oil fluid dyed red",
+      "Skydrol, a phosphate ester fluid",
+      "MIL-H-83282, a polyalphaolefin fluid"
+    ],
+    "stem": "Which hydraulic fluid is the oldest mineral oil-based type, and what color is it dyed?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "MIL-H-83282 is a fire-resistant hydrogenated polyalphaolefin-based fluid developed in the 1960s to overcome the flammability of MIL-H-5606. Its disadvantage is high viscosity at low temperature, limiting it to about \u201340 \u00b0F.",
+    "id": "AMA-IIF-011",
+    "options": [
+      "It is a fire-resistant polyalphaolefin fluid, but has high viscosity at low temperature",
+      "It is dyed red and is highly flammable",
+      "It is compatible with all seal materials"
+    ],
+    "stem": "What is MIL-H-83282, and what is its main disadvantage?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Phosphate ester fluids such as Skydrol and Hyjet are extremely fire-resistant and used in most commercial transport aircraft. They are not fireproof and are very susceptible to contamination from water in the atmosphere.",
+    "id": "AMA-IIF-012",
+    "options": [
+      "They are extremely fire-resistant but very susceptible to water contamination",
+      "They are dyed red and interchangeable with mineral oil",
+      "They can be mixed freely with MIL-H-5606"
+    ],
+    "stem": "What are the key characteristics of phosphate ester-based hydraulic fluids?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Petroleum-based and phosphate ester-based fluids will not mix, and their seals are not interchangeable. If a system is serviced with the wrong fluid, immediately drain and flush the system and maintain the seals per the manufacturer's specifications.",
+    "id": "AMA-IIF-013",
+    "options": [
+      "Add more of the correct fluid to dilute it",
+      "Immediately drain and flush the system and service the seals per the manufacturer's specifications",
+      "Continue operating and change the fluid at the next inspection"
+    ],
+    "stem": "An aircraft hydraulic system is accidentally serviced with the wrong type of fluid. What must be done?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Contamination of fire-resistant MIL-H-83282 with MIL-H-5606 may render the MIL-H-83282 non-fire-resistant. The fluids are not necessarily compatible, so the correct category must always be used.",
+    "id": "AMA-IIF-014",
+    "options": [
+      "It improves the fluid's low-temperature performance",
+      "It has no effect at all",
+      "It may render the MIL-H-83282 non-fire-resistant"
+    ],
+    "stem": "What happens if MIL-H-5606 contaminates fire-resistant MIL-H-83282 fluid?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Petroleum oil system seals of neoprene or Buna-N are not compatible with phosphate ester fluids and must be replaced with butyl rubber or ethylene-propylene elastomer seals. Synthetic rubber seals are used with petroleum-based fluids.",
+    "id": "AMA-IIF-015",
+    "options": [
+      "Neoprene or Buna-N",
+      "Butyl rubber or ethylene-propylene elastomers",
+      "Natural rubber"
+    ],
+    "stem": "Which seal materials are compatible with phosphate ester-based hydraulic fluids?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "The two general contaminants are abrasives (core sand, weld spatter, machining chips, rust) and nonabrasives (oil oxidation products and soft particles worn from seals and organic components). Either can cause malfunction or component destruction.",
+    "id": "AMA-IIF-016",
+    "options": [
+      "Only water and air",
+      "Abrasives such as sand, weld spatter, and rust, and nonabrasives such as oxidation products and seal particles",
+      "Only metal shavings from the pump"
+    ],
+    "stem": "What are the two general types of contaminants in a hydraulic system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Hydraulic liquid that appears clean to the naked eye may still be contaminated enough to be unfit for use, since filters remove mostly particles visible to the eye. A proper contamination check is needed when contamination is suspected or the system overheated.",
+    "id": "AMA-IIF-017",
+    "options": [
+      "The fluid is definitely clean",
+      "The fluid may still be contaminated to the point of being unfit for use",
+      "The filters have failed"
+    ],
+    "stem": "A hydraulic fluid sample looks clean to the naked eye. What can a technician conclude?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "A contaminated hydraulic test stand can quickly contaminate the system it is servicing. The stand and its fluid must be verified clean before use, just as the aircraft system must be kept clean.",
+    "id": "AMA-IIF-018",
+    "options": [
+      "It can quickly contaminate the aircraft system being serviced",
+      "It improves the aircraft fluid's viscosity",
+      "It has no effect on the aircraft system"
+    ],
+    "stem": "Why must a hydraulic test stand be kept clean?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "In an open-center system the fluid flows continuously through the system and returns to the reservoir when no unit is being operated, with the pump delivering fluid at low pressure. Closed-center systems keep fluid under pressure.",
+    "id": "AMA-IIF-019",
+    "options": [
+      "Fluid is kept under full pressure at all times",
+      "No pump is needed",
+      "Fluid flows continuously and returns to the reservoir when no unit is being operated"
+    ],
+    "stem": "How does an open-center hydraulic system operate when no unit is being actuated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "In a closed-center system the fluid is under pressure whenever the system is operating, and a variable-displacement pump or pressure regulator maintains pressure. Open-center selector valves are installed in series; closed-center valves operate differently.",
+    "id": "AMA-IIF-020",
+    "options": [
+      "Fluid flows freely back to the reservoir",
+      "The pump stops whenever a unit is actuated",
+      "The fluid is under pressure whenever the system is operating, maintained by a variable-displacement pump or regulator"
+    ],
+    "stem": "How does a closed-center hydraulic system differ from an open-center system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Air-pressurized reservoirs are used because pressurization is required to ensure a positive supply of fluid to the pump inlet, especially at altitude where the pump could otherwise cavitate. The reservoir is not pressurized to cool the fluid.",
+    "id": "AMA-IIF-021",
+    "options": [
+      "To cool the hydraulic fluid",
+      "To ensure a positive supply of fluid to the pump inlet, especially at altitude",
+      "To increase the fluid's viscosity"
+    ],
+    "stem": "Why are many aircraft hydraulic reservoirs pressurized with air?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "The reservoir fluid level is indicated by markings on the reservoir or a sight gauge, and the quantity is checked during servicing. A central servicing point is often used on aircraft with pressurized reservoirs.",
+    "id": "AMA-IIF-022",
+    "options": [
+      "By markings on the reservoir or a sight gauge",
+      "By weighing the reservoir",
+      "By checking the pump outlet pressure"
+    ],
+    "stem": "How is the hydraulic reservoir fluid level indicated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Filter modules are often equipped with a bypass relief valve that opens if the filter clogs, permitting fluid to bypass the filter so the system keeps operating rather than starving. A visual inspection alone cannot always tell if a filter is clogged.",
+    "id": "AMA-IIF-023",
+    "options": [
+      "The system shuts down immediately",
+      "A bypass relief valve opens, permitting fluid to bypass the clogged filter",
+      "The pump reverses direction"
+    ],
+    "stem": "What happens if a hydraulic filter becomes clogged?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "A hand pump is used in some older aircraft as a backup unit when the engine-driven pump is inoperative, and a built-in hand pump can draw fluid from the reservoir for servicing. Single-action pumps are rarely used because they are inefficient.",
+    "id": "AMA-IIF-024",
+    "options": [
+      "As the primary pump on large transports",
+      "To pressurize the reservoir",
+      "As a backup unit when the engine-driven pump is inoperative"
+    ],
+    "stem": "What is the role of a hydraulic hand pump?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Double-action hand pumps produce fluid flow and pressure on both strokes of the handle, unlike single-action pumps that draw fluid in on only one stroke. Rotary hand pumps also produce continuous flow.",
+    "id": "AMA-IIF-025",
+    "options": [
+      "It produces flow only on the return stroke",
+      "It produces fluid flow and pressure on both strokes",
+      "It requires no handle movement"
+    ],
+    "stem": "How does a double-action hand pump differ from a single-action hand pump?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Power-driven pumps on aircraft are generally of variable delivery, compensator-controlled design, so output varies with demand. The pressure compensator changes pump output to maintain system pressure.",
+    "id": "AMA-IIF-026",
+    "options": [
+      "Fixed-displacement gear pumps only",
+      "Variable delivery, compensator-controlled pumps",
+      "Hand pumps only"
+    ],
+    "stem": "What type of power-driven pump is generally used in aircraft hydraulic systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "The pressure compensator acts on the actuator piston to change the yoke angle, reducing pump stroke and output when system pressure is reached, so the pump does not keep delivering full flow against a closed system.",
+    "id": "AMA-IIF-027",
+    "options": [
+      "It increases fluid temperature",
+      "It filters the fluid",
+      "It changes the pump yoke angle to reduce stroke and output when system pressure is reached"
+    ],
+    "stem": "What does the pressure compensator do in a variable-displacement hydraulic pump?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "A selector valve controls the direction of movement of an actuating unit. Four-way selector valves with four ports are most common in aircraft: pressure, return, and two ports to the actuator.",
+    "id": "AMA-IIF-028",
+    "options": [
+      "To filter the hydraulic fluid",
+      "To control the direction of movement of an actuating unit",
+      "To store fluid under pressure"
+    ],
+    "stem": "What is the function of a selector valve in a hydraulic system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "A closed-center selector valve blocks flow when in neutral, keeping the system pressurized. An open-center valve allows fluid to pass through to the reservoir in neutral.",
+    "id": "AMA-IIF-029",
+    "options": [
+      "It allows fluid to flow freely to the reservoir",
+      "It blocks the flow of fluid when in the neutral position",
+      "It reverses the pump direction"
+    ],
+    "stem": "How does a closed-center selector valve behave in the neutral position?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Selector valves may be poppet-type, spool-type, or piston-type. The four ports on a four-way valve are pressure, return, and the two ports to the actuating unit.",
+    "id": "AMA-IIF-030",
+    "options": [
+      "Check valve, relief valve, and shuttle valve",
+      "Gear pump, vane pump, and piston pump",
+      "Poppet-type, spool-type, and piston-type"
+    ],
+    "stem": "What are the main types of selector valves?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "A check valve permits flow in one direction only and prevents backflow. It does not control direction of an actuator \u2014 that is the selector valve's job.",
+    "id": "AMA-IIF-031",
+    "options": [
+      "To regulate system pressure",
+      "To permit fluid flow in one direction only and prevent backflow",
+      "To store fluid under pressure"
+    ],
+    "stem": "What is the function of a check valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "A relief valve protects the system against excessive pressure by opening to vent fluid to the reservoir when pressure exceeds the set value. A thermal relief valve protects against pressure rise from fluid expansion due to heat.",
+    "id": "AMA-IIF-032",
+    "options": [
+      "To filter contaminants from the fluid",
+      "To direct fluid to the actuator",
+      "To protect the system against excessive pressure by venting fluid to the reservoir"
+    ],
+    "stem": "What is the purpose of a pressure relief valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "An accumulator stores hydraulic fluid under pressure, absorbing pressure surges, supplementing pump flow during peak demand, and providing an emergency power source. It does not generate pressure by itself.",
+    "id": "AMA-IIF-033",
+    "options": [
+      "To store fluid under pressure, absorb surges, supplement pump flow, and provide emergency power",
+      "To filter the fluid",
+      "To cool the fluid"
+    ],
+    "stem": "What is the purpose of a hydraulic accumulator?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Accumulators are commonly charged with dry nitrogen. The gas is separated from the fluid by a piston, bladder, or diaphragm so it cannot mix with the hydraulic fluid.",
+    "id": "AMA-IIF-034",
+    "options": [
+      "Oxygen, mixed directly with the fluid",
+      "Dry nitrogen, separated from the fluid by a piston, bladder, or diaphragm",
+      "Compressed air mixed directly with the fluid"
+    ],
+    "stem": "What gas is used to charge a hydraulic accumulator, and how is it kept separate from the fluid?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "A shuttle valve allows fluid from either of two sources (for example, normal and emergency systems) to reach an actuator while preventing the two sources from mixing. It is commonly used in brake systems.",
+    "id": "AMA-IIF-035",
+    "options": [
+      "To increase system pressure",
+      "To filter fluid from the emergency system",
+      "To allow fluid from either of two sources to reach an actuator while keeping the sources separate"
+    ],
+    "stem": "What is the function of a shuttle valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Sequence valves control the order in which components operate \u2014 for example, opening gear doors before the gear extends. Priority valves control timing by hydraulic pressure instead of mechanical operation.",
+    "id": "AMA-IIF-036",
+    "options": [
+      "To control the order in which components operate",
+      "To relieve excess pressure",
+      "To prevent backflow"
+    ],
+    "stem": "What is the function of a sequence valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "A pressure regulator maintains a constant output pressure in a system despite varying input pressure or demand. In closed-center systems it works with the pump compensator to control pressure.",
+    "id": "AMA-IIF-037",
+    "options": [
+      "To increase fluid flow to the actuator",
+      "To store fluid for emergency use",
+      "To maintain a constant output pressure despite varying input pressure or demand"
+    ],
+    "stem": "What is the function of a pressure regulator in a hydraulic system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "An actuating cylinder (actuator) converts hydraulic pressure into mechanical force and motion, moving landing gear, flaps, or flight controls. It does not store fluid or filter it.",
+    "id": "AMA-IIF-038",
+    "options": [
+      "To store fluid under pressure",
+      "To convert hydraulic pressure into mechanical force and motion",
+      "To filter the fluid"
+    ],
+    "stem": "What does a hydraulic actuating cylinder do?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "When the actuating mechanism reaches the end of its cycle, the valve automatically returns to the neutral position, stopping flow to the actuator. This prevents the pump from dead-heading against a stalled actuator.",
+    "id": "AMA-IIF-039",
+    "options": [
+      "The valve automatically returns to neutral, stopping flow to the actuator",
+      "The relief valve opens and dumps all system pressure",
+      "The pump reverses"
+    ],
+    "stem": "What happens when a hydraulically actuated mechanism reaches the end of its travel?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Chemical stability is the liquid's ability to resist oxidation and deterioration over long periods. Excessive temperatures, especially localized hot spots on bearings and gear teeth, greatly shorten fluid life and cause sludge and acids.",
+    "id": "AMA-IIF-040",
+    "options": [
+      "The liquid's resistance to flow",
+      "The liquid's ability to resist oxidation and deterioration over long periods",
+      "The liquid's ability to ignite"
+    ],
+    "stem": "What is chemical stability in a hydraulic fluid, and what most threatens it?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Some metals such as zinc, lead, brass, and copper have undesirable chemical reactions with certain hydraulic liquids, forming sludge, gums, and carbon deposits that clog openings and cause valves to stick or leak.",
+    "id": "AMA-IIF-041",
+    "options": [
+      "They can react chemically with the fluid, forming sludge and deposits that clog passages and stick valves",
+      "They strengthen the fluid",
+      "They have no effect on the fluid"
+    ],
+    "stem": "Why must certain metals such as zinc, lead, brass, and copper be avoided in contact with some hydraulic fluids?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "A fluid that is too thin leads to rapid wear of moving parts and poor sealing, while a fluid that is too thick causes power loss, higher temperatures, and excessive wear. The fluid must have enough body to seal but flow freely.",
+    "id": "AMA-IIF-042",
+    "options": [
+      "It improves the system's efficiency",
+      "It prevents contamination",
+      "It leads to rapid wear of moving parts and poor sealing at pumps, valves, and pistons"
+    ],
+    "stem": "What happens if a hydraulic fluid is too thin (too low in viscosity) for the system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Pneumatic systems use compressed air or nitrogen instead of liquid. They are often used for emergency brakes, emergency gear extension, and door operation, and historically operated at about 3,000 psi. They have no reservoir, hand pump, accumulator, or regulator like hydraulic systems.",
+    "id": "AMA-IIF-043",
+    "options": [
+      "Compressed air or nitrogen, used for emergency brakes, emergency gear extension, and door operation",
+      "Hydraulic fluid, used for flight controls",
+      "Water, used for cooling"
+    ],
+    "stem": "What fluid do pneumatic systems use, and what are they commonly used for?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "Pneumatic systems do not utilize reservoirs, hand pumps, accumulators, regulators, or engine-driven or electrically driven pumps in the same way hydraulic systems do. They use air bottles, pressure regulators, relief valves, and control valves instead.",
+    "id": "AMA-IIF-044",
+    "options": [
+      "They operate at much lower pressures than hydraulic systems",
+      "They do not use reservoirs, hand pumps, accumulators, or engine-driven pumps as hydraulic systems do",
+      "They cannot be used for emergency systems"
+    ],
+    "stem": "How do pneumatic systems differ in components from hydraulic systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "High-pressure air bottles store air at about 3,000 psi; a pressure-reducing valve lowers it to the pressure the brakes or other users need. A relief valve protects the system from overpressure.",
+    "id": "AMA-IIF-045",
+    "options": [
+      "High-pressure air (about 3,000 psi) stored in bottles, reduced by a pressure-reducing valve",
+      "Low-pressure air from the cabin",
+      "Hydraulic fluid from the main reservoir"
+    ],
+    "stem": "How is air supplied and controlled in a high-pressure pneumatic brake system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "In a pneumatic brake control valve, releasing the brakes closes the high-pressure poppet and opens a vent, allowing air in the brake line to exhaust through the vent port into the atmosphere.",
+    "id": "AMA-IIF-046",
+    "options": [
+      "The air bottle is recharged automatically",
+      "The relief valve opens and dumps the bottle",
+      "The high-pressure poppet closes and brake-line air exhausts through the vent port"
+    ],
+    "stem": "What happens inside a pneumatic brake control valve when the brakes are released?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Air compressors have been added to recharge air bottles whenever pressure falls, overcoming the main disadvantage of pneumatic systems \u2014 that they cannot be recharged during flight. Without them, a depleted bottle means no pneumatic power.",
+    "id": "AMA-IIF-047",
+    "options": [
+      "To recharge air bottles whenever pressure falls, since pneumatic systems otherwise cannot be recharged in flight",
+      "To cool the hydraulic fluid",
+      "To filter the air"
+    ],
+    "stem": "Why are air compressors included in some pneumatic systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "A heat exchanger cools the hydraulic fluid, since localized hot spots and continuous operation raise fluid temperature. Overheating degrades the fluid and shortens its life.",
+    "id": "AMA-IIF-048",
+    "options": [
+      "To cool the hydraulic fluid and remove heat generated during operation",
+      "To heat the fluid for cold-weather operation",
+      "To filter contaminants"
+    ],
+    "stem": "What is the purpose of a heat exchanger in a hydraulic system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Hydraulic fluid must be added only as specified in the aircraft maintenance manual or on the instruction plate on the reservoir. Using the wrong fluid damages seals and can destroy fire resistance.",
+    "id": "AMA-IIF-049",
+    "options": [
+      "Any red hydraulic fluid",
+      "The same fluid used in the engine",
+      "The type specified in the aircraft maintenance manual or on the instruction plate affixed to the reservoir"
+    ],
+    "stem": "When servicing a hydraulic system, how does the technician know which fluid to add?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 0,
+    "explanation": "Phosphate ester fluids can cause itching of the skin, so technicians should avoid contact and follow safety precautions. They are also very susceptible to water contamination, which degrades them.",
+    "id": "AMA-IIF-050",
+    "options": [
+      "It can cause skin irritation (itching), and it is very susceptible to water contamination",
+      "It is highly flammable",
+      "It damages aluminum structure on contact"
+    ],
+    "stem": "What health and handling precautions apply to phosphate ester-based hydraulic fluids?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "When inspection of filters or fluid indicates contamination, or the system has operated above its maximum temperature, a contamination check should be made. Filters remove mostly visible particles, so a check goes beyond a visual look.",
+    "id": "AMA-IIF-051",
+    "options": [
+      "Only at the annual inspection",
+      "Only when the pump fails",
+      "When contamination is suspected or the system has operated above its specified maximum temperature"
+    ],
+    "stem": "When should a hydraulic system contamination check be performed?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 1,
+    "explanation": "A case relief valve protects the pump against excessive case pressure. If case pressure rises too high, the valve opens to relieve it, preventing pump damage.",
+    "id": "AMA-IIF-052",
+    "options": [
+      "To regulate system operating pressure",
+      "To protect the pump against excessive case pressure",
+      "To drain the reservoir"
+    ],
+    "stem": "What is the purpose of a pump case relief valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Large aircraft use several subsystems for redundancy and reliability, each with its own pump, reservoir, accumulator, heat exchanger, and filtering system. A single system would leave no backup if it failed.",
+    "id": "AMA-IIF-053",
+    "options": [
+      "To reduce the weight of the aircraft",
+      "To increase the fluid temperature",
+      "To provide redundancy and reliability, with each subsystem having its own pump, reservoir, and accumulator"
+    ],
+    "stem": "Why do large transport aircraft have several hydraulic subsystems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "Hydraulic operations are almost 100 percent efficient with only negligible loss due to fluid friction, and the systems combine light weight, ease of installation, simplified inspection, and minimum maintenance requirements.",
+    "id": "AMA-IIF-054",
+    "options": [
+      "Heavy weight and complex maintenance",
+      "High fluid compressibility",
+      "Light weight, ease of installation, simple inspection, low maintenance, and nearly 100 percent efficiency"
+    ],
+    "stem": "What are the advantages of hydraulic power systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Hydraulic and Pneumatic Systems",
+    "areaCode": "AM.II.F",
+    "citation": "FAA-H-8083-31, Ch. 12",
+    "correctIndex": 2,
+    "explanation": "A quick-disconnect valve allows a hydraulic line to be connected or disconnected without fluid loss and without introducing air, which is essential when servicing or replacing components.",
+    "id": "AMA-IIF-055",
+    "options": [
+      "To increase system pressure",
+      "To filter the fluid during servicing",
+      "To connect or disconnect a hydraulic line without fluid loss or air entry"
+    ],
+    "stem": "What is the purpose of a quick-disconnect valve in a hydraulic system?",
+    "test": "airframe"
+  }
+]

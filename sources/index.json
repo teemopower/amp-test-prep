@@ -1,0 +1,398 @@
+{
+  "tests": {
+    "general": {
+      "total": 600,
+      "areas": [
+        {
+          "code": "AM.I.A",
+          "name": "Fundamentals of Electricity and Electronics",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 12"
+          ],
+          "quota": 130
+        },
+        {
+          "code": "AM.I.B",
+          "name": "Aircraft Drawings",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 4"
+          ],
+          "quota": 15
+        },
+        {
+          "code": "AM.I.C",
+          "name": "Weight and Balance",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 6"
+          ],
+          "quota": 35
+        },
+        {
+          "code": "AM.I.D",
+          "name": "Fluid Lines and Fittings",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 9"
+          ],
+          "quota": 20
+        },
+        {
+          "code": "AM.I.E",
+          "name": "Aircraft Materials, Hardware, and Processes",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 7",
+            "Ch. 11"
+          ],
+          "quota": 45
+        },
+        {
+          "code": "AM.I.F",
+          "name": "Ground Operations and Servicing",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 1"
+          ],
+          "quota": 55
+        },
+        {
+          "code": "AM.I.G",
+          "name": "Cleaning and Corrosion Control",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 8"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.I.H",
+          "name": "Mathematics",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 3"
+          ],
+          "quota": 45
+        },
+        {
+          "code": "AM.I.I",
+          "name": "Regulations, Maintenance Forms, Records, and Publications",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 2",
+            "Ch. 13"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.I.J",
+          "name": "Physics for Aviation",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 5"
+          ],
+          "quota": 45
+        },
+        {
+          "code": "AM.I.K",
+          "name": "Inspection Concepts and Techniques",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 10"
+          ],
+          "quota": 15
+        },
+        {
+          "code": "AM.I.L",
+          "name": "Human Factors",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 14"
+          ],
+          "quota": 35
+        }
+      ]
+    },
+    "airframe": {
+      "total": 950,
+      "areas": [
+        {
+          "code": "AM.II.A",
+          "name": "Metallic Structures",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 1",
+            "Ch. 4",
+            "Ch. 5"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.II.B",
+          "name": "Non-Metallic Structures",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 3",
+            "Ch. 6",
+            "Ch. 7",
+            "Ch. 8"
+          ],
+          "quota": 135
+        },
+        {
+          "code": "AM.II.C",
+          "name": "Flight Controls",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 1",
+            "Ch. 2"
+          ],
+          "quota": 60
+        },
+        {
+          "code": "AM.II.D",
+          "name": "Airframe Inspection",
+          "handbook": "FAA-H-8083-30",
+          "chapters": [
+            "Ch. 10",
+            "Ch. 2"
+          ],
+          "quota": 45
+        },
+        {
+          "code": "AM.II.E",
+          "name": "Landing Gear Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 13"
+          ],
+          "quota": 60
+        },
+        {
+          "code": "AM.II.F",
+          "name": "Hydraulic and Pneumatic Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 12"
+          ],
+          "quota": 55
+        },
+        {
+          "code": "AM.II.G",
+          "name": "Environmental Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 16"
+          ],
+          "quota": 50
+        },
+        {
+          "code": "AM.II.H",
+          "name": "Aircraft Instrument Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 10"
+          ],
+          "quota": 110
+        },
+        {
+          "code": "AM.II.I",
+          "name": "Communications, Light Signals, and Runway Lighting Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 11"
+          ],
+          "quota": 100
+        },
+        {
+          "code": "AM.II.J",
+          "name": "Aircraft Fuel Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 14"
+          ],
+          "quota": 45
+        },
+        {
+          "code": "AM.II.K",
+          "name": "Aircraft Electrical Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 9"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.II.L",
+          "name": "Ice and Rain Control Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 15"
+          ],
+          "quota": 35
+        },
+        {
+          "code": "AM.II.M",
+          "name": "Airframe Fire Protection Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 17"
+          ],
+          "quota": 35
+        },
+        {
+          "code": "AM.II.N",
+          "name": "Rotorcraft Fundamentals",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 2"
+          ],
+          "quota": 45
+        },
+        {
+          "code": "AM.II.O",
+          "name": "Water and Waste Systems",
+          "handbook": "FAA-H-8083-31",
+          "chapters": [
+            "Ch. 15"
+          ],
+          "quota": 15
+        }
+      ]
+    },
+    "powerplant": {
+      "total": 950,
+      "areas": [
+        {
+          "code": "AM.III.A",
+          "name": "Reciprocating Engines",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 1"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.III.B",
+          "name": "Turbine Engines",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 1"
+          ],
+          "quota": 90
+        },
+        {
+          "code": "AM.III.C",
+          "name": "Engine Inspection",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 10",
+            "Ch. 8"
+          ],
+          "quota": 65
+        },
+        {
+          "code": "AM.III.D",
+          "name": "Engine Instrument Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 10"
+          ],
+          "quota": 90
+        },
+        {
+          "code": "AM.III.E",
+          "name": "Engine Fire Protection Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 9"
+          ],
+          "quota": 40
+        },
+        {
+          "code": "AM.III.F",
+          "name": "Engine Electrical Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 4"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.III.G",
+          "name": "Engine Lubrication Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 6"
+          ],
+          "quota": 55
+        },
+        {
+          "code": "AM.III.H",
+          "name": "Ignition and Starting Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 4",
+            "Ch. 5"
+          ],
+          "quota": 70
+        },
+        {
+          "code": "AM.III.I",
+          "name": "Engine Fuel and Fuel Metering Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 2"
+          ],
+          "quota": 130
+        },
+        {
+          "code": "AM.III.J",
+          "name": "Reciprocating Engine Induction and Cooling Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 3",
+            "Ch. 6"
+          ],
+          "quota": 80
+        },
+        {
+          "code": "AM.III.K",
+          "name": "Turbine Engine Air Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 1",
+            "Ch. 3"
+          ],
+          "quota": 65
+        },
+        {
+          "code": "AM.III.L",
+          "name": "Engine Exhaust and Reverser Systems",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 3"
+          ],
+          "quota": 30
+        },
+        {
+          "code": "AM.III.M",
+          "name": "Propellers",
+          "handbook": "FAA-H-8083-32",
+          "chapters": [
+            "Ch. 7"
+          ],
+          "quota": 75
+        }
+      ]
+    }
+  },
+  "totals": {
+    "general": 600,
+    "airframe": 950,
+    "powerplant": 950,
+    "all": 2500
+  }
+}

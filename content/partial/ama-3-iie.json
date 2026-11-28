@@ -1,0 +1,902 @@
+[
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Landing gear supports the entire weight of the aircraft during landing and ground operations and is attached to primary structural members. It does not provide thrust or control pressurization.",
+    "id": "AMA-IIE-001",
+    "options": [
+      "To provide thrust during takeoff",
+      "To support the entire weight of the aircraft during landing and ground operations",
+      "To control cabin pressurization on the ground"
+    ],
+    "stem": "What is the primary function of aircraft landing gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Tricycle-type gear, with main gear and nose gear, is the most commonly used arrangement on large and small aircraft. Tandem gear is rare, and skids are mainly used on helicopters.",
+    "id": "AMA-IIE-002",
+    "options": [
+      "Tandem-type landing gear",
+      "Tricycle-type landing gear",
+      "Skid-type landing gear"
+    ],
+    "stem": "Which landing gear arrangement is most commonly used on modern aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "In conventional gear the main gear are forward of the center of gravity, so the tail needs support from a third wheel or skid. This arrangement also gives propeller clearance and suits unpaved runways.",
+    "id": "AMA-IIE-003",
+    "options": [
+      "Aft of the center of gravity",
+      "Directly under the center of gravity",
+      "Forward of the center of gravity"
+    ],
+    "stem": "In a tail wheel-type (conventional) landing gear arrangement, where are the main gear located relative to the center of gravity?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Tricycle gear allows more forceful brake application without nosing over, enabling higher landing speeds. It also gives better flight-deck visibility and prevents ground-looping.",
+    "id": "AMA-IIE-004",
+    "options": [
+      "It allows more forceful braking without nosing over",
+      "It weighs much less than any other arrangement",
+      "It eliminates the need for shock absorption"
+    ],
+    "stem": "What is one advantage of tricycle-type landing gear over tail wheel-type gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "With the CG forward of the main gear, forces acting on the CG tend to keep the aircraft moving straight ahead rather than looping, as can happen with tail wheel gear.",
+    "id": "AMA-IIE-005",
+    "options": [
+      "The center of gravity is forward of the main gear, so forces tend to keep the aircraft moving forward",
+      "The nose wheel is larger than the main wheels",
+      "The main gear are located aft of the center of gravity"
+    ],
+    "stem": "Why does tricycle-type landing gear help prevent ground-looping?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Tandem gear, with main and tail gear aligned on the longitudinal axis, is used on few aircraft \u2014 sailplanes and some military aircraft such as the B-47, B-52, and U-2. Most airliners use tricycle gear.",
+    "id": "AMA-IIE-006",
+    "options": [
+      "Light single-engine trainers such as the Cessna 172",
+      "Sailplanes and military aircraft such as the B-52",
+      "Most modern airliners"
+    ],
+    "stem": "Which aircraft are best known for using tandem landing gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "When more than two wheels are attached to a gear strut, the attaching mechanism is a bogie \u2014 for example, the triple bogie main gear of a Boeing 777. The number of wheels depends on gross weight and landing surface.",
+    "id": "AMA-IIE-007",
+    "options": [
+      "The steering tiller in the flight deck",
+      "The lock that holds the gear in the up position",
+      "The mechanism attaching more than two wheels to one landing gear strut"
+    ],
+    "stem": "What does the term 'bogie' refer to in landing gear design?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Multiple wheels spread weight over a larger area and provide a safety margin should one tire fail. They do not reduce brake count or speed retraction.",
+    "id": "AMA-IIE-008",
+    "options": [
+      "To reduce the number of brakes needed",
+      "To allow the gear to retract faster",
+      "To spread the aircraft weight over a larger area and provide a safety margin if one tire fails"
+    ],
+    "stem": "Why do many large aircraft have multiple wheels on each main gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Heavy aircraft typically use hydraulic power to steer the nose gear, controlled through an independent tiller. On light aircraft the nose gear is usually directed by mechanical linkage to the rudder pedals.",
+    "id": "AMA-IIE-009",
+    "options": [
+      "By cables connected directly to the ailerons",
+      "By hydraulic power through an independent tiller in the flight deck",
+      "By differential engine thrust only"
+    ],
+    "stem": "How is nose wheel steering normally controlled on a heavy aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "On light aircraft the nose gear is directed through mechanical linkage to the rudder pedals. Hydraulic tillers are typical of heavy aircraft, not light ones.",
+    "id": "AMA-IIE-010",
+    "options": [
+      "By mechanical linkage to the rudder pedals",
+      "By an electric motor controlled by the autopilot",
+      "By a separate hydraulic tiller only"
+    ],
+    "stem": "On a light aircraft with tricycle gear, how is the steerable nose gear usually directed?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Fixed gear stays exposed to the slipstream in flight, creating parasite drag and reducing performance. Retractable gear folds away to reduce drag; both types support weight and use brakes.",
+    "id": "AMA-IIE-011",
+    "options": [
+      "The gear remains exposed to the slipstream, increasing drag",
+      "The gear cannot support the aircraft weight on the ground",
+      "Fixed gear cannot use brakes"
+    ],
+    "stem": "What is the main disadvantage of fixed landing gear compared with retractable gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Helicopters commonly use skids, which can absorb low-impact landings directly through the airframe. Pontoons are for water operations and tandem bogies for heavy fixed-wing aircraft.",
+    "id": "AMA-IIE-012",
+    "options": [
+      "Pontoons with retractable wheels",
+      "Skids",
+      "Tandem bogies"
+    ],
+    "stem": "What type of landing gear is commonly found on helicopters?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Amphibious gear features pontoons for water landings with extendable wheels for landings on hard surfaces. A similar arrangement uses retractable skis with wheels for frozen and dry surfaces.",
+    "id": "AMA-IIE-013",
+    "options": [
+      "Skids that convert to wheels in flight",
+      "Pontoons for water landing with extendable wheels for hard surfaces",
+      "A single fixed wheel under the fuselage"
+    ],
+    "stem": "An amphibious aircraft is designed to land on both water and dry land. How does its gear accomplish this?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "The lower chamber of a shock strut is always filled with hydraulic fluid and the upper chamber with compressed air or nitrogen. An orifice between them meters fluid flow during compression.",
+    "id": "AMA-IIE-014",
+    "options": [
+      "Upper chamber fluid, lower chamber compressed air or nitrogen",
+      "Both chambers are filled only with compressed air",
+      "Lower chamber fluid, upper chamber compressed air or nitrogen"
+    ],
+    "stem": "In an air/oil shock strut, which chamber is filled with hydraulic fluid and which with compressed air or nitrogen?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Most shock struts use a tapered metering pin in the orifice; as the pin diameter in the orifice increases, less fluid passes. Some struts use a metering tube whose holes control the flow instead.",
+    "id": "AMA-IIE-015",
+    "options": [
+      "The tire pressure",
+      "A metering pin tapered in the orifice, or a metering tube with holes",
+      "The torque links"
+    ],
+    "stem": "What controls the rate of fluid flow from the lower chamber to the upper chamber during shock strut compression?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Forcing fluid through the orifice causes heat, which is converted impact energy dissipated through the strut structure. The energy is not stored in the tire or returned to the reservoir.",
+    "id": "AMA-IIE-016",
+    "options": [
+      "It is stored in the tire and released on takeoff",
+      "It is returned to the hydraulic reservoir as pressure",
+      "It is converted to heat and dissipated through the strut structure"
+    ],
+    "stem": "What happens to the impact energy absorbed by a shock strut as hydraulic fluid is forced through the metered orifice?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "On rebound the strut tends to extend rapidly, which could cause a sharp impact at the end of the stroke. A recoil valve or tube restricts flow during extension, slowing the motion.",
+    "id": "AMA-IIE-017",
+    "options": [
+      "To restrict fluid flow during the extension stroke and prevent a damaging impact at the end of the stroke",
+      "To increase the speed of gear retraction",
+      "To keep the strut fully compressed on the ground"
+    ],
+    "stem": "Why do shock struts have a recoil valve or recoil tube?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Torque links connect the fixed upper cylinder to the lower cylinder so the piston cannot rotate, keeping the wheels aligned, and they retain the piston in the upper cylinder when the strut is extended.",
+    "id": "AMA-IIE-018",
+    "options": [
+      "To meter hydraulic fluid during compression",
+      "To keep the piston and wheels aligned and retain the piston in the upper cylinder when extended",
+      "To absorb landing impact loads"
+    ],
+    "stem": "What is the purpose of the torque links (torque arms) on a shock strut?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "The cam protrusion on the lower cylinder mates with a recess on the upper cylinder when the strut is fully extended, aligning the nose wheel straight ahead so it enters the wheel well and is aligned for landing.",
+    "id": "AMA-IIE-019",
+    "options": [
+      "To dampen shimmy during taxi",
+      "To lock the gear in the up position",
+      "To keep the gear aligned in the straight-ahead position when the strut is fully extended"
+    ],
+    "stem": "What is the function of the locating cam assembly on a nose gear shock strut?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "The wiper ring sits in a groove in the lower bearing or gland nut and wipes the piston surface clean. Regular cleaning of the exposed piston helps it protect the packing gland from damage and leaks.",
+    "id": "AMA-IIE-020",
+    "options": [
+      "To keep dirt, mud, ice, and snow off the sliding piston surface so they do not enter the packing gland",
+      "To meter fluid flow between the chambers",
+      "To indicate strut inflation pressure"
+    ],
+    "stem": "What is the purpose of the wiper ring on a shock strut packing gland?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "The instruction plate is usually attached near the filler inlet and air valve assembly and specifies the correct type of hydraulic fluid and the pressure to which the strut should be inflated.",
+    "id": "AMA-IIE-021",
+    "options": [
+      "On the tire sidewall; it specifies tire size only",
+      "Near the filler inlet and air valve; it specifies the correct hydraulic fluid type and inflation pressure",
+      "Inside the wheel well; it specifies the gear retraction speed"
+    ],
+    "stem": "Where is the instruction plate for servicing a shock strut usually located, and what does it specify?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Shock struts are inflated with air or nitrogen as specified; dry nitrogen is preferred because it is inert and moisture-free, avoiding corrosion and ice formation inside the strut. Oxygen must never be used.",
+    "id": "AMA-IIE-022",
+    "options": [
+      "Dry nitrogen, because it is inert and free of moisture that could cause corrosion or freezing",
+      "Oxygen, because it supports combustion in the strut",
+      "Carbon dioxide, because it is heavier than air"
+    ],
+    "stem": "What gas is commonly used to inflate a shock strut, and why is it preferred over plain air in many cases?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "A strut that sits low with little exposed chrome indicates loss of air/nitrogen pressure or low fluid. Tire pressure and torque-link tension do not determine strut extension.",
+    "id": "AMA-IIE-023",
+    "options": [
+      "A tire that is overinflated",
+      "Torque links that are too tight",
+      "Low air/nitrogen charge or low fluid level in the strut"
+    ],
+    "stem": "A technician finds a shock strut sitting low with very little exposed piston. What is the most likely cause?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Bungee cords are positioned between the rigid airframe and the flexing gear assembly to absorb landing loads and return them gradually. They do not lock the gear or steer it.",
+    "id": "AMA-IIE-024",
+    "options": [
+      "To lock the gear in the down position",
+      "To take up landing loads and return them to the airframe at a non-damaging rate as the gear flexes",
+      "To steer the tail wheel"
+    ],
+    "stem": "What is the purpose of bungee cords on non-shock-absorbing landing gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "A shimmy damper controls nose wheel shimmy through hydraulic damping \u2014 fluid is forced through a bleed hole or orifice as the gear tries to oscillate. It is separate from brakes and retraction valves.",
+    "id": "AMA-IIE-025",
+    "options": [
+      "A brake component that prevents wheel lockup",
+      "A valve that controls gear retraction speed",
+      "A hydraulic damping device that controls rapid nose wheel oscillation (shimmy) at certain speeds"
+    ],
+    "stem": "What is a shimmy damper and what does it control?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "In a piston-type shimmy damper, oscillation forces hydraulic fluid through a bleed hole, damping the motion. Some non-hydraulic dampers use rubber, but the piston type is hydraulic.",
+    "id": "AMA-IIE-026",
+    "options": [
+      "A rubber block stretches to absorb vibration",
+      "Hydraulic fluid is forced through a bleed hole in the piston as the nose gear tries to oscillate",
+      "Compressed air is released through a relief valve"
+    ],
+    "stem": "How does a piston-type shimmy damper work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "The squat switch is positioned to open and close depending on main gear strut extension or compression. On the ground it keeps the gear from being retracted, often by locking the selector handle via a solenoid.",
+    "id": "AMA-IIE-027",
+    "options": [
+      "It opens and closes with strut compression to prevent gear retraction while the aircraft is on the ground",
+      "It warns the pilot when tire pressure is low",
+      "It releases the uplocks during emergency extension"
+    ],
+    "stem": "What is the function of a landing gear squat switch (safety switch)?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "When the gear is compressed on the ground, the squat switch is open and a solenoid protrudes a hardened lock-pin through the selector handle so it cannot be moved to UP. At takeoff the strut extends, the switch closes, and the solenoid retracts the pin.",
+    "id": "AMA-IIE-028",
+    "options": [
+      "The hydraulic pump is shut off automatically",
+      "The uplocks are welded shut",
+      "A solenoid extends a lock-pin through the gear selector handle while the squat switch is open"
+    ],
+    "stem": "How does the landing gear safety circuit prevent retraction on the ground on many aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Ground locks are external devices, such as pins in pre-drilled holes or clamps on the retraction cylinder piston, that keep the gear down and locked on the ground. They must have red streamers so they are visible and removed before flight.",
+    "id": "AMA-IIE-029",
+    "options": [
+      "Internal hydraulic valves that lock the gear up",
+      "External devices placed in the retraction mechanism to prevent gear movement on the ground, marked with red streamers",
+      "Pins that hold the brakes applied during parking"
+    ],
+    "stem": "What are ground locks, and how should they be identified?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Three green lights mean each gear is down and locked. All lights out typically means gear up and locked; amber or blinking lights, or a barber-pole display, indicate gear in transit or unsafe.",
+    "id": "AMA-IIE-030",
+    "options": [
+      "All gear are up and locked",
+      "The gear are in transit",
+      "All gear are down and locked; it is safe to land"
+    ],
+    "stem": "What does the standard landing gear position indication of three green lights mean?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "The gear warning horn blows and a red light comes on when one or more throttles are retarded and the gear is in any position other than down and locked.",
+    "id": "AMA-IIE-031",
+    "options": [
+      "A throttle is retarded and the landing gear is not down and locked",
+      "The gear is down and locked",
+      "The parking brake is set"
+    ],
+    "stem": "When does the landing gear warning horn sound on a retractable-gear aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Proximity sensors return a different voltage depending on the proximity of a conductive target \u2014 about 0.3 V for logic 0 when the target is near and 13 V for logic 1 when far \u2014 with no physical contact. This avoids contamination of moving switches.",
+    "id": "AMA-IIE-032",
+    "options": [
+      "They measure tire pressure directly",
+      "They sense a conductive target's proximity with no physical contact, returning a different voltage",
+      "They use a mechanical lever that touches the gear strut"
+    ],
+    "stem": "How do proximity sensors used for landing gear position safety switches work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Sequence valves block fluid to the uplocks and the down side of the gear actuators until the gear doors are fully open; the door actuator then engages the valve plungers to open them, so the gear cannot extend before the doors are clear.",
+    "id": "AMA-IIE-033",
+    "options": [
+      "They increase hydraulic pressure to the brakes",
+      "They prevent the gear from moving until the gear doors are fully open",
+      "They control nose wheel steering angle"
+    ],
+    "stem": "What is the purpose of sequence valves in a hydraulic landing gear retraction system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "If the main power system fails, the emergency system lowers the gear \u2014 often by releasing uplocks mechanically (for example, a cable-operated handle) so the gear free-falls into the extended position. It does not use normal hydraulic power.",
+    "id": "AMA-IIE-034",
+    "options": [
+      "It uses the normal hydraulic pump at higher pressure",
+      "It releases the uplocks so the gear free-falls into the extended position",
+      "It deploys the gear by reversing the engine thrust"
+    ],
+    "stem": "How does a typical emergency landing gear extension system lower the gear after a main power failure?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Restrictors in the orifice check valves slow the extension of the gear to prevent impact damage as the gear reaches the down position. Without them the gear could slam down.",
+    "id": "AMA-IIE-035",
+    "options": [
+      "The uplocks are released one at a time by the pilot",
+      "The hydraulic pump is shut off during extension",
+      "Restrictors in the orifice check valves slow gear extension to prevent impact damage"
+    ],
+    "stem": "In a hydraulic gear system, how is the gear prevented from slamming down during extension?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "During a retraction test, the aircraft is jacked so the gear can be cycled; the gear is retracted and extended while checking for proper operation, clearances, and warning indications. Jacking points prescribed by the manufacturer must be used.",
+    "id": "AMA-IIE-036",
+    "options": [
+      "The aircraft is jacked and the gear is cycled through retraction and extension while operation and clearances are checked",
+      "The aircraft is towed at high speed down the runway",
+      "The gear is removed and bench-tested only"
+    ],
+    "stem": "How is a landing gear retraction test performed?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Large heavy aircraft require multiple-disc brakes \u2014 alternating rotors and stators that provide large friction area. Single-disc brakes suit light aircraft, and drum brakes are not standard on large aircraft.",
+    "id": "AMA-IIE-037",
+    "options": [
+      "Single-disc brakes only",
+      "Multiple-disc brakes with alternating rotors and stators",
+      "Drum brakes"
+    ],
+    "stem": "What type of brake is used on large, heavy aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Segmented rotor-disc brakes are the standard on high-performance and air carrier aircraft because the segmented rotors dissipate the large amount of heat generated by the wheels better than solid rotors.",
+    "id": "AMA-IIE-038",
+    "options": [
+      "To reduce the weight of the tire",
+      "To allow the brakes to be used as a parking brake only",
+      "To dissipate the large amount of heat generated by the wheels on large, high-performance aircraft"
+    ],
+    "stem": "Why are segmented rotor-disc brakes used on high-performance and air carrier aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Brake wear is typically measured with a wear indicator pin; when wear reaches the limit, the brake must be overhauled or replaced. Tire tread depth does not measure brake wear.",
+    "id": "AMA-IIE-039",
+    "options": [
+      "By checking tire tread depth",
+      "By measuring brake wear with a wear indicator pin",
+      "By weighing the brake assembly"
+    ],
+    "stem": "How is brake wear typically measured on a multiple-disc brake?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Thermal plugs (fuse plugs) in the wheel melt at a set temperature to release tire pressure before the tire can burst from heat buildup after heavy braking. They do not control shimmy.",
+    "id": "AMA-IIE-040",
+    "options": [
+      "To indicate brake wear",
+      "To seal the wheel halves together",
+      "To release tire air pressure if the wheel overheats, preventing the tire from bursting"
+    ],
+    "stem": "What is the purpose of thermal (fuse) plugs in aircraft wheels?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Antiskid systems sense wheel speed and modulate brake pressure to prevent skidding, maximizing braking efficiency and preventing tire blowout and flat spots. They do not increase hydraulic pressure.",
+    "id": "AMA-IIE-041",
+    "options": [
+      "To modulate brake pressure so the wheels do not skid, preventing flat spots and tire blowout",
+      "To increase hydraulic pressure to the brakes",
+      "To lock the brakes for parking"
+    ],
+    "stem": "What is the purpose of an antiskid system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Carbon brakes are light, dissipate heat well, and are used on many high-performance aircraft. Steel brakes are heavier; wooden and rubber brakes are not used.",
+    "id": "AMA-IIE-042",
+    "options": [
+      "Wood, because it is cheap",
+      "Rubber, because it grips better",
+      "Carbon, because it is light and dissipates heat well"
+    ],
+    "stem": "What brake friction material is widely used on modern high-performance aircraft, and why?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Wheels are inspected on the aircraft and, when removed, for cracks, corrosion, and damage; dye penetrant inspection is generally used on forged wheels. Heat shields and thermal plugs are inspected with wheels that have brakes.",
+    "id": "AMA-IIE-043",
+    "options": [
+      "By weighing the wheel only",
+      "By checking tire pressure only",
+      "By visual inspection for cracks and corrosion, with dye penetrant inspection generally used on forged wheels"
+    ],
+    "stem": "How are aircraft wheels inspected for cracks?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Wheel bearings are cleaned and inspected once removed; damaged or pitted bearings must be replaced. They are not simply greased over or swapped between wheels.",
+    "id": "AMA-IIE-044",
+    "options": [
+      "Clean and inspect the bearing; replace it if pitted, damaged, or excessively worn",
+      "Grease over the damage and reinstall it",
+      "Swap it to the opposite wheel"
+    ],
+    "stem": "What should a technician do when inspecting a wheel bearing that shows pitting or damage?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Tie bolts hold the wheel halves together and must be inspected and torqued to the manufacturer's specification. Loose or damaged tie bolts can allow the wheel to separate under load.",
+    "id": "AMA-IIE-045",
+    "options": [
+      "To attach the brake disc to the axle",
+      "To hold the two wheel halves together and be torqued to the manufacturer's specification",
+      "To inflate the tire"
+    ],
+    "stem": "What is the purpose of wheel tie bolts, and how must they be treated during inspection?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "Tire pressure must be checked with an accurate gauge and maintained at the manufacturer's specified pressure; underinflation causes excessive flexing, heat buildup, and possible failure, while overinflation reduces traction and can damage the tire.",
+    "id": "AMA-IIE-046",
+    "options": [
+      "It makes the tire last longer",
+      "It causes excessive flexing and heat buildup, which can lead to tire failure",
+      "It improves braking on wet runways"
+    ],
+    "stem": "Why is it dangerous to operate an aircraft tire that is underinflated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Retreaded tires are permitted if done by an approved facility and within limits, but tires must be removed from service when tread wear, cuts, or damage exceed limits. A retread is not automatically unsafe.",
+    "id": "AMA-IIE-047",
+    "options": [
+      "It may be returned to service if retreaded by an approved facility and within the manufacturer's limits",
+      "It must be discarded immediately in every case",
+      "It can be used only on the nose gear"
+    ],
+    "stem": "An aircraft tire has worn tread but an otherwise sound carcass. What is the correct disposition?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 1,
+    "explanation": "During rigging, downlock and uplock mechanisms, latches, and linkages are adjusted \u2014 for example with elongated holes and shims \u2014 so the gear locks fully in both positions and the doors align. Rigging is not done by tire pressure or brake adjustment.",
+    "id": "AMA-IIE-048",
+    "options": [
+      "Inflating the tires to a higher pressure",
+      "Adjusting the downlock and uplock latches and linkages so the gear locks fully in both positions",
+      "Adjusting the brake wear pins"
+    ],
+    "stem": "What does landing gear rigging and adjustment involve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "The nose gear centering device aligns the nose wheel straight ahead before retraction so it enters the wheel well without structural damage. It does not steer the aircraft in flight.",
+    "id": "AMA-IIE-049",
+    "options": [
+      "To steer the aircraft during taxi",
+      "To lock the gear in the up position",
+      "To align the nose wheel straight ahead before retraction so it enters the wheel well without damage"
+    ],
+    "stem": "What is the purpose of a nose wheel centering device?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "A red warning light or an amber in-transit light, a blinking indicator, a barber-pole display, or a gear disagree annunciation means the gear is not down and locked or not in agreement with the selector \u2014 the gear is unsafe for landing.",
+    "id": "AMA-IIE-050",
+    "options": [
+      "The gear is down and locked normally",
+      "The parking brake is set",
+      "The gear is not down and locked or not in agreement with the selector position"
+    ],
+    "stem": "What does a red landing gear position light (or a barber-pole display) indicate?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Jacks must always be placed under the prescribed jacking points, and towing bars attached only to the provided towing lugs. Using other structure can damage the airframe or gear.",
+    "id": "AMA-IIE-051",
+    "options": [
+      "Under the prescribed jacking points only",
+      "Under any convenient part of the wing",
+      "Under the nose wheel tire"
+    ],
+    "stem": "Where must jacks be placed when jacking an aircraft for landing gear maintenance?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "Disengaging the locking or disconnect pin allows the nose wheel fork to rotate 360 degrees so the aircraft can be turned in a tight radius while towing. The nose wheel must never be rotated beyond limit lines marked on the airframe.",
+    "id": "AMA-IIE-052",
+    "options": [
+      "It locks the brakes for parking",
+      "It disconnects the steering tiller from the rudder",
+      "It allows the nose wheel to rotate 360 degrees so the aircraft can be turned in a tight radius"
+    ],
+    "stem": "What does the locking or disconnect pin on a nose gear strut allow during towing?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "A steerable tail wheel connected by cables to the rudder or rudder pedals provides directional control on the ground; differential braking is used until the rudder becomes effective at higher speed.",
+    "id": "AMA-IIE-053",
+    "options": [
+      "By a steerable tail wheel connected by cables to the rudder or rudder pedals, plus differential braking",
+      "By the nose wheel tiller",
+      "By the ailerons"
+    ],
+    "stem": "How is directional control maintained on the ground with tail wheel-type landing gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Main landing gear are the two or more large gear located close to the aircraft's center of gravity. Auxiliary gear refers to the nose gear, tail gear, or outrigger-type gear.",
+    "id": "AMA-IIE-054",
+    "options": [
+      "The two or more large gear located close to the center of gravity",
+      "The nose gear only",
+      "The outrigger gear under the wings"
+    ],
+    "stem": "In landing gear terminology, what are the 'main landing gear'?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Priority valves control the timing of gear component activation via hydraulic pressure, as an alternative to mechanically operated sequence valves. Particulars are always found in the aircraft maintenance manual.",
+    "id": "AMA-IIE-055",
+    "options": [
+      "They control the timing of gear component activation by hydraulic pressure",
+      "They increase the pressure available to the brakes",
+      "They vent the system to the reservoir"
+    ],
+    "stem": "What is the function of priority valves in a landing gear retraction system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Wheel balance weights are factory-installed; if a wheel is out of balance it can cause vibration. Weights must not be removed arbitrarily, and tires are not balanced by adding air.",
+    "id": "AMA-IIE-056",
+    "options": [
+      "Check the factory wheel balance weights and rebalance or replace components as the manual directs",
+      "Add air to the tire until the vibration stops",
+      "Remove the brake disc"
+    ],
+    "stem": "A wheel assembly causes vibration during taxi. What should the technician check?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "The parking brake holds the aircraft stationary on the ground by locking brake pressure. It is not used in flight and does not retract the gear.",
+    "id": "AMA-IIE-057",
+    "options": [
+      "To slow the aircraft during landing rollout",
+      "To retract the landing gear",
+      "To hold the aircraft stationary on the ground by maintaining brake pressure"
+    ],
+    "stem": "What is the purpose of the parking brake?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "Some aircraft have a manual extension system in which the pilot mechanically cranks the gear into position. The exact procedure and performance standards are in the aircraft maintenance manual.",
+    "id": "AMA-IIE-058",
+    "options": [
+      "The pilot mechanically cranks the gear into position",
+      "The gear is blown down by compressed air only",
+      "The gear free-falls and locks automatically with no pilot action"
+    ],
+    "stem": "How does a manual emergency gear extension system work on some aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 0,
+    "explanation": "The instruction plate specifies the correct hydraulic fluid type and inflation pressure; using the wrong fluid can damage seals and cause strut failure. The manual and plate, not guesswork, govern servicing.",
+    "id": "AMA-IIE-059",
+    "options": [
+      "Use the fluid type and inflation pressure specified on the strut instruction plate and in the maintenance manual",
+      "Use any available hydraulic fluid",
+      "Fill with engine oil and inflate to tire pressure"
+    ],
+    "stem": "A technician is servicing a shock strut. What fluid and pressure must be used?",
+    "test": "airframe"
+  },
+  {
+    "area": "Landing Gear Systems",
+    "areaCode": "AM.II.E",
+    "citation": "FAA-H-8083-31, Ch. 13",
+    "correctIndex": 2,
+    "explanation": "The gear, its shock absorbers, brakes, retraction mechanism, controls, warning devices, cowling, fairings, and attaching structure are all considered parts of the landing gear system \u2014 not just the wheels.",
+    "id": "AMA-IIE-060",
+    "options": [
+      "Only the wheels and tires",
+      "Only the hydraulic pump",
+      "Shock absorbers, brakes, retraction mechanisms, controls, warning devices, and attaching structure"
+    ],
+    "stem": "Besides the wheels themselves, what components are considered part of the landing gear system?",
+    "test": "airframe"
+  }
+]

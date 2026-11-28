@@ -1,0 +1,677 @@
+[
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "A helicopter's airframe consists of the fuselage, main rotor and related gearbox, tail rotor (on single main rotor helicopters), and landing gear. The rotors are considered part of the airframe structure.",
+    "id": "AMA-IIN-001",
+    "options": [
+      "The fuselage, main rotor and gearbox, tail rotor, and landing gear",
+      "Only the fuselage and the engine",
+      "The wings and the tailplane"
+    ],
+    "stem": "What are the major components of a typical helicopter airframe?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "A helicopter flies because its rotors produce lift by moving air downward; tilting the rotor plane changes the direction of flight, and raising or lowering the rotor thrust raises or lowers the helicopter.",
+    "id": "AMA-IIN-002",
+    "options": [
+      "The rotors produce lift and tilting the rotor plane directs the helicopter's flight",
+      "The wings produce lift as in an airplane",
+      "The tail rotor produces the main lift"
+    ],
+    "stem": "How does a helicopter produce lift and move in a desired direction?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "In a single rotor helicopter, the main rotor is driven by the engine and the tail rotor (antitorque rotor) counters the torque reaction of the main rotor. Without it, the fuselage would spin in the opposite direction to the main rotor.",
+    "id": "AMA-IIN-003",
+    "options": [
+      "The main rotor counters its own torque",
+      "The fuselage is heavy enough to resist torque",
+      "The tail rotor (antitorque rotor) counters the torque reaction of the main rotor"
+    ],
+    "stem": "What counteracts the torque reaction of the main rotor on a single rotor helicopter?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Helicopters designed with tandem rotors do not have a tail rotor, because the two main rotors turn in opposite directions and their torques cancel. Examples include tandem-rotor transport helicopters.",
+    "id": "AMA-IIN-004",
+    "options": [
+      "Single rotor helicopters",
+      "Autogyros",
+      "Helicopters with tandem rotors, whose counter-rotating rotors cancel each other's torque"
+    ],
+    "stem": "Which helicopters do not have a tail rotor?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "The tail rotor produces thrust in the direction opposite to the main rotor torque. Increasing or decreasing tail rotor thrust, by changing the pitch of its blades, controls the helicopter's heading and counters torque.",
+    "id": "AMA-IIN-005",
+    "options": [
+      "It produces lift to support the tail",
+      "It produces thrust opposite to main rotor torque; changing its blade pitch controls heading",
+      "It drives the main rotor transmission"
+    ],
+    "stem": "How does the tail rotor control a helicopter's heading?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Translating tendency is the helicopter's tendency to drift in the direction of tail rotor thrust, because the tail rotor pushes sideways to counter torque. The main rotor is tilted slightly to oppose this drift.",
+    "id": "AMA-IIN-006",
+    "options": [
+      "The tendency to climb when power is increased",
+      "The tendency to roll during autorotation",
+      "The tendency to drift in the direction of tail rotor thrust"
+    ],
+    "stem": "What is translating tendency in a helicopter?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "The main transmission is mounted at a slight angle, and the mast has a built-in tilt to oppose tail rotor thrust. In forward flight the tail rotor continues to push the helicopter sideways, and these design features compensate for it.",
+    "id": "AMA-IIN-007",
+    "options": [
+      "The tail rotor is removed in forward flight",
+      "The main transmission is mounted at a slight angle with a built-in mast tilt to oppose tail rotor thrust",
+      "The fuselage is made heavier on one side"
+    ],
+    "stem": "How is translating tendency compensated for in helicopter design?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "The collective pitch control changes the angle of incidence (pitch) of all main rotor blades equally, increasing or decreasing total lift. The cyclic changes blade pitch at different points in the rotation to tilt the rotor disc.",
+    "id": "AMA-IIN-008",
+    "options": [
+      "It changes the pitch of all main rotor blades equally to increase or decrease total lift",
+      "It tilts the rotor disc to one side",
+      "It controls the tail rotor thrust"
+    ],
+    "stem": "What does the collective pitch control do?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "Moving the cyclic pitch control increases the angle of attack of one rotor blade while decreasing it on the opposite side, tilting the tip-path plane and moving the helicopter in the desired direction.",
+    "id": "AMA-IIN-009",
+    "options": [
+      "It changes blade pitch at different points in the rotation to tilt the tip-path plane",
+      "It changes the pitch of all blades equally",
+      "It stops the main rotor"
+    ],
+    "stem": "What does the cyclic pitch control do?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "In a two-bladed rotor, the blades flap as a unit on a teetering hinge. In a three-bladed or larger rotor, each blade has its own flapping hinge that lets it flap up and down independently to compensate for dissymmetry of lift.",
+    "id": "AMA-IIN-010",
+    "options": [
+      "A teetering hinge lets the two blades flap as a unit; larger rotors use individual flapping hinges on each blade",
+      "All rotors use a single rigid hub with no hinges",
+      "Only the tail rotor has hinges"
+    ],
+    "stem": "How do rotor blades accommodate flapping in two-bladed versus multi-bladed rotor systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Dissymmetry of lift is the unequal lift between the advancing blade (moving into the relative wind, producing more lift) and the retreating blade (producing less lift) in forward flight. Blade flapping compensates for it; without compensation the helicopter would roll.",
+    "id": "AMA-IIN-011",
+    "options": [
+      "The difference in lift between the main and tail rotors",
+      "The unequal lift between the advancing blade and the retreating blade in forward flight",
+      "The loss of lift in a hover"
+    ],
+    "stem": "What is dissymmetry of lift?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Blade flapping compensates for dissymmetry of lift: the advancing blade flaps up, reducing its angle of attack and lift, while the retreating blade flaps down, increasing its angle of attack and lift. This equalizes lift across the disc.",
+    "id": "AMA-IIN-012",
+    "options": [
+      "The blades change length in flight",
+      "The advancing blade flaps up to reduce lift and the retreating blade flaps down to increase lift",
+      "The rotor speed increases on one side"
+    ],
+    "stem": "How does blade flapping compensate for dissymmetry of lift?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "The Coriolis effect is the tendency of a rotor blade to speed up or slow down as its center of mass moves closer to or farther from the axis of rotation during flapping. Drag hinges (lead-lag hinges) allow the blade to move fore and aft to accommodate this.",
+    "id": "AMA-IIN-013",
+    "options": [
+      "A blade speeds up or slows down as its center of mass moves toward or away from the axis of rotation during flapping",
+      "The rotor disc tilts in the direction of rotation",
+      "The helicopter drifts sideways in a hover"
+    ],
+    "stem": "What is the Coriolis effect in a rotor system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Gyroscopic precession means a force applied to a spinning rotor takes effect 90 degrees later in the direction of rotation. The cyclic control is therefore rigged so its input is applied ahead of the desired tilt point.",
+    "id": "AMA-IIN-014",
+    "options": [
+      "The rotor speeds up when tilted",
+      "A force applied to a spinning rotor takes effect 90 degrees later in the direction of rotation",
+      "The tail rotor reverses direction"
+    ],
+    "stem": "What is gyroscopic precession, and why does it matter for rotor controls?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Effective translational lift (ETL) occurs as the helicopter moves from hover into forward flight and the rotor becomes more efficient, reducing induced flow. The helicopter tends to pitch up and roll, so the pilot applies forward and left lateral cyclic (for counterclockwise rotors).",
+    "id": "AMA-IIN-015",
+    "options": [
+      "The tail rotor stops producing thrust",
+      "The rotor becomes more efficient as the helicopter transitions from hover to forward flight, improving lift",
+      "The helicopter loses lift suddenly"
+    ],
+    "stem": "What is effective translational lift (ETL)?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "In autorotation, the engine is disconnected from the main rotor (by the freewheeling unit), and airflow upward through the rotor keeps it turning. The rotor is driven by the air, not the engine, and there is no torque reaction during autorotation.",
+    "id": "AMA-IIN-016",
+    "options": [
+      "The engine continues to drive the rotor at full power",
+      "The tail rotor drives the main rotor",
+      "Airflow upward through the rotor keeps it turning after the engine is disconnected"
+    ],
+    "stem": "What keeps the main rotor turning during autorotation?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "The freewheeling unit (or clutch) allows the main rotor to continue turning if the engine fails or is disconnected, and it drives the tail rotor drive shaft during autorotation. It disconnects the engine from the transmission when engine speed falls below rotor speed.",
+    "id": "AMA-IIN-017",
+    "options": [
+      "It stops the tail rotor",
+      "It disconnects the engine from the main rotor so the rotor can continue turning in autorotation",
+      "It increases engine power"
+    ],
+    "stem": "What is the function of the freewheeling unit in a helicopter transmission?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "A centrifugal clutch engages the engine to the transmission as engine speed increases, using centrifugal force to engage friction shoes. It allows the engine to start and warm up without driving the rotor, then engages smoothly.",
+    "id": "AMA-IIN-018",
+    "options": [
+      "It engages the engine to the transmission by centrifugal force as engine speed increases",
+      "It disconnects the tail rotor in flight",
+      "It controls the collective pitch"
+    ],
+    "stem": "How does a centrifugal clutch work in a helicopter?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "The main rotor transmission reduces engine speed to rotor speed, drives the main rotor mast and the tail rotor drive shaft, and changes the direction of drive. It is mounted at a slight angle to oppose tail rotor thrust.",
+    "id": "AMA-IIN-019",
+    "options": [
+      "It increases rotor speed to match engine speed",
+      "It only lubricates the rotor head",
+      "It reduces engine speed to rotor speed and drives the main rotor mast and tail rotor drive shaft"
+    ],
+    "stem": "What is the function of the main rotor transmission?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Helicopter vibration can come from the main rotor (1-per-revolution, from imbalance or tracking), the tail rotor, the engine, or the drive system. Vibration types are identified by frequency and source so the faulty component can be found.",
+    "id": "AMA-IIN-020",
+    "options": [
+      "By the color of the vibration warning light",
+      "By its frequency and source \u2014 for example, a 1-per-revolution vibration from the main rotor indicates imbalance or a tracking problem",
+      "Vibration cannot be diagnosed"
+    ],
+    "stem": "How is helicopter vibration diagnosed?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Tail rotor tracking checks that all tail rotor blades pass through the same plane of rotation. If one blade is out of track, it causes vibration and uneven loading. Tracking is adjusted by changing blade pitch or trim tab settings.",
+    "id": "AMA-IIN-021",
+    "options": [
+      "It measures the tail rotor's speed",
+      "It verifies all tail rotor blades pass through the same plane of rotation",
+      "It balances the main rotor"
+    ],
+    "stem": "What is tail rotor tracking, and why is it done?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "Static balance means the rotor blade's center of gravity is at the correct spanwise and chordwise position; dynamic balance is checked by tracking and vibration. Rebalancing methods include adding or removing weights and adjusting pitch links or trim tabs.",
+    "id": "AMA-IIN-022",
+    "options": [
+      "Static balance sets the blade's center of gravity correctly, and dynamic balance is verified by tracking and vibration checks",
+      "Balance is only checked by weighing the whole helicopter",
+      "Rotor blades never need balancing"
+    ],
+    "stem": "What is the difference between static and dynamic balance of a rotor blade?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Helicopter landing gear can be simply a set of tubular metal skids, which absorb low-impact landings directly through the airframe. Many helicopters also have wheeled gear, and some have floats or skis.",
+    "id": "AMA-IIN-023",
+    "options": [
+      "Retractable tricycle gear with bogies",
+      "Tubular metal skids that absorb low-impact landings through the airframe",
+      "Fixed tail wheel gear only"
+    ],
+    "stem": "What kind of landing gear do many helicopters use instead of wheeled tricycle gear?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Helicopter structures are designed to give the helicopter its unique flight characteristics, with the fuselage, rotors, and landing gear arranged so the rotor system can provide lift and control in all directions.",
+    "id": "AMA-IIN-024",
+    "options": [
+      "To support the weight of the wings",
+      "To reduce the engine's power output",
+      "To give the helicopter its unique flight characteristics with lift and control from the rotor system"
+    ],
+    "stem": "What is the purpose of helicopter airframe structures?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "In forward flight the tail rotor becomes more aerodynamically efficient as the helicopter transitions from hover, producing translational thrust. This improves tail rotor effectiveness and reduces the power needed for antitorque.",
+    "id": "AMA-IIN-025",
+    "options": [
+      "The tail rotor stops working in forward flight",
+      "The tail rotor becomes more aerodynamically efficient during the transition from hover to forward flight",
+      "The main rotor stops producing torque"
+    ],
+    "stem": "What is translational thrust in a helicopter tail rotor?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "The Fenestron is a ducted fan tail rotor system built into the tail fin, and NOTAR uses air directed through the tail boom (no tail rotor) to counter torque. Both are alternatives to a conventional exposed tail rotor.",
+    "id": "AMA-IIN-026",
+    "options": [
+      "The Fenestron is a ducted fan in the tail fin; NOTAR uses air directed through the tail boom with no tail rotor",
+      "Both are types of main rotor heads",
+      "Both are engine exhaust systems"
+    ],
+    "stem": "What are the Fenestron and NOTAR systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "If lift exceeds weight, the helicopter climbs; if lift is less than weight, it descends; if lift equals weight, it remains at a constant altitude. This balance of forces governs vertical flight.",
+    "id": "AMA-IIN-027",
+    "options": [
+      "If lift exceeds weight, the helicopter climbs; if lift is less, it descends",
+      "The helicopter always climbs when power is applied",
+      "Weight has no effect on helicopter flight"
+    ],
+    "stem": "How do lift and weight determine whether a helicopter climbs or descends?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Retreating blade stall occurs at high forward speed when the retreating blade's angle of attack becomes too high and it stalls. It is avoided by not exceeding the never-exceed speed (Vne) and by proper rotor management.",
+    "id": "AMA-IIN-028",
+    "options": [
+      "The advancing blade stops producing lift",
+      "The tail rotor stalls in a hover",
+      "The retreating blade stalls at high forward speed when its angle of attack becomes too high"
+    ],
+    "stem": "What is retreating blade stall?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Transverse flow effect occurs during the transition to forward flight as the rotor disc moves through the air; the combined effects of dissymmetry of lift, gyroscopic precession, and transverse flow cause the nose to pitch up and the aircraft to roll, requiring forward and left cyclic input.",
+    "id": "AMA-IIN-029",
+    "options": [
+      "It stops the helicopter from moving forward",
+      "It increases tail rotor thrust",
+      "It causes the nose to pitch up and the aircraft to roll during the transition from hover to forward flight"
+    ],
+    "stem": "What is transverse flow effect?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "The swashplate transfers control inputs from the stationary flight controls to the rotating rotor head. The collective raises or lowers the whole swashplate, while the cyclic tilts it, changing blade pitch as the blades rotate.",
+    "id": "AMA-IIN-030",
+    "options": [
+      "It drives the tail rotor",
+      "It balances the rotor blades",
+      "It transfers collective and cyclic control inputs from the stationary controls to the rotating rotor head"
+    ],
+    "stem": "What is the function of the swashplate in a helicopter rotor system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "Rotor blade dampers (drag dampers) absorb the lead-lag motion of the blades as they move fore and aft on their drag hinges, damping oscillations caused by the Coriolis effect and preventing ground resonance.",
+    "id": "AMA-IIN-031",
+    "options": [
+      "They increase rotor speed",
+      "They damp the lead-lag (fore and aft) motion of the blades on their drag hinges",
+      "They heat the blades to prevent icing"
+    ],
+    "stem": "What is the purpose of rotor blade dampers?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Ground resonance is a destructive vibration that can occur on the ground when the rotor blades become out of phase with each other, usually after a landing or during run-up. It is prevented by proper blade dampers, correct tire pressure, and smooth landings.",
+    "id": "AMA-IIN-032",
+    "options": [
+      "A vibration that only occurs in flight",
+      "A normal vibration during engine start",
+      "A destructive vibration on the ground when rotor blades become out of phase with each other"
+    ],
+    "stem": "What is ground resonance in a helicopter?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Helicopter inspections include periodic maintenance inspections, daily checks, and special inspections of the rotor system, transmission, and controls. The handbook describes checking and safetying the system and periodic inspection requirements.",
+    "id": "AMA-IIN-033",
+    "options": [
+      "Only an annual inspection",
+      "No inspections are required for rotorcraft",
+      "Periodic maintenance inspections, daily checks, and special inspections of the rotor system, transmission, and controls"
+    ],
+    "stem": "What inspections are required for helicopters?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "Helicopter power systems include the engine (reciprocating or turbine), the clutch, and the transmission that delivers power to the main and tail rotors. Turbine-powered helicopters are common in larger aircraft; piston engines are common in light helicopters.",
+    "id": "AMA-IIN-034",
+    "options": [
+      "The engine, clutch, and transmission that deliver power to the main and tail rotors",
+      "Only the main rotor",
+      "Only the tail rotor"
+    ],
+    "stem": "What makes up a helicopter power system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "A dual rotor helicopter has two main rotors, often in tandem, turning in opposite directions so their torques cancel and no tail rotor is needed. A single rotor helicopter has one main rotor and a tail rotor for antitorque.",
+    "id": "AMA-IIN-035",
+    "options": [
+      "They are the same thing",
+      "A dual rotor helicopter has two engines",
+      "A dual rotor helicopter has two main rotors turning in opposite directions; a single rotor helicopter has one main rotor and a tail rotor"
+    ],
+    "stem": "What is the difference between a single rotor helicopter and a dual rotor helicopter?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "An autogyro is a rotorcraft whose rotor is not engine-driven in flight but turns by autorotation, while a propeller provides forward thrust. It is distinct from a helicopter, whose rotor is engine-driven.",
+    "id": "AMA-IIN-036",
+    "options": [
+      "An autogyro's rotor turns by autorotation in flight while a propeller provides thrust; a helicopter's rotor is engine-driven",
+      "An autogyro has no rotor at all",
+      "An autogyro is the same as a helicopter"
+    ],
+    "stem": "How does an autogyro differ from a helicopter?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "The tip-path plane is the plane formed by the tips of the rotor blades as they rotate. Tilting the tip-path plane with the cyclic control directs the rotor thrust and moves the helicopter.",
+    "id": "AMA-IIN-037",
+    "options": [
+      "The surface of the rotor blades",
+      "The angle of the tail rotor",
+      "The plane formed by the tips of the rotor blades as they rotate"
+    ],
+    "stem": "What is the tip-path plane of a helicopter rotor?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "If the pilot does not reduce collective pitch as the disc unloads (for example, in a low-G condition), the rotor can flap excessively and the mast can be damaged \u2014 a condition known as mast bumping. Proper collective management prevents it.",
+    "id": "AMA-IIN-038",
+    "options": [
+      "The helicopter climbs uncontrollably",
+      "The rotor can flap excessively and strike the mast, causing mast bumping",
+      "The tail rotor stops"
+    ],
+    "stem": "What happens if a helicopter pilot does not reduce collective pitch when the rotor disc unloads?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "A helicopter in rearward flight has lift straight up and weight straight down, with the horizontal lift component directed rearward. The rotor system must be managed so the aircraft remains stable in all flight conditions.",
+    "id": "AMA-IIN-039",
+    "options": [
+      "Lift acts forward and weight acts backward",
+      "Lift acts straight up and weight straight down, with the horizontal component directed rearward",
+      "The tail rotor provides all the lift"
+    ],
+    "stem": "How do the forces act on a helicopter in rearward flight?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "A vibration that appears once per main rotor revolution (1-per-rev) usually indicates a main rotor imbalance or a blade out of track. Higher-frequency vibrations point to the tail rotor or drive system.",
+    "id": "AMA-IIN-040",
+    "options": [
+      "A faulty tail rotor only",
+      "An engine failure",
+      "A main rotor imbalance or a blade out of track"
+    ],
+    "stem": "A helicopter develops a strong vibration once per main rotor revolution. What is the most likely cause?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 2,
+    "explanation": "Rotor blade tracking is checked by observing the blades' tip-path plane, often with a tracking flag or strobe, to verify all blades pass through the same plane. A blade out of track is adjusted by pitch link or trim tab changes.",
+    "id": "AMA-IIN-041",
+    "options": [
+      "By weighing each blade",
+      "By measuring rotor speed only",
+      "By observing the tip-path plane with a tracking flag or strobe to verify all blades pass through the same plane"
+    ],
+    "stem": "How is main rotor blade tracking checked?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 1,
+    "explanation": "The main rotor system is the largest and most critical part of a helicopter; it includes the rotor head, blades, swashplate, and controls. Its maintenance includes checking, safetying, and periodic inspections of all these components.",
+    "id": "AMA-IIN-042",
+    "options": [
+      "Only the engine",
+      "The rotor head, blades, swashplate, and controls",
+      "Only the landing gear"
+    ],
+    "stem": "What components make up the main rotor system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "Helicopter fuel systems supply fuel to the engine and must be inspected for leaks, contamination, and proper operation, just as on fixed-wing aircraft. The handbook covers helicopter fuel systems as part of rotorcraft maintenance.",
+    "id": "AMA-IIN-043",
+    "options": [
+      "They supply fuel to the engine and must be inspected for leaks and contamination",
+      "They supply fuel to the rotor blades",
+      "They are not inspected"
+    ],
+    "stem": "What is the function of a helicopter fuel system, and what maintenance does it need?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "During autorotation there is no torque reaction because no power is being supplied to the main rotor, so the tail rotor does not need to counter engine torque. The pilot still uses the pedals for directional control.",
+    "id": "AMA-IIN-044",
+    "options": [
+      "There is no torque reaction during autorotation because no power is supplied to the main rotor",
+      "Torque increases during autorotation",
+      "The tail rotor stops turning"
+    ],
+    "stem": "Why is there no torque reaction during autorotation?",
+    "test": "airframe"
+  },
+  {
+    "area": "Rotorcraft Fundamentals",
+    "areaCode": "AM.II.N",
+    "citation": "FAA-H-8083-31, Ch. 2",
+    "correctIndex": 0,
+    "explanation": "A technician checking a helicopter rotor system should inspect the blades for damage, check tracking and balance, inspect the swashplate and pitch links, verify the transmission and clutch operate correctly, and follow the manufacturer's inspection procedures.",
+    "id": "AMA-IIN-045",
+    "options": [
+      "Inspect blades for damage, check tracking and balance, inspect the swashplate and pitch links, and verify transmission and clutch operation",
+      "Check only the tire pressure",
+      "Replace the rotor blades at every inspection"
+    ],
+    "stem": "What should a technician check during a helicopter main rotor system inspection?",
+    "test": "airframe"
+  }
+]

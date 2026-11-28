@@ -1,0 +1,527 @@
+[
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Clear ice forms when large droplets flow out over the surface and freeze as a smooth, hard, heavy, tenacious sheet. It is difficult to remove with deicing equipment.",
+    "id": "AMA-IIL-001",
+    "options": [
+      "Large droplets flow out and freeze as a smooth, hard, heavy sheet",
+      "Small droplets freeze rapidly before spreading, trapping air",
+      "Snow mixes with rain on the surface"
+    ],
+    "stem": "How does clear ice form on an aircraft surface?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "Rime ice forms when small droplets freeze rapidly before spreading, trapping air and giving a white appearance. It is lighter than clear ice but its rough shape reduces airfoil efficiency, increasing drag and reducing lift. It is brittle and more easily removed than clear ice.",
+    "id": "AMA-IIL-002",
+    "options": [
+      "It is hard, heavy, and difficult to remove",
+      "It is white, rough, and lighter than clear ice, and reduces airfoil efficiency",
+      "It forms only on the propellers"
+    ],
+    "stem": "What are the characteristics of rime ice?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Ice may be expected whenever there is visible moisture in the air and the temperature is near or below freezing. Carburetor icing is the exception \u2014 it can occur in warm weather with no visible moisture.",
+    "id": "AMA-IIL-003",
+    "options": [
+      "When there is visible moisture in the air and the temperature is near or below freezing",
+      "Only when it is snowing heavily",
+      "Only below 0 \u00b0F"
+    ],
+    "stem": "When can ice be expected to form on an aircraft in flight?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Ice creates two basic hazards: malformation of the airfoil that decreases lift, and the additional weight and unequal formation that can unbalance the aircraft and make it hard to control.",
+    "id": "AMA-IIL-004",
+    "options": [
+      "Increased engine power and better climb performance",
+      "Improved radio reception",
+      "Airfoil malformation that decreases lift, and added weight and unbalance that make control difficult"
+    ],
+    "stem": "What are the two basic hazards of ice forming on an aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Ice buildup increases drag and reduces lift, increases stall speed, and can more than double landing distances because of higher landing speeds. Abrupt maneuvering and steep turns at low speeds must be avoided with ice accumulation.",
+    "id": "AMA-IIL-005",
+    "options": [
+      "Lift decreases, drag increases, stall speed increases, and landing distances can double",
+      "Lift increases and stall speed decreases",
+      "Fuel consumption decreases"
+    ],
+    "stem": "How does structural icing affect aircraft performance?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "Ice, snow, and slush breaking off can cause engine failure and structural damage. Fuselage aft-mounted engines are particularly susceptible to this foreign object damage, though wing-mounted engines are not excluded.",
+    "id": "AMA-IIL-006",
+    "options": [
+      "Ice only affects the wings",
+      "Chunks of ice breaking off can enter engines and cause surge, vibration, and thrust loss",
+      "Ice improves engine performance"
+    ],
+    "stem": "Why is ice on the wings dangerous to engines during takeoff?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Ice and rain protection systems keep ice from forming on wing and stabilizer leading edges, engine cowl leading edges, propellers, spinners, air data probes, flight deck windows, water and waste lines, and antennas.",
+    "id": "AMA-IIL-007",
+    "options": [
+      "Only the landing gear",
+      "Only the fuselage skin",
+      "Wing and stabilizer leading edges, engine cowls, propellers, air data probes, windows, and antennas"
+    ],
+    "stem": "Which aircraft components are protected by ice and rain protection systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "Ice detector sensors warn the flight crew of icing conditions; an annunciator light comes on, and on some aircraft the system automatically turns on the wing anti-ice systems when icing is detected.",
+    "id": "AMA-IIL-008",
+    "options": [
+      "They remove ice from the wings",
+      "They warn the flight crew with an annunciator light and may automatically activate wing anti-ice systems",
+      "They measure outside air temperature only"
+    ],
+    "stem": "What is the function of an ice detector system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "Anti-icing prevents ice from forming by heating the surface so water evaporates on impingement or the surface stays running wet. Deicing removes ice after it begins to accumulate, typically on wing and stabilizer leading edges.",
+    "id": "AMA-IIL-009",
+    "options": [
+      "Anti-icing and deicing are the same thing",
+      "Anti-icing prevents ice from forming; deicing removes ice after it accumulates",
+      "Anti-icing removes ice and deicing prevents it"
+    ],
+    "stem": "What is the difference between anti-icing and deicing?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "The most common wing anti-icing systems are thermal pneumatic (hot bleed air), thermal electric, and fluid (weeping wing). Pneumatic deice boots are deicing systems, not anti-icing.",
+    "id": "AMA-IIL-010",
+    "options": [
+      "Pneumatic deice boots only",
+      "Thermal pneumatic, thermal electric, and fluid (weeping wing) systems",
+      "Windshield wipers"
+    ],
+    "stem": "What are the most common wing anti-icing systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Thermal pneumatic anti-ice uses hot bleed air from the engines to heat the leading edges. Thermal electric uses electrical heating elements, and fluid systems use a freezing-point-depressant liquid.",
+    "id": "AMA-IIL-011",
+    "options": [
+      "Hot bleed air from the engines heats the leading edges",
+      "Electrical resistance heaters in the leading edge",
+      "A chemical fluid sprayed on the wings"
+    ],
+    "stem": "How does a thermal pneumatic wing anti-ice system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "In thermal electric anti-ice, current flows through heating elements to heat the surface. It is used on most air data probes, such as pitot tubes and angle-of-attack sensors, and on some leading edges.",
+    "id": "AMA-IIL-012",
+    "options": [
+      "Hot air is blown through the leading edge",
+      "Fluid is wept through porous panels",
+      "Current flows through heating elements to heat the surface"
+    ],
+    "stem": "How does thermal electric anti-icing work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Pitot heat must be on in icing conditions so the pitot tube does not ice over and give false airspeed readings. On the ground, pitot heat is often inhibited or turned off to avoid overheating the tube when there is no airflow.",
+    "id": "AMA-IIL-013",
+    "options": [
+      "To warm the cabin",
+      "To deice the wings",
+      "To prevent the pitot tube from icing over and giving false airspeed readings"
+    ],
+    "stem": "Why is pitot heat used?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Pneumatic deice boots are rubber boots on the leading edges that inflate in short sections to crack and shed accumulated ice. Only short sections are inflated at a time to keep the disturbance small.",
+    "id": "AMA-IIL-014",
+    "options": [
+      "They inflate in short sections to crack and shed accumulated ice",
+      "They heat the leading edge with hot air",
+      "They spray antifreeze fluid on the wings"
+    ],
+    "stem": "How do pneumatic deice boots remove ice?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "When not inflated, deice boots are held tight against the wings by vacuum (suction) from the pump through the check valve manifold and vacuum regulator. The deflate valve controls this suction.",
+    "id": "AMA-IIL-015",
+    "options": [
+      "They are glued flat with adhesive",
+      "Spring tension holds them flat",
+      "Vacuum (suction) from the air pump holds them tight against the surface"
+    ],
+    "stem": "How are pneumatic deice boots held tight against the wing when they are not inflated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "A timer routes air to different deice boots in sequence and controls inflation and deflation, so boots inflate one set at a time. A distributor valve directs the air to the assigned set of boots.",
+    "id": "AMA-IIL-016",
+    "options": [
+      "The pilot's manual pump handle",
+      "A timer that routes air to different boot sets in sequence and controls inflation and deflation",
+      "The outflow valve"
+    ],
+    "stem": "What controls the inflation sequence of pneumatic deice boots?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Deice boot air pressure is regulated \u2014 typically to about 17 psi in the system described \u2014 and check valves prevent backflow. Unregulated pressure could overinflate and damage the boots.",
+    "id": "AMA-IIL-017",
+    "options": [
+      "It is regulated to a specified pressure so the boots are not overinflated",
+      "It is supplied at full engine bleed pressure",
+      "It is not regulated at all"
+    ],
+    "stem": "Why is deice boot system air pressure regulated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "On turbine aircraft the source of deice boot operating air is engine bleed air; on older or piston aircraft it may be an engine-driven air pump. The deflate valve is solenoid-operated and energizes to close, letting pressure build to the boots.",
+    "id": "AMA-IIL-018",
+    "options": [
+      "Engine bleed air on turbine aircraft, or an engine-driven air pump on older aircraft",
+      "The cabin pressurization system",
+      "The oxygen system"
+    ],
+    "stem": "What is the source of operating air for pneumatic deice boot systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "TKS weeping wing systems use formed titanium panels with tiny holes; a pump delivers antifreeze fluid that weeps out, depresses the freezing point of water, breaks the bond between ice and the surface, and lets airflow carry the ice away.",
+    "id": "AMA-IIL-019",
+    "options": [
+      "Hot air heats the panels",
+      "Rubber boots inflate to crack the ice",
+      "Antifreeze fluid weeps through porous titanium panels, depressing the freezing point and breaking the ice bond"
+    ],
+    "stem": "How does a TKS weeping wing ice protection system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "The TKS system has a fluid reservoir, pump, control valve, filter, and relief valve. It is used primarily on smaller aircraft and some are certified for flight into known icing.",
+    "id": "AMA-IIL-020",
+    "options": [
+      "A vacuum pump and timer",
+      "A fluid reservoir, pump, control valve, filter, and relief valve",
+      "A bleed air manifold and heat exchanger"
+    ],
+    "stem": "What components make up a TKS weeping wing system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Propeller deice boots are electrically heated boots on the propeller blades, and a slinger ring in the spinner distributes fluid or heat. Electrothermal systems are also used on propeller spinners to prevent ice buildup there.",
+    "id": "AMA-IIL-021",
+    "options": [
+      "Electrically heated boots on the blades and a slinger ring in the spinner",
+      "Pneumatic boots inflated by bleed air",
+      "A chemical spray from the spinner"
+    ],
+    "stem": "How are propellers protected from ice?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Windshield heat systems use electrical heating elements in the windshield, controlled by low/high heat relays and a temperature controller, to keep the windshield clear of ice and fog. Some older laminated windshields use hot air between the plies.",
+    "id": "AMA-IIL-022",
+    "options": [
+      "Hot engine oil circulated through the windshield",
+      "Windshield wipers only",
+      "Electrical heating elements in the windshield, controlled by heat relays and a temperature controller"
+    ],
+    "stem": "How does an electrically heated windshield work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Pneumatic windshield heat systems using hot air between the glass plies are effective but are not approved for flight into known icing conditions, so they are not effective anti-ice for icing flight. Small aircraft may use ducted warm air to defrost and defog.",
+    "id": "AMA-IIL-023",
+    "options": [
+      "They are not approved for flight into known icing conditions",
+      "They use too much electrical power",
+      "They only work on the ground"
+    ],
+    "stem": "What is the limitation of pneumatic (hot air) windshield heat systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Rain repellent is a chemical sprayed through nozzles onto the outside of the windshield; it prevents rain from wetting the glass and improves visibility. It is part of the rain control system along with wipers and windshield heat.",
+    "id": "AMA-IIL-024",
+    "options": [
+      "A type of windshield wiper blade",
+      "A heated air jet that dries the windshield",
+      "A chemical sprayed onto the outside of the windshield to repel rain and improve visibility"
+    ],
+    "stem": "What is windshield rain repellent, and how is it applied?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "Windshield wipers, like automobile wipers, mechanically clear rain from the windshield. They are used together with windshield heat and rain repellent on many aircraft.",
+    "id": "AMA-IIL-025",
+    "options": [
+      "They heat the windshield",
+      "They mechanically wipe rain from the windshield surface",
+      "They spray antifreeze on the glass"
+    ],
+    "stem": "What is the function of the windshield wiper system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Water and waste system lines and drains are protected with electrical heaters \u2014 heater blankets, inline heaters, and heater boots \u2014 controlled by thermostats. Heaters turn on below freezing (about 45 \u00b0F) and off when the temperature reaches a safe level (about 60 \u00b0F).",
+    "id": "AMA-IIL-026",
+    "options": [
+      "Hot bleed air blown through the cabin",
+      "Antifreeze fluid added to the potable water",
+      "Electrical heaters on the water lines, drain lines, and drain masts, controlled by thermostats"
+    ],
+    "stem": "How are aircraft water and waste system lines protected from freezing?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "In the water supply line heater system, heaters turn on when the temperature falls below about 45 \u00b0F (7 \u00b0C) and off when it rises above about 60 \u00b0F (15 \u00b0C), keeping the lines from freezing without overheating them.",
+    "id": "AMA-IIL-027",
+    "options": [
+      "Heaters run continuously at all temperatures",
+      "Heaters turn on only above 60 \u00b0F",
+      "Heaters turn on below about 45 \u00b0F and off above about 60 \u00b0F"
+    ],
+    "stem": "At what temperatures do water supply line heaters switch on and off?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "Mixed clear and rime icing can form rapidly when water drops vary in size or liquid drops intermingle with snow or ice particles. Ice particles become embedded in clear ice, building a rough, sometimes mushroom-shaped accumulation on leading edges.",
+    "id": "AMA-IIL-028",
+    "options": [
+      "The temperature rises above freezing",
+      "The aircraft flies faster",
+      "Water drops vary in size or liquid drops intermingle with snow or ice particles"
+    ],
+    "stem": "When does mixed clear and rime icing form?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "Supercooled water droplets can remain liquid below freezing because of surface tension; when aircraft surfaces disturb them, they immediately turn to ice on the surfaces. This is why ice can build rapidly in visible moisture at freezing temperatures.",
+    "id": "AMA-IIL-029",
+    "options": [
+      "They can remain liquid below freezing until disturbed by an aircraft surface, then freeze immediately",
+      "They evaporate instantly",
+      "They are already frozen before impact"
+    ],
+    "stem": "Why are supercooled water droplets dangerous to aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "On modern aircraft, many ice protection systems are automatically controlled by the ice detection system and onboard computers. The crew can also operate them manually, and the built-in test (BITE) in the anti-ice computer checks the system.",
+    "id": "AMA-IIL-030",
+    "options": [
+      "They are always operated manually by the pilot",
+      "They are often automatically controlled by the ice detection system and onboard computers",
+      "They operate only on the ground"
+    ],
+    "stem": "How are ice protection systems controlled on modern aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "A deice boot system needs check valves to prevent backflow and a pressure regulator to control boot pressure, plus a timer, distributor valve, and deflate valve. Without check valves, air could flow back and the boots would not hold or inflate properly.",
+    "id": "AMA-IIL-031",
+    "options": [
+      "An accumulator and a hand pump",
+      "A relief valve only",
+      "Check valves to prevent backflow and a pressure regulator to control boot pressure"
+    ],
+    "stem": "What components are essential in all pneumatic deice boot systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 0,
+    "explanation": "The deflate valve is a solenoid-operated valve that, when energized, closes to stop suction and allow pressure to build to the boots; when de-energized it connects the boots to suction to hold them flat. The timer controls its operation.",
+    "id": "AMA-IIL-032",
+    "options": [
+      "It is a solenoid valve that closes to allow boot inflation and opens to suction to hold boots flat",
+      "It relieves excess pressure from the system",
+      "It filters the air supply"
+    ],
+    "stem": "What is the function of the deflate valve in a pneumatic deice boot system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "Air data probes \u2014 pitot tubes, angle-of-attack sensors, and total air temperature probes \u2014 use thermal electric anti-ice so they give accurate readings in icing conditions. Iced probes cause false instrument readings.",
+    "id": "AMA-IIL-033",
+    "options": [
+      "Pneumatic boots inflate on the probes",
+      "Thermal electric heating elements keep the probes ice-free so readings stay accurate",
+      "Fluid is sprayed on the probes"
+    ],
+    "stem": "How are air data probes protected from ice?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 2,
+    "explanation": "The wing anti-ice (WAI) system heats the wing leading edges or slats to prevent ice formation. On some aircraft the ice detection system automatically turns on WAI when icing is detected.",
+    "id": "AMA-IIL-034",
+    "options": [
+      "It removes ice from the propellers",
+      "It heats the cabin windows",
+      "It prevents ice from forming on the wing leading edges or slats"
+    ],
+    "stem": "What does the wing anti-ice (WAI) system protect?",
+    "test": "airframe"
+  },
+  {
+    "area": "Ice and Rain Control Systems",
+    "areaCode": "AM.II.L",
+    "citation": "FAA-H-8083-31, Ch. 15",
+    "correctIndex": 1,
+    "explanation": "A technician troubleshooting a deice boot that will not inflate should check the air supply (pump or bleed air), the timer and distributor valve, the deflate valve, and the boot itself for leaks or damage \u2014 following the manufacturer's troubleshooting procedures.",
+    "id": "AMA-IIL-035",
+    "options": [
+      "Replace the windshield wipers",
+      "Check the air supply, timer, distributor and deflate valves, and the boots for leaks or damage",
+      "Increase the engine power"
+    ],
+    "stem": "A pneumatic deice boot will not inflate. What should the technician check first?",
+    "test": "airframe"
+  }
+]

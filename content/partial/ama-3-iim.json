@@ -1,0 +1,527 @@
+[
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "A fire zone is an area or region of an aircraft designated by the manufacturer, typically a powerplant compartment, that is protected by a fixed fire protection system. Zones are classified based on airflow and the difficulty of extinguishing a fire there.",
+    "id": "AMA-IIM-001",
+    "options": [
+      "Any area where a fire has occurred",
+      "The area around a portable fire extinguisher",
+      "An area of the aircraft designated by the manufacturer and protected by a fixed fire protection system"
+    ],
+    "stem": "What is a fire zone on an aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "The three common fire detection systems are the thermal switch, thermocouple, and continuous-loop systems. Older aircraft often have thermal switch or thermocouple systems; continuous-loop systems are common on modern aircraft.",
+    "id": "AMA-IIM-002",
+    "options": [
+      "Thermal switch, thermocouple, and continuous-loop systems",
+      "Smoke detector, heat detector, and flame detector only",
+      "Pressure switch, temperature gauge, and warning light"
+    ],
+    "stem": "What are the three most common aircraft fire detection systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "A thermal switch system uses spot-type temperature detectors that close (or open) at a set temperature, completing a circuit that lights a warning. Thermal switches are simple on/off devices, not rate-of-rise devices like thermocouples.",
+    "id": "AMA-IIM-003",
+    "options": [
+      "Spot-type temperature detectors that activate at a set temperature",
+      "Detectors that measure the rate of temperature rise",
+      "Detectors that sense smoke particles"
+    ],
+    "stem": "How does a thermal switch fire detection system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "A thermocouple is made of two dissimilar metals joined at a hot junction exposed to fire heat and a reference junction in a protected housing. Rapid temperature rise generates a current that, above about 4 milliamperes, energizes a sensitive relay and then a slave relay to light the warning.",
+    "id": "AMA-IIM-004",
+    "options": [
+      "A bimetallic strip that bends to close a switch",
+      "Two dissimilar metals joined at a hot junction; rapid heating generates a current that triggers relays and a warning light",
+      "A gas-filled tube that expands with heat"
+    ],
+    "stem": "How does a thermocouple fire warning system detect a fire?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "The thermocouple system depends on the rate of temperature rise, not on reaching a fixed temperature. A slow temperature rise, such as from normal engine operation, does not generate enough current to trip the relays.",
+    "id": "AMA-IIM-005",
+    "options": [
+      "It responds only to smoke",
+      "It responds to the rate of temperature rise, not to a fixed temperature",
+      "It responds to a fixed temperature of 500 \u00b0F"
+    ],
+    "stem": "What does a thermocouple fire detection system respond to?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "A continuous-loop detector permits more complete coverage of a fire zone than spot detectors, because the sensing element runs throughout the zone. Two widely used types are the thermistor type (Kidde and Fenwal) and the pneumatic type.",
+    "id": "AMA-IIM-006",
+    "options": [
+      "It is cheaper to install",
+      "It provides more complete coverage of a fire zone than spot-type detectors",
+      "It needs no electrical power"
+    ],
+    "stem": "What is the advantage of a continuous-loop fire detection system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "The Fenwal system uses a slender Inconel tube packed with a ceramic-like material and a conductor. When heated, the material's resistance drops, current flows, and the alarm triggers. If the temperature falls below the set point, the system resets and can detect a later fire.",
+    "id": "AMA-IIM-007",
+    "options": [
+      "A slender Inconel tube packed with material whose resistance drops when heated, allowing current to flow and trigger the alarm",
+      "Two wires embedded in a ceramic bead",
+      "A gas-filled tube that expands with heat"
+    ],
+    "stem": "How does the Fenwal continuous-loop fire detection system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "In the Kidde continuous-loop system, two wires are embedded in a thermistor material inside an Inconel tube. Heat lowers the material's resistance, current flows between the wires, and the fire detection control unit triggers the warning. The system can be tested for continuity and integrity.",
+    "id": "AMA-IIM-008",
+    "options": [
+      "A single wire that melts at high temperature",
+      "A pneumatic tube that expands with heat",
+      "Two wires in a thermistor material inside an Inconel tube; heat lowers resistance so current flows and triggers the warning"
+    ],
+    "stem": "How does the Kidde continuous-loop fire detection system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Pneumatic continuous-loop systems use a fixed-volume sensor tube filled with gas; heat increases the gas pressure, which actuates a diaphragm and switch. A leak in the tube causes a loss of pressure that signals a lack of detector integrity.",
+    "id": "AMA-IIM-009",
+    "options": [
+      "Heat melts a fusible link",
+      "Heat changes the resistance of a thermistor",
+      "Heat increases gas pressure in a fixed-volume sensor tube, actuating a switch; a leak signals loss of detector integrity"
+    ],
+    "stem": "How does a pneumatic continuous-loop fire detection system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "The fire detection control unit (fire detection card) houses the electronic resistance monitoring and alarm output circuits for individual hazard areas in a hermetically sealed unit. It monitors the loops and drives the warnings.",
+    "id": "AMA-IIM-010",
+    "options": [
+      "It houses the resistance monitoring and alarm output circuits for the fire detection loops",
+      "It discharges the fire extinguishing agent",
+      "It supplies power to the engines"
+    ],
+    "stem": "What is the function of the fire detection control unit?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "A continuous-loop system can be tested by a test circuit that checks the integrity of the sensing element and the warning circuits. The test simulates a fire condition or checks loop resistance to confirm the system will warn when needed.",
+    "id": "AMA-IIM-011",
+    "options": [
+      "By a test circuit that checks sensing element integrity and the warning circuits",
+      "By lighting a fire in the engine compartment",
+      "By removing the sensing element"
+    ],
+    "stem": "How is a continuous-loop fire detection system tested?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "Halon has been the fire extinguishing agent of choice in aviation. Two types are employed: Halon 1211 and Halon 1301. Halon is effective but its production is restricted for environmental reasons, so alternatives are also used.",
+    "id": "AMA-IIM-012",
+    "options": [
+      "Water only",
+      "Halon (Halon 1211 and Halon 1301)",
+      "Dry sand"
+    ],
+    "stem": "What fire extinguishing agent has been most widely used in aviation, and which two types are employed?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Fire classes are: Class A \u2014 ordinary combustibles; Class B \u2014 flammable liquids; Class C \u2014 energized electrical equipment; Class D \u2014 combustible metals. The extinguishing agent must suit the class of fire.",
+    "id": "AMA-IIM-013",
+    "options": [
+      "Class 1, Class 2, and Class 3 only",
+      "Class X and Class Y",
+      "Class A ordinary combustibles, Class B flammable liquids, Class C energized electrical equipment, Class D combustible metals"
+    ],
+    "stem": "What are the four classes of fire?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "A Class C fire involves energized electrical equipment. Water must not be used on it because water conducts electricity; Halon or CO2 are suitable agents for electrical fires.",
+    "id": "AMA-IIM-014",
+    "options": [
+      "Energized electrical equipment",
+      "Ordinary wood and paper",
+      "Flammable liquids"
+    ],
+    "stem": "What type of fire is a Class C fire?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "Extinguishing agent containers (bottles) are checked periodically for pressure; nitrogen pressure inside the bottle pushes the agent out when discharged. A low pressure reading means the bottle must be serviced or replaced.",
+    "id": "AMA-IIM-015",
+    "options": [
+      "The container pressure is checked periodically; nitrogen pressure pushes the agent out on discharge",
+      "The bottle is weighed once a year only",
+      "The bottle is never inspected after installation"
+    ],
+    "stem": "How are fire extinguisher agent containers maintained?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Discharge cartridges have a service life; when a cartridge is removed from a discharge valve, it must be handled and replaced per the manufacturer's instructions, and the bottle must not be left with a missing or expired cartridge.",
+    "id": "AMA-IIM-016",
+    "options": [
+      "They last forever and never need replacement",
+      "They are replaced only after a fire",
+      "They have a limited service life and must be replaced per the manufacturer's instructions"
+    ],
+    "stem": "What must a technician know about fire extinguisher discharge cartridges?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Some extinguisher bottles can be discharged into multiple compartments; the flow is directed by discharge valves to the selected zone, such as an engine or cargo compartment. The flight deck indications include master warning lights and a fire warning aural alert.",
+    "id": "AMA-IIM-017",
+    "options": [
+      "The agent is released into the cabin only",
+      "The bottle explodes to spread the agent",
+      "The agent is directed by discharge valves to the selected compartment, and master warning lights and an aural alert activate"
+    ],
+    "stem": "How does a fixed fire extinguishing system deliver agent to a fire in one compartment?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "Cargo and baggage compartment fire detection uses smoke detectors and, in some installations, overheat detection. When smoke is detected, the crew is warned at the pilot or flight engineer station so the extinguishing system can be activated.",
+    "id": "AMA-IIM-018",
+    "options": [
+      "Temperature gauges in the cabin",
+      "Smoke detectors warn the crew at the flight deck or flight engineer station",
+      "The passengers report it"
+    ],
+    "stem": "How is a fire in a cargo or baggage compartment detected?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "Lavatories on transport aircraft must have smoke detectors and a built-in fire extinguisher that discharges automatically into the lavatory waste compartment. The detector warns at the lavatory and at flight attendant stations.",
+    "id": "AMA-IIM-019",
+    "options": [
+      "A portable water extinguisher only",
+      "A smoke detector and a built-in automatic fire extinguisher in the lavatory",
+      "No fire protection is required"
+    ],
+    "stem": "What fire protection is required in an aircraft lavatory?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "When the lavatory smoke detector senses smoke, the alarm LED (red) stays on, the lavatory master call light flashes, a pop-up window shows, and the lavatory call chime operates. The crew can reset the call with the reset switch.",
+    "id": "AMA-IIM-020",
+    "options": [
+      "Nothing happens until the crew checks the lavatory",
+      "The red alarm LED stays on, the lavatory call light flashes, and the call chime operates",
+      "The cabin lights turn off"
+    ],
+    "stem": "What indications occur when a lavatory smoke detector senses smoke?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "Overheat detectors warn of an overheat condition before a fire starts, for example in bleed air ducts or wheel wells. They are part of the fire protection system and use similar sensing elements to fire detectors.",
+    "id": "AMA-IIM-021",
+    "options": [
+      "They warn of an overheat condition before a fire starts",
+      "They extinguish fires automatically",
+      "They measure cabin temperature"
+    ],
+    "stem": "What is the purpose of an overheat detector?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "A single-loop fault can be confirmed by selecting single-loop operation to verify a possible fire or overheat condition. Dual-loop systems require both loops to agree before warning, reducing false alarms.",
+    "id": "AMA-IIM-022",
+    "options": [
+      "The system shuts down automatically",
+      "The other loop is removed",
+      "The crew can select single-loop operation to confirm the possible fire or overheat condition"
+    ],
+    "stem": "How can a possible fire warning be confirmed on a dual-loop continuous-loop detection system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Fire detection system maintenance includes inspection and visual checks of sensing elements, wiring, and control units. Loose nuts should be retorqued to the specified value, and damaged sensing elements must be replaced \u2014 never repaired by splicing.",
+    "id": "AMA-IIM-023",
+    "options": [
+      "Paint over the sensing elements",
+      "Ignore the system until a warning occurs",
+      "Inspect sensing elements, wiring, and control units; retorque loose nuts to the specified value; replace damaged elements"
+    ],
+    "stem": "What does fire detection system maintenance include?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Troubleshooting a continuous-loop system includes checking loop resistance and continuity, the fire detection control unit, and wiring for shorts or opens. A loop that reads open or shorted indicates a faulty sensing element or wiring that must be replaced.",
+    "id": "AMA-IIM-024",
+    "options": [
+      "Replace the engines",
+      "Drain the hydraulic system",
+      "Check loop resistance and continuity, the control unit, and wiring for shorts or opens"
+    ],
+    "stem": "How is a continuous-loop fire detection system troubleshot?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Fire prevention includes keeping sound-proofing and lagging materials from becoming soaked with flammable fluids, since they can become highly flammable. Good housekeeping and keeping flammable materials away from hot surfaces are essential.",
+    "id": "AMA-IIM-025",
+    "options": [
+      "Store fuel in the cabin",
+      "Ignore fluid leaks in the engine compartment",
+      "Keep sound-proofing and lagging materials from becoming soaked with flammable fluids"
+    ],
+    "stem": "What is an important fire prevention practice in aircraft maintenance?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "Portable fire extinguishers in the cabin are typically Halon or water types. Halon is effective on most fire classes and leaves little residue; water extinguishers are used only where appropriate (never on energized electrical fires).",
+    "id": "AMA-IIM-026",
+    "options": [
+      "Only dry chemical types",
+      "Halon or water types, chosen for the class of fire expected",
+      "Only foam types"
+    ],
+    "stem": "What types of portable fire extinguishers are commonly carried in aircraft cabins?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "Smoke detectors sense smoke particles in the air, while overheat detectors sense excessive temperature. Both are used in different areas: smoke detectors in cargo compartments and lavatories, overheat detectors in engine and bleed-air areas.",
+    "id": "AMA-IIM-027",
+    "options": [
+      "Smoke detectors sense smoke particles; overheat detectors sense excessive temperature",
+      "They are the same device",
+      "Smoke detectors sense heat and overheat detectors sense smoke"
+    ],
+    "stem": "How do smoke detectors differ from overheat detectors?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "If the detector develops a leak, the pneumatic system signals a lack of detector integrity, so the crew knows the detector cannot be trusted. The system then does not give a false fire warning, but it must be repaired before flight.",
+    "id": "AMA-IIM-028",
+    "options": [
+      "The system gives a fire warning",
+      "The system signals a lack of detector integrity",
+      "Nothing happens"
+    ],
+    "stem": "What happens if a pneumatic continuous-loop fire detector develops a leak?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "The slave relay controls the warning lights and is energized by the aircraft power system through the sensitive relay when the thermocouple current exceeds about 4 milliamperes. The thermocouples control the sensitive relay.",
+    "id": "AMA-IIM-029",
+    "options": [
+      "The thermocouple directly lights the warning lamp",
+      "The slave relay controls the warning lights",
+      "The sensitive relay discharges the extinguisher"
+    ],
+    "stem": "In a thermocouple fire warning circuit, what does the slave relay do?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "The number of thermocouples in a circuit depends on the size of the fire zones and the manufacturer's design. Several thermocouples are wired in series with each other and with the relays.",
+    "id": "AMA-IIM-030",
+    "options": [
+      "Always exactly two thermocouples",
+      "Always exactly ten thermocouples",
+      "It depends on the size of the fire zones and the manufacturer's design"
+    ],
+    "stem": "How many thermocouples are used in a thermocouple fire detection circuit?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Fire zones in powerplant compartments are classified based on airflow through the compartment and how difficult it is to get extinguishing agent to the fire. Areas with structural formers that block agent flow are classified differently from open areas.",
+    "id": "AMA-IIM-031",
+    "options": [
+      "Based on the color of the compartment",
+      "Based on the size of the engine only",
+      "Based on airflow through the compartment and the difficulty of delivering extinguishing agent to a fire there"
+    ],
+    "stem": "How are powerplant fire zones classified?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 1,
+    "explanation": "When a fire is detected, the flight deck indications are master warning lights coming on and the fire warning aural alert sounding, so the crew can identify the affected zone and discharge the extinguisher.",
+    "id": "AMA-IIM-032",
+    "options": [
+      "Only a small green light comes on",
+      "Master warning lights come on and the fire warning aural alert sounds",
+      "The cabin lights dim"
+    ],
+    "stem": "What indications occur in the flight deck when a fire is detected?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "The sensing elements of a continuous-loop system must be installed without kinks or sharp bends, supported by clamps, and kept clear of chafing points. A sensing element that must be removed for engine maintenance must be reinstalled and tested correctly.",
+    "id": "AMA-IIM-033",
+    "options": [
+      "Install them without kinks or sharp bends, support them with clamps, and keep them clear of chafing",
+      "Bend them sharply to fit around components",
+      "Leave them loose in the compartment"
+    ],
+    "stem": "What installation precautions apply to continuous-loop fire detection sensing elements?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 2,
+    "explanation": "Carbon dioxide is used as an extinguishing agent in some systems, but Halon has been the agent of choice in aviation because it is effective at low concentrations and leaves little residue. CO2 works by displacing oxygen.",
+    "id": "AMA-IIM-034",
+    "options": [
+      "Carbon dioxide adds oxygen to the fire",
+      "Carbon dioxide is used only for Class A fires",
+      "Carbon dioxide displaces oxygen to smother the fire; Halon has been the agent of choice in aviation"
+    ],
+    "stem": "How does carbon dioxide work as a fire extinguishing agent?",
+    "test": "airframe"
+  },
+  {
+    "area": "Airframe Fire Protection Systems",
+    "areaCode": "AM.II.M",
+    "citation": "FAA-H-8083-31, Ch. 17",
+    "correctIndex": 0,
+    "explanation": "A fire warning that will not reset, or a loop that fails its integrity test, indicates a fault in the sensing element, wiring, or control unit. The technician should troubleshoot the loop and control unit per the manufacturer's procedures and replace the faulty element.",
+    "id": "AMA-IIM-035",
+    "options": [
+      "Troubleshoot the sensing element, wiring, and control unit per the manufacturer's procedures",
+      "Ignore the warning and dispatch the aircraft",
+      "Reset the warning and fly without further checks"
+    ],
+    "stem": "A fire warning light stays on after the test button is released and the loop fails its integrity check. What should the technician do?",
+    "test": "airframe"
+  }
+]

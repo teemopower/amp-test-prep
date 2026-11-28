@@ -1,0 +1,30 @@
+// Gradle init script for local builds in this VM (installed by
+// scripts/local-aab-build.sh into $GRADLE_USER_HOME/init.d/).
+//
+// The VM's egress proxy resets Java TLS connections to Maven hosts
+// (repo.maven.apache.org, dl.google.com, plugins.gradle.org) — Gradle's
+// HttpClient gets "Connection reset" while curl/Python work fine. The
+// local caching Maven proxy (scripts/maven-proxy.py, port 18080) fetches
+// with Python through the egress proxy; Gradle talks plain HTTP to it on
+// localhost, which Java handles fine.
+//
+// beforeSettings is required: the settings script itself applies plugins
+// (Foojay toolchain resolver), so the repos must exist before the settings
+// script is evaluated. Maven Central (repo.maven.apache.org) is dropped
+// entirely — a failed repo aborts resolution before later repos are tried.
+def P = 'http://localhost:18080'
+// Gradle 9 refuses plain-HTTP repositories unless allowInsecureProtocol is
+// set — without it the repos are rejected at configuration time and no
+// request is ever made (which is why the proxy saw zero traffic).
+beforeSettings { settings ->
+  settings.pluginManagement.repositories.clear()
+  settings.pluginManagement.repositories.maven { url "${P}/plugins/"; allowInsecureProtocol = true }
+  settings.pluginManagement.repositories.maven { url "${P}/central/"; allowInsecureProtocol = true }
+  settings.pluginManagement.repositories.maven { url "${P}/google/"; allowInsecureProtocol = true }
+}
+allprojects {
+  repositories.clear()
+  repositories.maven { url "${P}/central/"; allowInsecureProtocol = true }
+  repositories.maven { url "${P}/google/"; allowInsecureProtocol = true }
+  repositories.maven { url "${P}/plugins/"; allowInsecureProtocol = true }
+}

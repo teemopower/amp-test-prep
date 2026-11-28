@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "counts": {
+    "general": 600,
+    "airframe": 950,
+    "powerplant": 950,
+    "total": 2500
+  }
+}

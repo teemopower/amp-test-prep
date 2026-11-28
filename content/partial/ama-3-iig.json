@@ -1,0 +1,752 @@
+[
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Air is composed principally of 78 percent nitrogen and 21 percent oxygen, with the remaining 1 percent made up of various gases such as carbon dioxide, water vapor, and ozone.",
+    "id": "AMA-IIG-001",
+    "options": [
+      "78 percent nitrogen and 21 percent oxygen",
+      "21 percent nitrogen and 78 percent oxygen",
+      "50 percent nitrogen and 50 percent oxygen"
+    ],
+    "stem": "What is the composition of the air in the earth's atmosphere?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Hypoxia is the sluggish condition of mind and body caused by insufficient oxygen, brought on at altitude by a decrease in oxygen pressure in the lungs. At 10,000 feet MSL blood saturation is only about 90 percent of normal.",
+    "id": "AMA-IIG-002",
+    "options": [
+      "Insufficient oxygen reaching the blood, causing sluggish mind and body",
+      "Too much carbon dioxide in the blood",
+      "Exposure to cold air at altitude"
+    ],
+    "stem": "What is hypoxia, and what causes it during aircraft operations?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "At 25,000 feet MSL oxygen transfer to the blood is reduced to about 50 percent saturation, and remaining there for 5 minutes causes unconsciousness. At 15,000 feet saturation drops to 81 percent, causing sleepiness, headache, and impaired judgment.",
+    "id": "AMA-IIG-003",
+    "options": [
+      "About 90 percent saturation, with no symptoms",
+      "About 100 percent saturation",
+      "About 50 percent saturation, causing unconsciousness after about 5 minutes"
+    ],
+    "stem": "What happens to blood oxygen saturation at 25,000 feet MSL?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Hyperventilation is excessive rapid breathing triggered by fear, panic, or pain; it reduces carbon dioxide in the blood, which constricts blood vessels and produces hypoxia-like symptoms. It is relieved by calming down and breathing normally.",
+    "id": "AMA-IIG-004",
+    "options": [
+      "Excessive rapid breathing that lowers carbon dioxide in the blood and produces hypoxia-like symptoms",
+      "A lack of oxygen at high altitude",
+      "Carbon monoxide poisoning"
+    ],
+    "stem": "What is hyperventilation, and how can it be alleviated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Carbon monoxide is colorless and odorless, produced by incomplete combustion. It attaches to hemoglobin more readily than oxygen, so cells do not receive the oxygen they need. Long exposure to slight traces can be as dangerous as short exposure to a concentrated amount.",
+    "id": "AMA-IIG-005",
+    "options": [
+      "It dissolves oxygen in the blood",
+      "It attaches to hemoglobin more readily than oxygen, preventing oxygen from reaching the cells",
+      "It increases the blood's oxygen capacity"
+    ],
+    "stem": "Why is carbon monoxide dangerous to aviators?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "The simplest carbon monoxide detectors are chemical tabs that change color when carbon monoxide is present. More sophisticated detectors give a digital parts-per-million output or sound an alarm. Aircraft with exhaust shroud heaters or combustion heaters are more likely to introduce CO into the cabin.",
+    "id": "AMA-IIG-006",
+    "options": [
+      "A pressure gauge on the instrument panel",
+      "A thermometer in the cabin",
+      "Chemical tabs that change color, or electronic detectors that display parts per million or sound an alarm"
+    ],
+    "stem": "How is carbon monoxide detected in an aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "There are two ways to overcome reduced pressure at altitude: increase the pressure of the oxygen (pressurization) or increase the quantity of oxygen in the air mixture (supplemental oxygen systems).",
+    "id": "AMA-IIG-007",
+    "options": [
+      "Increase the temperature of the cabin air",
+      "Increase the pressure of the oxygen or increase the quantity of oxygen in the air mixture",
+      "Reduce the cabin altitude to sea level at all times"
+    ],
+    "stem": "What are the two ways to overcome the negative effects of reduced atmospheric pressure at flight altitudes?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Pure gaseous oxygen is stored in high-pressure cylinders typically painted green. Technicians must keep pure oxygen away from fuel, oil, and grease because it combines violently with petroleum products.",
+    "id": "AMA-IIG-008",
+    "options": [
+      "Low-pressure plastic bottles, stored with engine oil",
+      "Unmarked steel tanks",
+      "High-pressure cylinders typically painted green, kept away from fuel, oil, and grease"
+    ],
+    "stem": "How is gaseous oxygen stored, and what handling precaution applies?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Aviator's breathing oxygen is tested for water content; the maximum is 0.02 ml per liter, because water could freeze in the small passages of valves and regulators and block oxygen delivery. Cylinders must be marked 'Aviator's Breathing Oxygen.'",
+    "id": "AMA-IIG-009",
+    "options": [
+      "No limit on water content",
+      "A minimum of 2 ml of water per liter",
+      "A maximum of 0.02 ml of water per liter of oxygen, because water could freeze in valve and regulator passages"
+    ],
+    "stem": "What is the maximum water content permitted in aviator's breathing oxygen, and why is it limited?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Oxygen itself does not burn, but it combines violently with petroleum products, creating a significant hazard when they are handled near each other. Oxygen supports and accelerates combustion.",
+    "id": "AMA-IIG-010",
+    "options": [
+      "It is itself flammable and burns on its own",
+      "It is harmless near fuel and oil",
+      "It combines violently with petroleum products, creating a serious fire hazard"
+    ],
+    "stem": "Why must pure oxygen be kept away from petroleum products?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "A continuous-flow oxygen system supplies oxygen continuously to the mask; the flow can be increased or decreased as altitude changes. It is simple but wastes oxygen, so demand-flow systems are often preferred.",
+    "id": "AMA-IIG-011",
+    "options": [
+      "Oxygen flows only when the user inhales",
+      "Oxygen flows continuously to the mask, with flow adjusted for altitude",
+      "Oxygen is delivered only above 40,000 feet"
+    ],
+    "stem": "How does a continuous-flow oxygen system work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Diluter demand regulators mix cabin air and pure oxygen via an aneroid that responds to cabin altitude, delivering more oxygen as altitude increases. They are used where cabin altitude stays below 34,000 feet. Pressure demand regulators supply oxygen under pressure for use at 40,000 feet and above.",
+    "id": "AMA-IIG-012",
+    "options": [
+      "They mix cabin air and pure oxygen, with the mixture controlled by an aneroid responding to cabin altitude",
+      "They supply 100 percent oxygen at all altitudes",
+      "They operate only on the ground"
+    ],
+    "stem": "How does a diluter demand oxygen regulator work?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Pressure demand oxygen systems supply oxygen under pressure and are used for flight at 40,000 feet and above. Diluter demand systems are used at lower altitudes where cabin altitude is less than 34,000 feet.",
+    "id": "AMA-IIG-013",
+    "options": [
+      "Flight at 40,000 feet and above",
+      "Flight below 10,000 feet",
+      "Ground operations only"
+    ],
+    "stem": "At what altitudes are pressure demand oxygen systems used?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Demand-flow systems deliver oxygen only when the user inhales, conserving oxygen instead of wasting it in a continuous flow. Demand masks work with a demand regulator that controls flow.",
+    "id": "AMA-IIG-014",
+    "options": [
+      "They deliver oxygen continuously at a fixed rate",
+      "They deliver oxygen only when the user inhales, conserving the supply",
+      "They mix oxygen with cabin air at all times"
+    ],
+    "stem": "What is the main advantage of a demand-flow oxygen system over a continuous-flow system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Portable oxygen equipment may be aboard for first aid, and pressurized aircraft use oxygen systems as redundancy if pressurization fails. Small and medium aircraft without pressurization use oxygen as the primary system.",
+    "id": "AMA-IIG-015",
+    "options": [
+      "As the primary cabin heating source",
+      "To inflate the tires",
+      "As a redundant backup if pressurization fails, and for first aid"
+    ],
+    "stem": "What role do oxygen systems play on pressurized aircraft?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Cabin altitude is the air pressure inside the cabin expressed as an altitude \u2014 for example, a cabin altitude of 8,000 feet MSL means the cabin pressure equals the outside pressure at 8,000 feet.",
+    "id": "AMA-IIG-016",
+    "options": [
+      "The altitude of the aircraft above the ground",
+      "The pressure differential across the fuselage",
+      "The air pressure inside the cabin expressed as an equivalent altitude"
+    ],
+    "stem": "What is cabin altitude?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Cabin differential pressure is the difference between cabin air pressure and ambient outside air pressure. It can range from about 3.5 psi for a single-engine aircraft to higher values on transports.",
+    "id": "AMA-IIG-017",
+    "options": [
+      "The difference between cabin altitude and aircraft altitude",
+      "The pressure of the oxygen system",
+      "The difference between cabin air pressure and ambient outside air pressure"
+    ],
+    "stem": "What is cabin differential pressure?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Differential pressure is calculated by subtracting ambient air pressure from cabin air pressure. For example, a cabin altitude of 8,000 feet (10.92 psi) at an outside pressure of 4.36 psi gives about 6.56 psid.",
+    "id": "AMA-IIG-018",
+    "options": [
+      "By adding cabin altitude to aircraft altitude",
+      "By subtracting ambient air pressure from cabin air pressure",
+      "By dividing cabin pressure by outside pressure"
+    ],
+    "stem": "How is cabin differential pressure calculated?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "The outflow valve controls the outflow of cabin air; the cabin pressure controller positions it open or closed to control cabin pressure, cabin altitude, and the rate of cabin altitude change.",
+    "id": "AMA-IIG-019",
+    "options": [
+      "It controls the outflow of cabin air to regulate cabin pressure and altitude",
+      "It supplies bleed air to the cabin",
+      "It releases oxygen into the cabin"
+    ],
+    "stem": "What is the function of the cabin outflow valve?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "The cabin pressure controller works to maintain cabin altitude at a single pressure (isobaric operation), and the crew may select a cabin altitude such as 8,000 feet. It also controls the rate of climb or descent of cabin altitude.",
+    "id": "AMA-IIG-020",
+    "options": [
+      "To supply oxygen to the passengers",
+      "To maintain cabin altitude at a selected pressure and control the rate of cabin altitude change",
+      "To cool the bleed air"
+    ],
+    "stem": "What does the cabin pressure controller do?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "The maximum differential pressure is a structural limit of the fuselage; if cabin altitude is held too low at high aircraft altitude, the differential could exceed the limit, so the system switches to constant differential operation.",
+    "id": "AMA-IIG-021",
+    "options": [
+      "The outflow valve would freeze shut",
+      "The fuselage could be overstressed if the differential pressure limit is exceeded",
+      "The oxygen masks would deploy"
+    ],
+    "stem": "Why must cabin differential pressure be limited?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Pressurization can be provided by engine bleed air, an engine-driven compressor, a supercharger or turbocharger, or a turbocompressor. A separate engine-driven compressor avoids contamination of cabin air from oil, fuel, or exhaust, but adds weight.",
+    "id": "AMA-IIG-022",
+    "options": [
+      "Engine bleed air, engine-driven compressors, superchargers/turbochargers, or turbocompressors",
+      "The oxygen system only",
+      "The air conditioning ground cart"
+    ],
+    "stem": "What are the sources of air used to pressurize an aircraft cabin?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "A turbocompressor is a device in which bleed air drives a turbine that turns a compressor impeller with an ambient air intake, pressurizing the cabin with fresh air rather than bleed air directly. It is used mostly on turboprop aircraft.",
+    "id": "AMA-IIG-023",
+    "options": [
+      "A type of oxygen regulator",
+      "A device in which bleed air drives a turbine that turns a compressor, pressurizing the cabin with ambient air",
+      "A valve that controls the outflow of cabin air"
+    ],
+    "stem": "What is a turbocompressor?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "An air cycle machine cools bleed air: the air is cooled in heat exchangers, expanded through a turbine (which drops its temperature further), and delivered to the cabin. It also drives a compressor in the same machine.",
+    "id": "AMA-IIG-024",
+    "options": [
+      "It cools bleed air using heat exchangers and expansion through a turbine before delivering it to the cabin",
+      "It compresses cabin air and returns it to the engines",
+      "It mixes oxygen with bleed air"
+    ],
+    "stem": "How does an air cycle air conditioning system cool the cabin air?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Air cycle air conditioning is used on most large transport aircraft, while vapor cycle systems are common on smaller aircraft. Both cool and condition cabin air, but by different means.",
+    "id": "AMA-IIG-025",
+    "options": [
+      "Vapor cycle systems are used on all aircraft",
+      "Air cycle systems are used on most large transport aircraft; vapor cycle systems are common on smaller aircraft",
+      "Air cycle systems are used only on the ground"
+    ],
+    "stem": "Where are air cycle and vapor cycle air conditioning systems typically used?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "In a vapor cycle system, refrigerant changes state: it is compressed, condensed, expanded through an expansion valve, and evaporated in the evaporator, absorbing heat from cabin air. The compressor, condenser, expansion valve, and evaporator are its key components.",
+    "id": "AMA-IIG-026",
+    "options": [
+      "A refrigerant is compressed, condensed, expanded through a valve, and evaporated to absorb heat from cabin air",
+      "Bleed air is expanded through a turbine to cool it",
+      "Oxygen is mixed with cabin air"
+    ],
+    "stem": "How does a vapor cycle air conditioning system cool cabin air?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "The expansion valve restricts refrigerant flow into the evaporator, where the pressure drop lets the refrigerant expand and evaporate, absorbing heat. It is a key control component of the vapor cycle system.",
+    "id": "AMA-IIG-027",
+    "options": [
+      "It restricts refrigerant flow into the evaporator, where the refrigerant expands and absorbs heat",
+      "It compresses the refrigerant gas",
+      "It vents cabin air overboard"
+    ],
+    "stem": "What is the function of the expansion valve in a vapor cycle air conditioning system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Vapor cycle servicing equipment is used to evacuate, charge, and test the system, and leak detection solution is applied to the outside of fittings to find refrigerant leaks. Refrigerant must be handled per the manufacturer's procedures.",
+    "id": "AMA-IIG-028",
+    "options": [
+      "By checking the cabin altitude",
+      "By measuring the outflow valve position",
+      "By applying leak detection solution to the outside of fittings and using vapor cycle servicing equipment"
+    ],
+    "stem": "How are leaks located in a vapor cycle air conditioning system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "A ground source of conditioned air can be connected through a ducting hose to cool or heat the cabin on the ground; the hose is disconnected for taxi and flight. This spares the aircraft's own air conditioning components.",
+    "id": "AMA-IIG-029",
+    "options": [
+      "A ground air conditioning cart connected by a ducting hose, disconnected before taxi and flight",
+      "The engine bleed air system at idle",
+      "The oxygen system"
+    ],
+    "stem": "How is cabin air conditioned while the aircraft is on the ground without running its own systems?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Ozone is a form of oxygen with three atoms per molecule, formed near the top of the stratosphere. It filters out most of the sun's harmful ultraviolet radiation and is also produced by lightning and electrical discharges.",
+    "id": "AMA-IIG-030",
+    "options": [
+      "A form of nitrogen that causes hypoxia",
+      "A form of oxygen with three atoms per molecule that filters out most harmful ultraviolet radiation",
+      "A refrigerant used in vapor cycle systems"
+    ],
+    "stem": "What is ozone, and why is it important?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "At sea level the oxygen pressure in the lungs is about 3 psi, enough to saturate the blood. Below 7,000 feet oxygen quantity and pressure remain sufficient; above 7,000 feet saturation falls progressively.",
+    "id": "AMA-IIG-031",
+    "options": [
+      "About 3 psi, sufficient to saturate the blood with oxygen",
+      "About 14.7 psi",
+      "About 0.5 psi"
+    ],
+    "stem": "What is the oxygen pressure in the lungs at sea level?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "At 10,000 feet MSL blood oxygen saturation is about 90 percent of normal, and long durations there can cause headache and fatigue \u2014 symptoms of hypoxia. At 15,000 feet saturation drops to 81 percent.",
+    "id": "AMA-IIG-032",
+    "options": [
+      "About 100 percent, with no effect",
+      "About 90 percent, with headache and fatigue possible after long exposure",
+      "About 50 percent, with immediate unconsciousness"
+    ],
+    "stem": "What is blood oxygen saturation at 10,000 feet MSL?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Aircraft using exhaust shroud-type heating systems or combustion heaters are more likely to have carbon monoxide introduced into the cabin from those devices, so leak checks and crack testing are performed regularly.",
+    "id": "AMA-IIG-033",
+    "options": [
+      "Aircraft with electric cabin heaters",
+      "Aircraft with no heating system",
+      "Aircraft with exhaust shroud-type heating systems or combustion heaters"
+    ],
+    "stem": "Which aircraft are most likely to have carbon monoxide introduced into the cabin?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Continuous-flow passenger masks deploy automatically when cabin altitude exceeds a set value, and the emergency system supplies oxygen to the masks. Crew masks are usually demand-type, while passenger masks are continuous-flow.",
+    "id": "AMA-IIG-034",
+    "options": [
+      "All masks are pressure demand type",
+      "Passenger masks are used only on the ground",
+      "Passenger masks are continuous-flow and deploy automatically on loss of cabin pressure; crew masks are usually demand-type"
+    ],
+    "stem": "How do emergency passenger oxygen masks differ from crew oxygen masks?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "Flow indicators, such as red and green devices or a colored object moving into a window, let the user verify oxygen is actually flowing to the mask. Without a flow indication, a blocked line could go unnoticed.",
+    "id": "AMA-IIG-035",
+    "options": [
+      "To let the user verify that oxygen is actually flowing to the mask",
+      "To regulate the cabin pressure",
+      "To indicate the cylinder pressure"
+    ],
+    "stem": "What is the purpose of a flow indicator in an oxygen system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Oxygen servicing is done from a refill cart with a continuous flow established through the system, following the manufacturer's procedure. Fittings must be kept clean and free of oil and grease, and leaks checked with approved solution.",
+    "id": "AMA-IIG-036",
+    "options": [
+      "By filling the cylinders with water first",
+      "By establishing a continuous flow from a refill cart per the manufacturer's procedure, keeping fittings clean and oil-free",
+      "By using any available compressed air source"
+    ],
+    "stem": "How is an aircraft oxygen system serviced?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Smoke masks are fitted for the flight crew so they can see and breathe during a smoke event. Passenger oxygen masks are for hypoxia protection, not smoke protection.",
+    "id": "AMA-IIG-037",
+    "options": [
+      "Extra passenger oxygen masks",
+      "Fire extinguishers",
+      "Flight crew smoke masks, so the crew can see and breathe during a smoke event"
+    ],
+    "stem": "Besides oxygen masks, what breathing protection is provided for the flight crew?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "The cabin pressure controller may be operated in automatic, standby, or manual modes. In manual operation the crew positions the outflow valve directly; standby uses an alternate controller.",
+    "id": "AMA-IIG-038",
+    "options": [
+      "Only automatic operation",
+      "Only manual operation",
+      "Automatic, standby, and manual operation"
+    ],
+    "stem": "What operating modes does a cabin pressurization system have?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "The rate of cabin altitude change (cabin rate of climb or descent) is controlled by the pressurization system to keep pressure changes comfortable and safe for occupants. Rapid changes can cause ear and sinus discomfort.",
+    "id": "AMA-IIG-039",
+    "options": [
+      "The cabin is depressurized as fast as possible",
+      "The rate of cabin altitude change is controlled to keep pressure changes comfortable for occupants",
+      "The outflow valve is kept fully closed"
+    ],
+    "stem": "Why does the pressurization system control the rate of cabin altitude change?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "The cabin altitude selector knob selects the isobaric (constant pressure) setting the controller maintains. The crew may select, for example, a cabin altitude of 8,000 feet.",
+    "id": "AMA-IIG-040",
+    "options": [
+      "It controls the oxygen flow rate",
+      "It opens the outflow valve fully",
+      "It selects the cabin altitude (isobaric setting) the controller will maintain"
+    ],
+    "stem": "What does the cabin altitude selector knob do?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "In an air cycle system, hot bleed air is first cooled in heat exchangers before entering the air cycle machine, where expansion through the turbine cools it further. The cooled air is then mixed with bypassed warm air as needed to reach the desired cabin temperature.",
+    "id": "AMA-IIG-041",
+    "options": [
+      "The air is heated by the engines and delivered directly",
+      "The air is compressed and stored in a tank",
+      "The air is cooled in heat exchangers, then expanded through a turbine in the air cycle machine"
+    ],
+    "stem": "What happens to engine bleed air before it enters the cabin in an air cycle system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "A bypass valve (or similar valve) controls how much air bypasses the air cycle cooling system, letting warm bleed air mix with the cold air from the air cycle machine so the cabin reaches the selected temperature.",
+    "id": "AMA-IIG-042",
+    "options": [
+      "The outflow valve",
+      "The oxygen regulator",
+      "A bypass valve that controls how much air goes around the air cycle cooling system"
+    ],
+    "stem": "How is cabin temperature controlled in an air cycle air conditioning system?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "The two lobes of a Roots-type compressor do not touch each other or the housing as they rotate, trapping and moving air. This type of compressor is used for cabin pressurization on some reciprocating-engine aircraft.",
+    "id": "AMA-IIG-043",
+    "options": [
+      "The lobes mesh tightly like gears",
+      "The compressor has only one lobe",
+      "The two lobes do not touch each other or the housing as they rotate"
+    ],
+    "stem": "What is distinctive about the lobes of a Roots-type cabin pressurization compressor?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "In the air cycle machine, air drives a turbine which is mounted on the same shaft as a compressor impeller, so the turbine's expansion work drives compression. The air cycle machine is the heart of the air cycle cooling process.",
+    "id": "AMA-IIG-044",
+    "options": [
+      "A turbine on the same shaft as a compressor impeller, driven by the air being cooled",
+      "An electric motor driving a fan",
+      "A chemical reaction chamber"
+    ],
+    "stem": "What is an air cycle machine (ACM)?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "When the cabin altitude selector is set and the aircraft climbs, the controller keeps the cabin at the selected altitude until the maximum differential pressure is reached; then it switches to constant differential operation to protect the fuselage structure.",
+    "id": "AMA-IIG-045",
+    "options": [
+      "The controller maintains the selected cabin altitude until the maximum differential pressure is reached, then holds a constant differential",
+      "The cabin altitude rises at the same rate as the aircraft",
+      "The outflow valve closes completely"
+    ],
+    "stem": "What happens as an aircraft climbs after the cabin altitude has been selected?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Water vapor in the atmosphere absorbs far more solar energy than other gases and plays an important role in weather formation. It rarely exceeds 5 percent of the air even under humid conditions at sea level.",
+    "id": "AMA-IIG-046",
+    "options": [
+      "It is the main gas humans breathe",
+      "It absorbs far more solar energy than other gases and plays an important role in weather formation",
+      "It filters ultraviolet radiation"
+    ],
+    "stem": "What role does water vapor play in the atmosphere?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 0,
+    "explanation": "As altitude increases, the total quantity of atmospheric gases reduces rapidly, but the relative proportions of nitrogen and oxygen remain unchanged up to about 50 miles above the surface. Only water vapor and ozone amounts vary significantly.",
+    "id": "AMA-IIG-047",
+    "options": [
+      "The total quantity reduces rapidly, but the proportions of nitrogen and oxygen stay unchanged up to about 50 miles",
+      "The proportion of oxygen increases with altitude",
+      "The proportion of nitrogen falls to zero"
+    ],
+    "stem": "How does the atmosphere change with increasing altitude?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Carbon dioxide helps control breathing in humans and other animals: a high level triggers rapid, deep breathing, while a low level causes more relaxed breathing. This balance regulates the depth and frequency of breathing.",
+    "id": "AMA-IIG-048",
+    "options": [
+      "It carries oxygen to the cells",
+      "It helps control the depth and frequency of breathing",
+      "It prevents hypoxia directly"
+    ],
+    "stem": "What function does carbon dioxide serve in the human body?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 2,
+    "explanation": "Troubleshooting a pressurization problem involves checking the cabin pressure controller, outflow valve position, bleed air supply, and differential pressure indications, following the manufacturer's troubleshooting procedures \u2014 not simply replacing the outflow valve first.",
+    "id": "AMA-IIG-049",
+    "options": [
+      "Replace the outflow valve immediately",
+      "Depressurize the cabin and continue the flight",
+      "Follow the manufacturer's troubleshooting procedures, checking the controller, outflow valve, and bleed air supply"
+    ],
+    "stem": "What is the correct approach to troubleshooting a cabin pressurization problem?",
+    "test": "airframe"
+  },
+  {
+    "area": "Environmental Systems",
+    "areaCode": "AM.II.G",
+    "citation": "FAA-H-8083-31, Ch. 16",
+    "correctIndex": 1,
+    "explanation": "Gaseous oxygen can be produced by liquefying air and allowing nitrogen to boil off, leaving mostly pure oxygen, or by electrolysis of water, which separates oxygen from hydrogen with electric current.",
+    "id": "AMA-IIG-050",
+    "options": [
+      "By compressing cabin air",
+      "By liquefying air and boiling off the nitrogen, or by electrolysis of water",
+      "By burning hydrogen"
+    ],
+    "stem": "How is gaseous oxygen produced for aircraft use?",
+    "test": "airframe"
+  }
+]

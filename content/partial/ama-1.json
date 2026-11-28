@@ -1,0 +1,4802 @@
+[
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Warp is the direction along the length of the fabric, while fill (weave) runs across its width. Ply refers to the number of yarns making up a thread, not a direction.",
+  "id": "AMA-IIB-001",
+  "options": [
+   "Warp",
+   "Fill",
+   "Ply"
+  ],
+  "stem": "In aircraft fabric terminology, what is the direction of the threads that run along the length of the fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Count is the number of threads per inch in warp or fill. Ply is the number of yarns in a thread, and dope coats are not described by count.",
+  "id": "AMA-IIB-002",
+  "options": [
+   "The number of threads per inch in warp or fill",
+   "The number of plies in the yarn",
+   "The number of coats of dope applied"
+  ],
+  "stem": "What does the term 'count' mean when describing aircraft fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Nitrate dope was applied first for adhesion and protection, then butyrate dope coats were added because butyrate reduced the overall flammability of the fabric covering. Nitrate actually adheres better than butyrate.",
+  "id": "AMA-IIB-003",
+  "options": [
+   "Butyrate dope makes the fabric shrink tighter",
+   "Butyrate dope adheres better to the fabric than nitrate dope",
+   "Butyrate dope reduces the overall flammability of the covering"
+  ],
+  "stem": "Why was butyrate dope added over nitrate dope in the traditional fabric covering system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Aluminum solids were added to butyrate coatings to reflect the sun's rays and prevent harmful UV rays from penetrating the dope and degrading the fabric and underlying structure.",
+  "id": "AMA-IIB-004",
+  "options": [
+   "Aluminum solids",
+   "Zinc chromate",
+   "Talcum powder"
+  ],
+  "stem": "What was added to butyrate dope coatings to protect fabric from ultraviolet radiation damage?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Attempts to paint coated fabric failed because paint does not adhere well to nitrate dope. The aluminum-pigmented butyrate top coats provide the UV protection instead.",
+  "id": "AMA-IIB-005",
+  "options": [
+   "Paint dissolves the fabric underneath",
+   "Paint makes the dope too flammable",
+   "Paint does not adhere well to nitrate dope"
+  ],
+  "stem": "Why is paint generally not applied directly over nitrate dope on a fabric covering?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Polyester fabric coverings are the standard today; use of cotton and linen on U.S. certificated aircraft has ceased, and the long-staple cotton for grade-A fabric is no longer produced domestically.",
+  "id": "AMA-IIB-006",
+  "options": [
+   "Polyester",
+   "Grade-A cotton",
+   "Irish linen"
+  ],
+  "stem": "Which fabric is the current standard for covering certificated aircraft in the United States?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "On polyester, the dopes initially adhered well but separated from the fabric as they dried \u2014 the fabric outlasted the coating. Plasticizers and nontautening dope formulas were developed to minimize this separation.",
+  "id": "AMA-IIB-007",
+  "options": [
+   "The dopes would not dry at all",
+   "The dopes separated from the fabric as they dried",
+   "The dopes made the fabric shrink until it tore"
+  ],
+  "stem": "What problem occurred when nitrate and butyrate dopes were first applied to polyester fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "The same materials and techniques used under the type certificate must be used when replacing fabric. An aircraft originally covered with cotton can only be re-covered with cotton unless an approved alternative exists.",
+  "id": "AMA-IIB-008",
+  "options": [
+   "Re-cover it with polyester, since cotton is obsolete",
+   "Re-cover it with any approved fabric of equal strength",
+   "Re-cover it with the same cotton fabric and techniques"
+  ],
+  "stem": "An aircraft originally manufactured with cotton fabric needs re-covering. What must the mechanic do unless an STC or other approval allows a change?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Rib lacing cord must be strong and applied as directed to safely transfer loads from the fabric covering to the wing ribs.",
+  "id": "AMA-IIB-009",
+  "options": [
+   "To seal the fabric against moisture",
+   "To decorate the wing surface",
+   "To transfer aerodynamic loads from the fabric to the ribs"
+  ],
+  "stem": "What is the purpose of rib lacing on a fabric-covered wing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "Grommets create reinforced drain holes in the fabric so water can escape. Seaplane grommets have a shield over the drain hole.",
+  "id": "AMA-IIB-010",
+  "options": [
+   "To attach the fabric to the fuselage frame",
+   "To create reinforced drain holes in the fabric",
+   "To splice two pieces of fabric together"
+  ],
+  "stem": "What are grommets used for in a fabric covering?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Seaplane grommets have a shield over the drain hole to keep water spray from entering the structure through the drain opening while still allowing drainage.",
+  "id": "AMA-IIB-011",
+  "options": [
+   "To strengthen the fabric around the hole",
+   "To prevent insects from nesting in the wing",
+   "To keep spray and water from entering through the drain hole"
+  ],
+  "stem": "Why do seaplane fabric grommets have a shield over the drain hole?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "The structure underneath an aircraft covering must be inspected and properly prepared before the new fabric is applied, since covering hides the structure from view.",
+  "id": "AMA-IIB-012",
+  "options": [
+   "It must be heated to remove all moisture",
+   "It must be inspected and prepared before covering",
+   "It must be painted with aluminum dope only"
+  ],
+  "stem": "Before applying new fabric, what must be done to the structure underneath the covering?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Finishing tape has a pinked (zigzag) edge that resists fraying and helps the tape lie flat and stay attached over rib lacing and fasteners.",
+  "id": "AMA-IIB-013",
+  "options": [
+   "To prevent the tape edge from fraying and peeling",
+   "To mark the tape for inspection",
+   "To increase the tape's adhesion to dope"
+  ],
+  "stem": "What is the pinked edge of finishing tape used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Generally, all chordwise tapes are applied first, followed by the spanwise (longitudinal) tapes, so the spanwise tapes overlap and seal the ends of the chordwise tapes.",
+  "id": "AMA-IIB-014",
+  "options": [
+   "Spanwise tapes first, then chordwise tapes",
+   "All tapes are applied at the same time",
+   "Chordwise tapes first, then spanwise tapes"
+  ],
+  "stem": "In what order are finishing tapes generally applied to a fabric-covered wing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "When carefully removing old fabric, the mechanic notes how it was installed \u2014 seam locations, overlaps, and attachment details \u2014 so the new covering can be applied correctly.",
+  "id": "AMA-IIB-015",
+  "options": [
+   "The brand of the old fabric",
+   "The location and routing of the old fabric and seams",
+   "The color of the old dope"
+  ],
+  "stem": "When removing old fabric from an airframe, what should the mechanic carefully note?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "The blanket method uses a single piece of fabric large enough to cover the entire top and bottom of the wing, with seams only where required, reducing the number of seams.",
+  "id": "AMA-IIB-016",
+  "options": [
+   "To cover the entire top and bottom of the wing with one piece of fabric",
+   "To apply two blankets of fabric for extra strength",
+   "To insulate the wing against cold temperatures"
+  ],
+  "stem": "What is the purpose of the blanket method when covering a wing with polyester fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Overlapped and doped seams on wingtips, wing butts, and similar locations typically use a 1-inch overlap, which is then covered with finishing tape.",
+  "id": "AMA-IIB-017",
+  "options": [
+   "3 inches",
+   "6 inches",
+   "1 inch"
+  ],
+  "stem": "For an overlapped and doped seam on a wingtip, how much overlap is typically required?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "The Stewart System STC does not need clamps because the process adhesive (glue) holds the fabric in place while it is attached, unlike dope systems that rely on clamps and shrinking.",
+  "id": "AMA-IIB-018",
+  "options": [
+   "It dries in under one minute",
+   "It uses no clamps because the glue holds the fabric",
+   "It requires no fabric at all"
+  ],
+  "stem": "What is the main advantage of the Stewart System covering process compared with traditional dope systems?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "All fasteners and rib lacing are covered with finishing tape to protect the outer fabric from chafing against them and to provide a smooth aerodynamic surface.",
+  "id": "AMA-IIB-019",
+  "options": [
+   "To protect the fabric from chafing and to smooth the surface",
+   "To hide them from inspectors",
+   "To prevent them from rusting"
+  ],
+  "stem": "Why must all fasteners and rib lacing be covered with finishing tape?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "The selvage edge is the factory-woven edge of the fabric that will not unravel, unlike a cut edge. It is used where a finished edge is needed.",
+  "id": "AMA-IIB-020",
+  "options": [
+   "The edge that is cut to fit the wing",
+   "The edge where the fabric is sewn together",
+   "The factory-finished edge that will not unravel"
+  ],
+  "stem": "What is the selvage edge of a piece of aircraft fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "Plasticizers keep dried dope flexible, and nontautening dope formulas eliminate separation of the coatings from polyester fabric.",
+  "id": "AMA-IIB-021",
+  "options": [
+   "Retarders",
+   "Plasticizers",
+   "Thinners"
+  ],
+  "stem": "Which dope additive keeps dried dope flexible so it does not separate from polyester fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "UV radiation passes through unprotected dope and degrades both the fabric and the structure underneath. Aluminum solids in the top coats block UV; without them, deterioration occurs.",
+  "id": "AMA-IIB-022",
+  "options": [
+   "The aluminum-pigmented UV-blocking top coats were missing or worn away",
+   "The fabric was sewn instead of laced",
+   "The fabric was applied with the warp in the wrong direction"
+  ],
+  "stem": "During a fabric inspection, a mechanic finds the fabric has lost strength and the underlying structure shows UV damage. What is the most likely cause?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Different thread is specified for hand sewing versus machine sewing, and sewing of polyester fabric is rare and mostly limited to special applications.",
+  "id": "AMA-IIB-023",
+  "options": [
+   "The same thread is used for both",
+   "Hand sewing uses wire instead of thread",
+   "Different thread is specified for each method"
+  ],
+  "stem": "What thread is specified for hand sewing versus machine sewing of aircraft fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "TSO-C15d, Aircraft Fabric, Grade A, prescribes the minimum requirements for grade-A aircraft fabric.",
+  "id": "AMA-IIB-024",
+  "options": [
+   "MIL-F-1234",
+   "TSO-C15d",
+   "TSO-C25a"
+  ],
+  "stem": "What standard prescribes the minimum requirements for Grade A aircraft fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Inexperienced technicians are encouraged to construct a practice panel first to learn the attachment and shrinking techniques before working on the actual airframe.",
+  "id": "AMA-IIB-025",
+  "options": [
+   "Construct a practice panel first",
+   "Use only hand tools",
+   "Work without a manual"
+  ],
+  "stem": "When attaching polyester fabric to the airframe, what does the handbook recommend for inexperienced technicians?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Covering procedures vary by STC system, and the mechanic must follow the applicable instructions for that specific approved system rather than mixing procedures.",
+  "id": "AMA-IIB-026",
+  "options": [
+   "Only the original manufacturer's manual",
+   "Any general covering procedure",
+   "The STC holder's applicable instructions"
+  ],
+  "stem": "What must a mechanic follow when re-covering an aircraft under an STC covering system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "Fabric deteriorated from exposure to the elements, especially UV radiation from the sun, giving it a limited service life until UV-blocking coatings were developed.",
+  "id": "AMA-IIB-027",
+  "options": [
+   "The fabric absorbed fuel and became flammable",
+   "Ultraviolet radiation and weather deteriorated the fabric",
+   "The fabric was too heavy for the airframe"
+  ],
+  "stem": "Why did early aircraft fabric coverings have a limited service life?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 0,
+  "explanation": "Fill (weave) is the direction across the width of the fabric, while warp runs along its length.",
+  "id": "AMA-IIB-028",
+  "options": [
+   "Across the width of the fabric",
+   "Along the length of the fabric",
+   "Diagonally across the weave"
+  ],
+  "stem": "What is the fill direction of aircraft fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 2,
+  "explanation": "Worn holes may have to be enlarged or re-drilled according to the applicable instructions so fasteners fit securely in sound material.",
+  "id": "AMA-IIB-029",
+  "options": [
+   "Fill the holes with dope and reuse them",
+   "Leave the worn holes and use new ones nearby",
+   "Enlarge or re-drill the worn holes as needed"
+  ],
+  "stem": "A mechanic finds worn fastener holes in a fabric-covered structure during re-covering. What is the correct action?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 3",
+  "correctIndex": 1,
+  "explanation": "Modern aircraft covering systems that use nondope fabric treatments show no signs of deterioration even after decades of service.",
+  "id": "AMA-IIB-030",
+  "options": [
+   "Nondope systems are only for experimental aircraft",
+   "Modern nondope systems show no signs of deterioration even after decades of service",
+   "Nondope systems fail within one year"
+  ],
+  "stem": "Which fabric covering systems use nondope treatments, and how do they age?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Wood and glue deterioration can take place inside a structure without any external indications, so a good-looking exterior does not prove the structure is sound. Moisture seeks the lowest point, where it stagnates and promotes rapid deterioration.",
+  "id": "AMA-IIB-031",
+  "options": [
+   "The exterior condition proves the interior is sound",
+   "Deterioration only occurs where it is visible",
+   "Deterioration can occur inside a structure with no external signs"
+  ],
+  "stem": "During a preliminary inspection of a wooden aircraft structure, why can the external appearance be misleading?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "A musty or moldy odor apparent when removing access panels is a good indication of moisture, fungal growth, and possible decay inside the structure.",
+  "id": "AMA-IIB-032",
+  "options": [
+   "Excessive glue application",
+   "Overheating of the structure",
+   "Moisture, fungal growth, and possible decay"
+  ],
+  "stem": "A musty or moldy odor is noticed when access panels are removed from a wooden aircraft structure. What does this indicate?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "Water need not be present for glue deterioration to take place; aging, chemical reactions, extreme temperatures, and mechanical forces from wood shrinkage can also cause it.",
+  "id": "AMA-IIB-033",
+  "options": [
+   "Glue never deteriorates in dry conditions",
+   "Water need not be present for glue deterioration to occur",
+   "Glue only deteriorates when it is wet"
+  ],
+  "stem": "Which statement is true about glue deterioration in wooden aircraft structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "Common factors in premature glue deterioration include chemical reactions from aging or moisture, extreme temperatures, mechanical forces from wood shrinkage, and fungal growth.",
+  "id": "AMA-IIB-034",
+  "options": [
+   "Excessive paint thickness",
+   "Fungal growth",
+   "Ultraviolet light on the fabric"
+  ],
+  "stem": "Which of the following is a common factor in premature glue deterioration?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Darker-colored aircraft experience higher skin temperatures and heat buildup, so a more detailed inspection is needed immediately beneath the upper surfaces for signs of deteriorating adhesives.",
+  "id": "AMA-IIB-035",
+  "options": [
+   "The lower fuselage only",
+   "The landing gear fittings only",
+   "The upper surfaces, for signs of deteriorating adhesives"
+  ],
+  "stem": "On a wooden aircraft painted in darker colors, which area needs a more detailed inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "When checking a glue line, all protective paint coatings should be removed by careful scraping, stopping as soon as the wood is revealed in its natural state and the glue line is clearly discernible, without damaging the wood.",
+  "id": "AMA-IIB-036",
+  "options": [
+   "Apply solvent until the paint dissolves",
+   "Remove the protective coatings by careful scraping until the glue line is visible",
+   "Sand the joint aggressively to bare wood"
+  ],
+  "stem": "How should a glue line be prepared before inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "The surrounding wood must be dry when inspecting a glue line; otherwise swelling of the wood closes the joint and gives a false indication of glue integrity.",
+  "id": "AMA-IIB-037",
+  "options": [
+   "The wood should be wet to swell the joint closed",
+   "The glue line should be painted first",
+   "The surrounding wood must be dry during the inspection"
+  ],
+  "stem": "Why must the wood be dry when inspecting a glue line in a wooden structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 0,
+  "explanation": "Where a glue line tends to part or glue is suspect, probe it with a thin feeler gauge. If any penetration is observed, the joint is defective. Use the thinnest feeler gauge whenever possible.",
+  "id": "AMA-IIB-038",
+  "options": [
+   "The joint is defective",
+   "The joint needs more paint",
+   "The joint is acceptable if the gauge only enters slightly"
+  ],
+  "stem": "A mechanic probes a suspect glue line with a thin feeler gauge and the gauge penetrates the joint. What does this mean?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "Pressure from the surrounding structure or metal fasteners can cause a false appearance of glue condition, so the joint must be relieved of this pressure before the glue line inspection.",
+  "id": "AMA-IIB-039",
+  "options": [
+   "The fasteners must be removed permanently",
+   "The joint must be relieved of pressure before inspection",
+   "The pressure proves the joint is sound"
+  ],
+  "stem": "How does pressure from bolts or surrounding structure affect a glue line inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 0,
+  "explanation": "Glued joints are generally designed to take shear loads. If a joint is expected to take tension loads, it is secured with bolts or screws in the tension area.",
+  "id": "AMA-IIB-040",
+  "options": [
+   "Shear loads",
+   "Tension loads",
+   "Bending loads"
+  ],
+  "stem": "What type of load are glued joints in wooden aircraft structures generally designed to take?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "In all cases of glued joint failure, there should be a fine layer of wood fibers adhering to the glue. The presence of fibers usually indicates the joint itself is not at fault \u2014 the wood failed first.",
+  "id": "AMA-IIB-041",
+  "options": [
+   "The glue was definitely bad",
+   "The joint was overloaded in tension",
+   "The joint itself is probably not at fault"
+  ],
+  "stem": "After a glued joint fails, the mechanic finds a fine layer of wood fibers adhering to the glue. What does this indicate?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Examination of glue under magnification that shows an imprint of the wood grain but no wood fibers indicates the glue predried before pressure was applied during manufacture.",
+  "id": "AMA-IIB-042",
+  "options": [
+   "The wood was too wet when glued",
+   "The joint was overloaded in service",
+   "The glue predried before pressure was applied"
+  ],
+  "stem": "Glue under magnification shows the imprint of the wood grain but no wood fibers. What caused this failure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 0,
+  "explanation": "A star-shaped (irregular) pattern in failed glue indicates precuring of the glue before pressure was applied, or that pressure was incorrectly applied or maintained on the joint.",
+  "id": "AMA-IIB-043",
+  "options": [
+   "Precuring of the glue, or incorrect pressure application",
+   "Excessive moisture after curing",
+   "UV damage to the glue"
+  ],
+  "stem": "Failed glue shows an irregular appearance with star-shaped patterns under magnification. What does this indicate?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Moisture that enters a structure seeks the lowest point, where it stagnates and promotes rapid deterioration, so low points are prime inspection areas.",
+  "id": "AMA-IIB-044",
+  "options": [
+   "The highest points, where heat collects",
+   "Only the exterior surfaces",
+   "The lowest points, where moisture stagnates"
+  ],
+  "stem": "Where does moisture collect inside a wooden aircraft structure, and why does it matter?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "Cutting access holes to inspect boxed-in areas must be done only in accordance with approved drawings or the maintenance manual; if neither is available, engineering review may be required first.",
+  "id": "AMA-IIB-045",
+  "options": [
+   "Never cut access holes; inspect only from the outside",
+   "Cut access holes only per approved drawings or the maintenance manual",
+   "Cut access holes anywhere that is convenient"
+  ],
+  "stem": "A wooden structure has inaccessible boxed-in areas that need inspection. What must the mechanic do before cutting access holes?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Aircraft exposed to large cyclic changes of temperature and humidity are especially prone to wood shrinkage that may lead to glue joint deterioration, because joined members react differently and transmit differential loads across the glue joint.",
+  "id": "AMA-IIB-046",
+  "options": [
+   "Wood expands and contracts uniformly, so joints stay safe",
+   "Only very old aircraft are affected",
+   "Cyclic temperature and humidity changes cause differential shrinkage and stress at glue joints"
+  ],
+  "stem": "Why are aircraft exposed to large cyclic changes of temperature and humidity especially prone to glue joint deterioration?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Plain brass screws are normally used for reinforcing glued joints in wooden structures.",
+  "id": "AMA-IIB-047",
+  "options": [
+   "Steel bolts",
+   "Aluminum rivets",
+   "Plain brass screws"
+  ],
+  "stem": "What fastener is normally used for reinforcing glued joints in wooden aircraft structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "To ensure maximum strength of bonded surfaces, use pressure to squeeze the glue out into a thin continuous film \u2014 a thick glue line is weak.",
+  "id": "AMA-IIB-048",
+  "options": [
+   "Apply glue only to one surface and clamp lightly",
+   "Leave a thick glue line for strength",
+   "Squeeze the glue out into a thin continuous film"
+  ],
+  "stem": "How should glue be applied to ensure maximum strength of a bonded wood joint?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 0,
+  "explanation": "A scarf joint is the standard repair for wood members, using a long tapered splice; a simple scarf-cutting jig can be used to cut an accurate scarf.",
+  "id": "AMA-IIB-049",
+  "options": [
+   "A scarf joint",
+   "A butt joint",
+   "A lap joint with no taper"
+  ],
+  "stem": "What type of joint is used to repair a damaged solid wooden spar?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "Local damage to the top or bottom edge of a solid spar may be repaired by splicing, and surface patches can be used to patch trimmed holes up to a specified size per the repair manual.",
+  "id": "AMA-IIB-050",
+  "options": [
+   "Replace the entire wing",
+   "Fill the damage with glue only",
+   "Splice the damaged edge per the repair manual"
+  ],
+  "stem": "A mechanic finds local damage to the top edge of a solid wooden spar. What is the proper repair approach?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "Surface patches can be used to patch trimmed holes up to a specified size, following the repair manual's limits.",
+  "id": "AMA-IIB-051",
+  "options": [
+   "Metal riveted patches only",
+   "Surface patches, within the size limits in the repair manual",
+   "Dope only"
+  ],
+  "stem": "What repair method is used for a trimmed hole in a plywood skin?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 1,
+  "explanation": "When the back of the skin is not accessible, nailing strips hold backing strips in place while the glue sets, allowing a patch to be installed from the outside.",
+  "id": "AMA-IIB-052",
+  "options": [
+   "The patch cannot be repaired",
+   "Nailing strips hold backing strips in place while the glue sets",
+   "The skin must be removed entirely"
+  ],
+  "stem": "How is a plywood skin patch installed when the back of the skin is not accessible?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 2,
+  "explanation": "A split in the plywood skin commonly initiates a similar defect in the protective fabric covering, so the fabric must be removed and the plywood inspected even when the fabric looks only slightly damaged.",
+  "id": "AMA-IIB-053",
+  "options": [
+   "The split is only cosmetic",
+   "The split heals with dope",
+   "The split can cause a similar defect in the fabric covering"
+  ],
+  "stem": "Why must the fabric be removed and the plywood inspected when a split is suspected in a plywood skin?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 0,
+  "explanation": "Wood decay and dry rot are usually easy to detect by visual inspection and by the wood's softness and crumbling texture.",
+  "id": "AMA-IIB-054",
+  "options": [
+   "It is usually easy to detect by visual inspection and texture",
+   "It is invisible to the naked eye",
+   "It only shows on X-ray"
+  ],
+  "stem": "How are wood decay and dry rot normally detected in an aircraft structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 6",
+  "correctIndex": 0,
+  "explanation": "When a member has been subjected to excessive bending, the wood fibers on the compression side may be crushed or buckled, which must be checked during inspection.",
+  "id": "AMA-IIB-055",
+  "options": [
+   "Crushed or buckled wood fibers on the compression side",
+   "A clean break across the grain",
+   "Paint cracking only"
+  ],
+  "stem": "What damage should a mechanic look for in a wooden member that has been subjected to excessive bending?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "A composite is made of a reinforcing fiber and a matrix resin that holds the fibers together and transfers loads between them. The matrix is not a metal or a fabric weave.",
+  "id": "AMA-IIB-056",
+  "options": [
+   "Two different metals bonded together",
+   "A fabric and a layer of dope",
+   "Fiber reinforcement and a matrix resin"
+  ],
+  "stem": "What are the two basic components of a composite material?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Unidirectional prepreg tapes have been the standard within the aerospace industry because the fibers all run in one direction, giving maximum strength along that direction.",
+  "id": "AMA-IIB-057",
+  "options": [
+   "Woven fabric only",
+   "Unidirectional tape",
+   "Chopped mat"
+  ],
+  "stem": "Which form of prepreg has been the standard within the aerospace industry?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Prepreg resins are in the B stage \u2014 partially cured, thickened, and tacky. They are stored frozen at 0 \u00b0F to prevent further curing; curing resumes when the material is warmed.",
+  "id": "AMA-IIB-058",
+  "options": [
+   "B stage",
+   "A stage",
+   "C stage"
+  ],
+  "stem": "What cure stage are the resins of prepreg materials in when they are stored?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Prepreg materials must be stored in a freezer at a temperature below 0 \u00b0F to retard the curing process and keep the resin in the B stage.",
+  "id": "AMA-IIB-059",
+  "options": [
+   "In a freezer below 0 \u00b0F",
+   "In a warm oven at 150 \u00b0F",
+   "Room temperature in a sealed box"
+  ],
+  "stem": "How must prepreg materials be stored to keep the resin from curing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Many aerospace prepregs are impregnated with epoxy resin and cured at either 250 \u00b0F or 350 \u00b0F, using an autoclave, oven, or heat blanket.",
+  "id": "AMA-IIB-060",
+  "options": [
+   "250 \u00b0F or 350 \u00b0F",
+   "100 \u00b0F or 150 \u00b0F",
+   "200 \u00b0F or 250 \u00b0F"
+  ],
+  "stem": "At what temperatures are most aerospace epoxy prepreg materials cured?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "In the C stage the resin is fully cured. Some resins cure at room temperature and others need an elevated temperature cure cycle to fully cure.",
+  "id": "AMA-IIB-061",
+  "options": [
+   "The resin is fully cured",
+   "The resin is liquid and uncured",
+   "The resin is frozen and unusable"
+  ],
+  "stem": "What does the C stage of a resin mean?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Prepregs are typically purchased and stored on a roll in a sealed plastic bag to avoid moisture contamination.",
+  "id": "AMA-IIB-062",
+  "options": [
+   "To keep the fibers from breaking",
+   "To prevent UV damage",
+   "To avoid moisture contamination"
+  ],
+  "stem": "Why are prepreg materials stored in a sealed plastic bag?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "In wet layup, dry fabric is impregnated with resin just before the repair starts. The advantage is that fiber and resin can be stored for a long time at room temperature; the disadvantage is that it is messy and reinforcement properties are less than prepreg.",
+  "id": "AMA-IIB-063",
+  "options": [
+   "No curing is required",
+   "The fiber and resin can be stored at room temperature for a long time",
+   "The repair is stronger than a prepreg repair"
+  ],
+  "stem": "What is the main advantage of the wet layup process?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Rubber-toughened epoxy film adhesives are widely used in the aircraft industry, with an upper temperature limit of 121\u2013177 \u00b0C (250\u2013350 \u00b0F) depending on the degree of toughening.",
+  "id": "AMA-IIB-064",
+  "options": [
+   "Rubber-toughened epoxy film adhesives",
+   "Cyanoacrylate glue",
+   "Contact cement"
+  ],
+  "stem": "What type of film adhesive is widely used for structural bonding in aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Film adhesives are supplied as thin films on release paper and stored under refrigerated conditions at \u201318 \u00b0C (0 \u00b0F).",
+  "id": "AMA-IIB-065",
+  "options": [
+   "At room temperature in sunlight",
+   "Frozen in liquid nitrogen",
+   "Refrigerated at \u201318 \u00b0C (0 \u00b0F)"
+  ],
+  "stem": "How are structural film adhesives stored?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Paste adhesives can be stored at room temperature and have a long shelf life, but the bondline thickness is hard to control, which affects bond strength. A scrim cloth can be used to maintain adhesive in the bondline.",
+  "id": "AMA-IIB-066",
+  "options": [
+   "They cure in under one minute",
+   "Bondline thickness is hard to control",
+   "They cannot be used on aircraft"
+  ],
+  "stem": "What is the main disadvantage of paste adhesives for structural bonding?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Foaming adhesives are used to splice pieces of honeycomb together in sandwich construction and to bond repair plugs to the existing core during a prepreg repair.",
+  "id": "AMA-IIB-067",
+  "options": [
+   "To splice honeycomb pieces and bond repair plugs to the core",
+   "To seal fuel tanks",
+   "To fill dents in metal skin"
+  ],
+  "stem": "What are foaming adhesives used for in composite repairs?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Foaming adhesives cure at 250 \u00b0F or 350 \u00b0F and expand during the cure cycle. They must be stored in the freezer like prepregs and have only a limited storage life.",
+  "id": "AMA-IIB-068",
+  "options": [
+   "250 \u00b0F or 350 \u00b0F",
+   "500 \u00b0F or 600 \u00b0F",
+   "100 \u00b0F or 150 \u00b0F"
+  ],
+  "stem": "At what temperatures do foaming adhesives cure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "A sandwich construction consists of two relatively thin, parallel face sheets bonded to and separated by a relatively thick, lightweight core. The core supports the face sheets against buckling and resists out-of-plane shear loads.",
+  "id": "AMA-IIB-069",
+  "options": [
+   "Three layers of identical fabric",
+   "Two thin face sheets separated by a thick lightweight core",
+   "A solid block of composite material"
+  ],
+  "stem": "What is the basic structure of a composite sandwich panel?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "The core supports the face sheets against buckling and resists out-of-plane shear loads, so it must have high shear strength and compression stiffness.",
+  "id": "AMA-IIB-070",
+  "options": [
+   "Support the face sheets against buckling and resist out-of-plane shear",
+   "Provide the aerodynamic shape only",
+   "Carry all tension loads"
+  ],
+  "stem": "What is the function of the core in a sandwich structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Increasing the core thickness greatly increases the stiffness of honeycomb construction while the weight increase is minimal \u2014 a key advantage of sandwich design.",
+  "id": "AMA-IIB-071",
+  "options": [
+   "Strength decreases",
+   "The panel becomes too flexible to use",
+   "Stiffness increases greatly with minimal weight increase"
+  ],
+  "stem": "What happens when the core thickness of a honeycomb sandwich panel is increased?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Examples of honeycomb structure include wing spoilers, fairings, ailerons, flaps, nacelles, floor boards, and rudders.",
+  "id": "AMA-IIB-072",
+  "options": [
+   "Propeller blades only",
+   "Engine mounts and landing gear legs",
+   "Wing spoilers, fairings, ailerons, and flaps"
+  ],
+  "stem": "Which aircraft parts commonly use honeycomb sandwich construction?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Most honeycombs are anisotropic \u2014 their properties are directional \u2014 so orientation of the core matters in design and repair.",
+  "id": "AMA-IIB-073",
+  "options": [
+   "Isotropic, the same in all directions",
+   "Anisotropic, with directional properties",
+   "Homogeneous, with no grain direction"
+  ],
+  "stem": "Are honeycomb core properties the same in all directions?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Fiber breakage can be critical because structures are typically designed to be fiber dominant \u2014 the fibers carry most of the loads.",
+  "id": "AMA-IIB-074",
+  "options": [
+   "It is never a concern",
+   "It only affects the appearance",
+   "It is critical because fibers carry most of the loads"
+  ],
+  "stem": "Why is fiber breakage in a composite structure considered critical?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Matrix imperfections can slightly reduce some material properties but are seldom critical unless the degradation is widespread. They can develop into delaminations, which are more critical.",
+  "id": "AMA-IIB-075",
+  "options": [
+   "They only affect the paint finish",
+   "They are seldom critical unless the degradation is widespread",
+   "They always cause immediate structural failure"
+  ],
+  "stem": "How serious are matrix imperfections in a composite laminate?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Delaminations form on the interface between layers in the laminate, from matrix cracks growing into the interlaminar layer or from low-energy impact.",
+  "id": "AMA-IIB-076",
+  "options": [
+   "At the interface between layers in the laminate",
+   "In the middle of a single ply only",
+   "Only at the outer surface"
+  ],
+  "stem": "Where do delaminations form in a composite laminate?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Delaminations have little effect on laminates loaded in tension, but under compression or shear the sublaminates adjacent to the delamination may buckle and cause load redistribution leading to structural failure.",
+  "id": "AMA-IIB-077",
+  "options": [
+   "Pure tension loading",
+   "No loading at all",
+   "Compression or shear loading"
+  ],
+  "stem": "Under what type of loading is a delamination most dangerous to a composite structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Low-energy impact damage is more contained but may include a combination of broken fibers, matrix cracks, and multiple delaminations \u2014 often with little visible surface damage.",
+  "id": "AMA-IIB-078",
+  "options": [
+   "Only disbonding at the edges",
+   "Broken fibers, matrix cracks, and multiple delaminations",
+   "Only surface scratches"
+  ],
+  "stem": "What damage can a low-energy impact cause inside a composite structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Tap testing (coin tap) is the most common technique for detecting delamination and disbond: the inspector taps the area with a solid round disc or lightweight hammer-like device and listens to the response. A clear, sharp, ringing sound indicates sound structure; a dull sound indicates damage.",
+  "id": "AMA-IIB-079",
+  "options": [
+   "X-ray inspection",
+   "Tap testing (coin tap)",
+   "Magnetic particle inspection"
+  ],
+  "stem": "What is the most common technique used to detect delamination or disbond in a composite structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "In tap testing, a dull or dead sound indicates a delamination or disbond beneath the surface, while a clear sharp ringing sound indicates sound structure.",
+  "id": "AMA-IIB-080",
+  "options": [
+   "Sound structure",
+   "A properly cured resin",
+   "A delamination or disbond under the surface"
+  ],
+  "stem": "During a tap test on a composite panel, a mechanic hears a dull, dead sound in one area. What does this indicate?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Ultrasonic inspection has proven to be a very useful tool for detecting delaminations and other internal defects in composite structures.",
+  "id": "AMA-IIB-081",
+  "options": [
+   "Dye penetrant inspection",
+   "Ultrasonic inspection",
+   "Visual inspection only"
+  ],
+  "stem": "Which inspection method is very useful for finding internal delaminations in composites?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Water tends to create additional damage in repaired parts when cured unless all moisture is removed, because most repair systems cure above the boiling point of water, which can cause a disbond at the skin-to-core interface wherever trapped water resides. Core drying cycles are typically included before repair.",
+  "id": "AMA-IIB-082",
+  "options": [
+   "It can boil during cure and cause a disbond at the skin-to-core interface",
+   "It strengthens the bond",
+   "It has no effect on the repair"
+  ],
+  "stem": "Why must trapped water be removed from a honeycomb core before a composite repair is cured?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Once the core of a sandwich part is saturated with Skydrol, complete removal is almost impossible \u2014 the part continues to weep the liquid even during cure, contaminating bondlines. Removal of contaminated core and adhesive as part of the repair is highly recommended.",
+  "id": "AMA-IIB-083",
+  "options": [
+   "Dry the core and bond over the contamination",
+   "Use extra adhesive to seal in the Skydrol",
+   "Remove the contaminated core and adhesive as part of the repair"
+  ],
+  "stem": "A honeycomb sandwich panel has Skydrol hydraulic fluid saturating its core. What must be done during the repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Erosion capabilities of composite materials are less than that of aluminum, so their application in leading-edge surfaces has generally been avoided, or they are used with an erosion coating.",
+  "id": "AMA-IIB-084",
+  "options": [
+   "They cannot be bonded to metal",
+   "They have lower erosion resistance than aluminum",
+   "They are too heavy for leading edges"
+  ],
+  "stem": "Why are composite materials generally avoided on leading-edge surfaces?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Many fiberglass and Kevlar parts have a fine aluminum mesh for lightning protection. This mesh often corrodes around bolt or screw holes, affecting electrical bonding; the mesh must be removed and new mesh installed to restore bonding.",
+  "id": "AMA-IIB-085",
+  "options": [
+   "To provide lightning protection and electrical bonding",
+   "To increase the panel's strength",
+   "To prevent UV damage"
+  ],
+  "stem": "Why do many fiberglass and Kevlar parts have a fine aluminum mesh embedded in them?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Ultraviolet light affects the strength of composite materials, so composite structures need to be protected by a finish or coating.",
+  "id": "AMA-IIB-086",
+  "options": [
+   "It makes the composite stronger",
+   "It only changes the color",
+   "It reduces the strength of the composite"
+  ],
+  "stem": "How does ultraviolet light affect composite materials?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Thin laminates can be visually inspected and tap tested, and damage requiring core replacement is trimmed to a smooth shape, with the face sheet tapered (scarfed) before the new core and plies are installed.",
+  "id": "AMA-IIB-087",
+  "options": [
+   "Fill the damage with paste adhesive only",
+   "Trim the damage to a smooth shape and taper the face sheet",
+   "Cut a square hole and rivet a metal patch over it"
+  ],
+  "stem": "What is the first step when repairing damage to a honeycomb sandwich panel that requires core replacement?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "The core replacement is usually cured with a separate curing cycle, and the mechanic must consult the repair manual for the correct repair material and procedure.",
+  "id": "AMA-IIB-088",
+  "options": [
+   "It is cured with the face sheets in one step always",
+   "It is usually cured with a separate curing cycle",
+   "It is never cured; it is glued cold only"
+  ],
+  "stem": "How is a honeycomb core replacement normally cured?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "After curing, the bagging materials are removed and the repair is inspected using visual, tap, and/or ultrasonic inspection.",
+  "id": "AMA-IIB-089",
+  "options": [
+   "Magnetic particle inspection only",
+   "Weight measurement only",
+   "Visual, tap, and/or ultrasonic inspection"
+  ],
+  "stem": "After a composite repair is cured and the bagging materials are removed, how is the repair inspected?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "A vacuum pump evacuates air and volatiles from the layup, and breather material provides a path for air to escape. Vacuum bag sealing tape (sticky tape) seals the bag to the part.",
+  "id": "AMA-IIB-090",
+  "options": [
+   "To apply paint to the repair",
+   "To evacuate air and volatiles from the layup",
+   "To heat the repair"
+  ],
+  "stem": "What is the purpose of the vacuum pump in a composite vacuum bag repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Breather material provides a path for air to escape from the layup during vacuum bagging.",
+  "id": "AMA-IIB-091",
+  "options": [
+   "To add resin to the layup",
+   "To provide a path for air to escape from the layup",
+   "To insulate the repair from heat"
+  ],
+  "stem": "What is the function of breather material in a vacuum bag layup?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Solid release films are used so that the prepreg or wet layup does not bond to the tooling or bagging materials, while perforated release film allows air and resin to pass through.",
+  "id": "AMA-IIB-092",
+  "options": [
+   "To prevent the layup from bonding to the tooling",
+   "To absorb excess moisture",
+   "To add strength to the repair"
+  ],
+  "stem": "What is the purpose of solid release film in a composite layup?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Heat bonders have a vacuum pump that supplies and controls vacuum during the cure, and they are used with heat blankets to cure repairs on the aircraft.",
+  "id": "AMA-IIB-093",
+  "options": [
+   "An ultrasonic inspection probe",
+   "A vacuum pump and temperature control for curing repairs on the aircraft",
+   "A paint spray gun"
+  ],
+  "stem": "What equipment does a heat bonder provide for composite repairs?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "The layup procedure requires reading the SRM to determine the correct repair material, then copying the repair ply information to a piece of repair material so each ply is cut to the correct size and orientation.",
+  "id": "AMA-IIB-094",
+  "options": [
+   "Read the SRM for the correct material and copy the ply information to the repair material",
+   "Guess the ply orientation from the damage shape",
+   "Use any available prepreg"
+  ],
+  "stem": "What is the first step in the layup technique for a composite repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "The ply orientation warp clock is used to track the orientation of each ply so the repair plies are laid in the correct directions specified in the SRM.",
+  "id": "AMA-IIB-095",
+  "options": [
+   "To time the cure cycle",
+   "To measure the thickness of the laminate",
+   "To record and verify the orientation of each ply in the layup"
+  ],
+  "stem": "What is a ply orientation warp clock used for in composite repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "A thermal survey checks that the heat blanket or oven provides uniform temperature over the repair area before curing begins.",
+  "id": "AMA-IIB-096",
+  "options": [
+   "To check the vacuum level only",
+   "To verify uniform temperature over the repair area before curing",
+   "To measure the thickness of the adhesive"
+  ],
+  "stem": "What is the purpose of a thermal survey before curing a composite repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "External bonded patch repairs are bonded to the outside of the damaged structure without removing the damaged plies, and are used for damage within the SRM's allowable limits.",
+  "id": "AMA-IIB-097",
+  "options": [
+   "A patch bonded to the outside of the damaged structure",
+   "A patch that replaces the entire panel",
+   "A metal patch riveted over the damage"
+  ],
+  "stem": "What is an external bonded patch repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "The laminate close to the scarf zone should be lightly sanded to prepare the surface for bonding the repair plies.",
+  "id": "AMA-IIB-098",
+  "options": [
+   "Paint the scarf zone with primer only",
+   "Drill holes around the scarf zone",
+   "Lightly sand the laminate near the scarf zone"
+  ],
+  "stem": "How is the laminate prepared near the scarf zone before bonding repair plies?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Thin-skinned honeycomb structures have low resistance to impact, liquid ingression, and erosion. Damage such as core crush, impact damage, and disbonds is often easy to detect visually due to the thin face sheets, but is sometimes overlooked.",
+  "id": "AMA-IIB-099",
+  "options": [
+   "Inability to be painted",
+   "Low resistance to impact, liquid ingression, and erosion",
+   "Excessive weight"
+  ],
+  "stem": "What durability problems do thin-skinned honeycomb structures commonly experience?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Improper hole drilling, poor fastener installation, and missing fasteners can occur in manufacturing, and hole elongation can occur due to repeated load cycling in service.",
+  "id": "AMA-IIB-100",
+  "options": [
+   "Improper hole drilling and poor fastener installation",
+   "Excessive paint thickness",
+   "Wrong ply orientation only"
+  ],
+  "stem": "What causes flawed fastener holes in composite structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "A vacuum compaction table is a convenient tool for debulking \u2014 removing trapped air and compacting the plies \u2014 before cure.",
+  "id": "AMA-IIB-101",
+  "options": [
+   "To store prepreg material",
+   "To cut the fabric to size",
+   "To debulk and compact the layup before curing"
+  ],
+  "stem": "What is a vacuum compaction table used for in composite work?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Prepreg and dry fabrics can be cut with hand tools such as scissors and knives, while air-driven power tools such as drill motors and routers are used for machining cured laminates.",
+  "id": "AMA-IIB-102",
+  "options": [
+   "A welding torch",
+   "Hand tools such as scissors and knives",
+   "A plasma cutter"
+  ],
+  "stem": "What tools are used to cut prepreg and dry fabrics?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "A caul plate is used to provide a smooth, flat surface and uniform pressure over the repair area during curing.",
+  "id": "AMA-IIB-103",
+  "options": [
+   "To provide a smooth surface and uniform pressure over the repair",
+   "To measure the cure temperature",
+   "To mix the resin"
+  ],
+  "stem": "What is a caul plate used for in a composite repair?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "In-service defects in composites include environmental degradation, impact damage, fatigue, cracks from local overload, debonding, delamination, fiber fracturing, and erosion.",
+  "id": "AMA-IIB-104",
+  "options": [
+   "Only corrosion",
+   "Only paint failure",
+   "Environmental degradation, impact damage, and delamination"
+  ],
+  "stem": "Which of the following are in-service defects found in composite structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Metal structures near composite parts can show corrosion from an inappropriate choice of aluminum alloy, damaged corrosion sealant at splices, or insufficient sealant and lack of glass fabric isolation plies at the interfaces of spars, ribs, and fittings.",
+  "id": "AMA-IIB-105",
+  "options": [
+   "Excessive paint on the composite",
+   "Missing glass fabric isolation plies at the metal-composite interface",
+   "Too much sealant"
+  ],
+  "stem": "Why might metal parts in contact with composite structures show corrosion damage?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "Woven structural fabrics are usually constructed with warp and fill yarns interlaced at right angles, giving reinforcement in two directions.",
+  "id": "AMA-IIB-106",
+  "options": [
+   "Warp and fill yarns interlaced at right angles",
+   "Fibers running in one direction only",
+   "Randomly oriented chopped fibers"
+  ],
+  "stem": "How are woven structural fabrics constructed?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Polybenzimidazole resin is an extremely high temperature resin, used where service temperatures exceed the capability of epoxies and polyimides.",
+  "id": "AMA-IIB-107",
+  "options": [
+   "Polyester",
+   "Vinyl ester",
+   "Polybenzimidazole"
+  ],
+  "stem": "Which matrix resin is used for extremely high temperature composite applications?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 1,
+  "explanation": "Polyimide resins are used for high-temperature applications, but normal epoxy composite bagging materials cannot be used with them because of the high cure temperatures involved.",
+  "id": "AMA-IIB-108",
+  "options": [
+   "They are incompatible with carbon fiber",
+   "Their cure temperatures are too high for normal epoxy bagging materials",
+   "They cure at room temperature"
+  ],
+  "stem": "Why can normal epoxy composite bagging materials not be used with polyimide resins?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 0,
+  "explanation": "New generation aircraft have fuselage and wing structures made largely of composite materials, so composite repair skills are essential for the airframe mechanic.",
+  "id": "AMA-IIB-109",
+  "options": [
+   "Fuselage and wing structures",
+   "Only interior trim",
+   "Only the radome"
+  ],
+  "stem": "Which major structures on new generation aircraft are made largely of composite materials?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 7",
+  "correctIndex": 2,
+  "explanation": "Thixotropic agents are gel-like at rest but become fluid when agitated; they have high static shear strength and low dynamic shear strength, losing viscosity under stress.",
+  "id": "AMA-IIB-110",
+  "options": [
+   "They are always liquid",
+   "They harden permanently when shaken",
+   "They are gel-like at rest but become fluid when agitated"
+  ],
+  "stem": "What is a thixotropic agent in composite materials?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "A primer is the foundation of the finish. Its role is to bond to the surface, inhibit corrosion of metal, and provide an anchor point for the finish coats.",
+  "id": "AMA-IIB-111",
+  "options": [
+   "To replace the topcoat",
+   "To bond to the surface, inhibit corrosion, and anchor the finish coats",
+   "To provide the final color only"
+  ],
+  "stem": "What is the role of a primer in aircraft painting?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "Zinc chromate is a corrosion-resistant pigment added to primers. Moisture causes it to react with the metal surface and form a passive layer that prevents corrosion. Older zinc chromate was bright yellow; current brands are often light green.",
+  "id": "AMA-IIB-112",
+  "options": [
+   "Zinc chromate",
+   "Red iron oxide",
+   "Talc"
+  ],
+  "stem": "Which primer pigment reacts with moisture to form a passive layer that prevents corrosion on metal?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "Wash primers are water-thin coatings of phosphoric acid in vinyl butyral resin solutions. They passivate the surface, temporarily provide corrosion resistance, and provide an adhesive base for the next coating. They do not require sanding.",
+  "id": "AMA-IIB-113",
+  "options": [
+   "They fill deep scratches and dents",
+   "They are the final topcoat",
+   "They passivate the surface and provide an adhesive base without sanding"
+  ],
+  "stem": "What is the function of a wash primer?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Epoxy is a synthetic thermosetting resin that produces tough, hard, chemical-resistant coatings. It uses a catalyst to activate, contains no isocyanates, and is softer than urethane, giving good chip resistance.",
+  "id": "AMA-IIB-114",
+  "options": [
+   "It requires no catalyst",
+   "It contains no isocyanates and has good chip resistance",
+   "It is the most flammable primer"
+  ],
+  "stem": "What is an advantage of epoxy primer compared with urethane primer?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "Urethane primer is a two-part product using a chemical activator to cure. Special precautions are needed when spraying because the activators contain isocyanates.",
+  "id": "AMA-IIB-115",
+  "options": [
+   "The activators contain isocyanates",
+   "The primer is water-based",
+   "The primer dries too slowly"
+  ],
+  "stem": "Why must special precautions be taken when spraying urethane primer?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "Toluene is a common solvent used in paints, paint thinners, lacquers, and adhesives, and is an acceptable thinner for zinc chromate primer. Prolonged exposure to toluene vapors should be avoided because it may be linked to brain damage.",
+  "id": "AMA-IIB-116",
+  "options": [
+   "Water",
+   "Mineral spirits",
+   "Toluene"
+  ],
+  "stem": "Which solvent is an acceptable thinner for zinc chromate primer?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Turpentine is a flammable, water-insoluble liquid solvent used as a thinner and quick-drier for varnishes, enamels, and other oil-based paints, and to clean paint equipment used with oil-based paints.",
+  "id": "AMA-IIB-117",
+  "options": [
+   "A topcoat for composites",
+   "A thinner and quick-drier for oil-based paints and varnishes",
+   "A primer for aluminum"
+  ],
+  "stem": "What is turpentine used for in aircraft painting?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "Mineral spirits is the most widely used solvent in the paint industry, used in aerosols, paints, wood preservatives, lacquers, and varnishes, and for cleaning and degreasing. It has low odor and is less flammable and less toxic than turpentine.",
+  "id": "AMA-IIB-118",
+  "options": [
+   "It is less flammable and less toxic than turpentine",
+   "It dries faster than any other solvent",
+   "It is water-soluble"
+  ],
+  "stem": "How does mineral spirits compare with turpentine as a paint solvent?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "Linseed oil generates heat as it dries, and oily rags can spontaneously ignite. Oily materials and rags must be properly disposed of after use to eliminate the risk of spontaneous ignition and fire.",
+  "id": "AMA-IIB-119",
+  "options": [
+   "They dissolve the paint",
+   "They attract insects",
+   "They can spontaneously ignite from heat generated as the oil dries"
+  ],
+  "stem": "Why must rags soaked with linseed oil be properly disposed of after use?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Varnish is a transparent protective finish primarily used for finishing wood. It has little or no color, is transparent, and has no added pigment.",
+  "id": "AMA-IIB-120",
+  "options": [
+   "A primer for fabric",
+   "A transparent protective finish for wood",
+   "A colored topcoat for metal"
+  ],
+  "stem": "What is varnish used for in aircraft finishing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "Nitrocellulose lacquers produce a hard, semiflexible finish that can be polished to a high sheen, but the clear variety yellows as it ages and can shrink until the surface crazes. Each new coat softens and blends into the previous coat, making spot repair easy.",
+  "id": "AMA-IIB-121",
+  "options": [
+   "It yellows and crazes with age",
+   "It never dries",
+   "It cannot be polished"
+  ],
+  "stem": "What is a known drawback of nitrocellulose lacquer as an aircraft finish?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "Acrylic lacquers were developed to eliminate the yellowing and crazing of nitrocellulose lacquers, and dry to a less brittle, more flexible film.",
+  "id": "AMA-IIB-122",
+  "options": [
+   "To make lacquer dry slower",
+   "To reduce the cost of lacquer",
+   "To eliminate the yellowing and crazing of nitrocellulose lacquers"
+  ],
+  "stem": "Why were acrylic lacquers developed?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Polyurethane is at the top of the list for abrasion-, stain-, and chemical-resistant properties, has a high degree of natural resistance to UV rays, and is usually the first choice for corporate and commercial aircraft.",
+  "id": "AMA-IIB-123",
+  "options": [
+   "Synthetic enamel",
+   "Polyurethane",
+   "Nitrocellulose lacquer"
+  ],
+  "stem": "Which coating is usually the first choice for finishing corporate and commercial aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "Synthetic enamel is an oil-based, single-stage paint (no clear coat) that provides durability and protection, and is one of the more economical types of finish.",
+  "id": "AMA-IIB-124",
+  "options": [
+   "An oil-based, single-stage paint with no clear coat",
+   "A two-part catalyzed coating",
+   "A water-based latex paint"
+  ],
+  "stem": "What is synthetic enamel?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "Lacquer is one of the easiest paints to spray because it dries quickly and can be applied in thin coats, but it is not very durable \u2014 bird droppings, acid rain, and gasoline spills eat down into the paint.",
+  "id": "AMA-IIB-125",
+  "options": [
+   "It cannot be sprayed",
+   "It never dries hard",
+   "Bird droppings, acid rain, and gasoline spills eat into it"
+  ],
+  "stem": "Why is lacquer not very durable as an exterior aircraft finish?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "The Poly-Fiber system uses vinyl coatings, not dope. The vinyl coatings remain flexible, do not shrink, do not support combustion, and are easily removed from the fabric with MEK, which simplifies most repairs.",
+  "id": "AMA-IIB-126",
+  "options": [
+   "They require no topcoat",
+   "They remain flexible, do not shrink, and are easily removed with MEK",
+   "They are cheaper than dope"
+  ],
+  "stem": "What are the advantages of the Poly-Fiber system's vinyl coatings over dope?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "The Ceconite covering procedures use specific brand-name, nontautening nitrate and butyrate dope as part of the STC, and must be used as specified on aircraft with a Standard Airworthiness Certificate.",
+  "id": "AMA-IIB-127",
+  "options": [
+   "Specific brand-name nontautening nitrate and butyrate dope",
+   "Vinyl coatings",
+   "Polyurethane topcoats only"
+  ],
+  "stem": "What coatings does the Ceconite STC covering system specify?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "A siphon-feed gun is a conventional spray gun familiar to most painters, while a gravity-feed gun provides the same high-quality finish with the paint cup mounted on top, feeding by gravity.",
+  "id": "AMA-IIB-128",
+  "options": [
+   "It uses no compressed air",
+   "It applies paint by dipping",
+   "The paint cup is mounted on top and feeds by gravity"
+  ],
+  "stem": "How does a gravity-feed spray gun differ from a siphon-feed gun?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Fresh air breathing systems should be used whenever coatings containing isocyanates are sprayed, because a charcoal-filtered respirator does not provide protection against isocyanate paints.",
+  "id": "AMA-IIB-129",
+  "options": [
+   "No respirator is needed",
+   "A fresh air breathing system",
+   "A dust mask"
+  ],
+  "stem": "What breathing protection must be used when spraying coatings that contain isocyanates?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "Blushing forms when solvents quickly evaporate from the paint, cooling the surface and causing moisture to condense in the finish. If blushing is noticed during painting, a slow-drying reducer should be used.",
+  "id": "AMA-IIB-130",
+  "options": [
+   "Solvents evaporate quickly and moisture condenses in the finish",
+   "The paint is applied too thickly",
+   "The primer is the wrong color"
+  ],
+  "stem": "What causes blushing in a freshly applied paint finish?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "If blushing is noticed during painting, a slow-drying reducer should be used to slow solvent evaporation.",
+  "id": "AMA-IIB-131",
+  "options": [
+   "Apply more paint immediately",
+   "Sand the surface while wet",
+   "Use a slow-drying reducer"
+  ],
+  "stem": "A painter notices blushing while spraying. What should be done?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Spray dust is caused by atomized spray particles drying before they reach the surface, landing as dry dust instead of flowing into a smooth film.",
+  "id": "AMA-IIB-132",
+  "options": [
+   "Paint applied in cold weather only",
+   "Atomized spray particles drying before they reach the surface",
+   "Too much paint on the surface"
+  ],
+  "stem": "What causes spray dust in a paint finish?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 0,
+  "explanation": "A viscosity measuring cup is used to measure the viscosity of the paint so it can be thinned correctly for spraying.",
+  "id": "AMA-IIB-133",
+  "options": [
+   "To measure the viscosity of the paint",
+   "To measure the paint's color",
+   "To filter the paint"
+  ],
+  "stem": "What is a viscosity measuring cup used for in aircraft painting?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 2,
+  "explanation": "A piston-type air compressor used for painting requires a system air filter to remove oil and water from the compressed air, preventing contamination of the paint finish.",
+  "id": "AMA-IIB-134",
+  "options": [
+   "To increase the air pressure",
+   "To cool the paint",
+   "To remove oil and water from the compressed air"
+  ],
+  "stem": "Why is a system air filter required when using a piston-type air compressor for painting?",
+  "test": "airframe"
+ },
+ {
+  "area": "Non-Metallic Structures",
+  "areaCode": "AM.II.B",
+  "citation": "FAA-H-8083-31, Ch. 8",
+  "correctIndex": 1,
+  "explanation": "Dope imparts increased tensile strength, airtightness, weather-proofing, UV protection, and tautness to the fabric cover. Aircraft dope is essentially a colloidal solution of cellulose acetate or nitrate combined with plasticizers.",
+  "id": "AMA-IIB-135",
+  "options": [
+   "Fire resistance only",
+   "Increased tensile strength, airtightness, weather-proofing, UV protection, and tautness",
+   "Increased weight and flexibility only"
+  ],
+  "stem": "What qualities does dope impart to aircraft fabric?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Tension is the stress that resists a force that tends to pull something apart. Tensile strength is measured in psi, calculated by dividing the load required to pull the material apart by its cross-sectional area.",
+  "id": "AMA-IIA-001",
+  "options": [
+   "Tension",
+   "Compression",
+   "Torsion"
+  ],
+  "stem": "What is the stress that resists a force that tends to pull a structural member apart?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "Compression is the stress that resists a crushing force, tending to shorten or squeeze aircraft parts. Its strength is also measured in psi.",
+  "id": "AMA-IIA-002",
+  "options": [
+   "Tension",
+   "Shear",
+   "Compression"
+  ],
+  "stem": "What is the stress that resists a crushing force tending to shorten or squeeze a part?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Torsion is the stress that produces twisting. The torsion strength of a material is its resistance to twisting or torque.",
+  "id": "AMA-IIA-003",
+  "options": [
+   "Torsion",
+   "Bending",
+   "Shear"
+  ],
+  "stem": "What is the stress that produces twisting in a structural member?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Shear is the stress that resists the force tending to cause one layer of a material to slide over an adjacent layer. Two riveted plates in tension subject the rivets to a shearing force.",
+  "id": "AMA-IIA-004",
+  "options": [
+   "Shear",
+   "Tension",
+   "Compression"
+  ],
+  "stem": "What is the stress that resists one layer of material sliding over an adjacent layer?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Bending stress is a combination of compression and tension: a bent member is compressed on the inside of the bend and stretched on the outside.",
+  "id": "AMA-IIA-005",
+  "options": [
+   "Compression and tension",
+   "Shear and torsion",
+   "Tension and torsion"
+  ],
+  "stem": "Bending stress is a combination of which two stresses?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "Stress is a material's internal resistance, or counterforce, that opposes deformation. The degree of deformation of a material is strain. They are related but not the same thing.",
+  "id": "AMA-IIA-006",
+  "options": [
+   "Strain is the load applied; stress is the material's weight",
+   "Stress is internal resistance to deformation; strain is the degree of deformation",
+   "Stress and strain are exactly the same thing"
+  ],
+  "stem": "What is the difference between stress and strain?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Structural members are designed to carry end loads rather than side loads \u2014 to be subjected to tension or compression rather than bending.",
+  "id": "AMA-IIA-007",
+  "options": [
+   "End loads, in tension or compression",
+   "Side loads, in bending",
+   "Only torsion loads"
+  ],
+  "stem": "What type of loads are aircraft structural members generally designed to carry?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "A truss-type fuselage is a rigid framework of steel tubing welded together so all members can carry both tension and compression loads, generally covered with fabric.",
+  "id": "AMA-IIA-008",
+  "options": [
+   "Stressed skin with longerons",
+   "Molded composite shells",
+   "Welded steel tubing in a rigid framework"
+  ],
+  "stem": "How is a truss-type fuselage constructed?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "The monocoque (single shell) fuselage relies largely on the strength of the skin to carry the primary loads, using formers, frame assemblies, and bulkheads only to give shape.",
+  "id": "AMA-IIA-009",
+  "options": [
+   "The stringers carry all loads",
+   "The skin carries the primary loads",
+   "The longerons carry all loads"
+  ],
+  "stem": "In a true monocoque fuselage, what carries the primary loads?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Semimonocoque construction adds longerons and stringers to reinforce the skin. Longerons are the heavier longitudinal members that help the skin support primary bending loads, while stringers are more numerous, lighter, and chiefly give shape and attach the skin.",
+  "id": "AMA-IIA-010",
+  "options": [
+   "Longerons are heavier and help carry bending loads; stringers are lighter and more numerous",
+   "Longerons and stringers are identical members",
+   "Stringers carry the primary loads and longerons only shape the skin"
+  ],
+  "stem": "What is the difference between longerons and stringers in a semimonocoque fuselage?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "Most modern aircraft are of semimonocoque construction, built primarily of aluminum alloys, with steel and titanium sometimes found in high-temperature areas.",
+  "id": "AMA-IIA-011",
+  "options": [
+   "Truss-type, built of steel tubing",
+   "True monocoque, built of wood",
+   "Semimonocoque, built primarily of aluminum alloys"
+  ],
+  "stem": "What is the most common fuselage construction type on modern aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "In semimonocoque fuselages, the metal skin carries part of the load, so the fuselage may withstand considerable damage and still be strong enough to hold together \u2014 no single piece is failure critical.",
+  "id": "AMA-IIA-012",
+  "options": [
+   "Only the longerons carry any load",
+   "The skin carries part of the load, so no single piece is failure critical",
+   "The skin carries no load at all"
+  ],
+  "stem": "Why can a semimonocoque fuselage withstand considerable damage and still hold together?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "A gusset is a type of connection bracket that adds strength where structural members are joined.",
+  "id": "AMA-IIA-013",
+  "options": [
+   "A connection bracket that adds strength",
+   "A type of rivet",
+   "A skin panel fastener"
+  ],
+  "stem": "What is a gusset in aircraft structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "Pressurization causes significant stress on the fuselage, and cycling from unpressurized to pressurized and back on each flight causes metal fatigue. Nearly all pressurized aircraft are semimonocoque in design.",
+  "id": "AMA-IIA-014",
+  "options": [
+   "It makes the skin thinner",
+   "It eliminates the need for inspections",
+   "It causes metal fatigue from repeated pressurization cycles"
+  ],
+  "stem": "What effect does pressurization have on a fuselage structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "The main structural member in a wing is the wing spar. Spars are the principal structural members of the wing and correspond to the longerons of the fuselage.",
+  "id": "AMA-IIA-015",
+  "options": [
+   "The wing stringer",
+   "The wing spar",
+   "The wing rib"
+  ],
+  "stem": "What is the main structural member in a wing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Ribs are the structural crosspieces that combine with spars to give the wing its airfoil shape, and they transfer loads from the skin to the spars.",
+  "id": "AMA-IIA-016",
+  "options": [
+   "They give the wing its shape and transfer loads from the skin to the spars",
+   "They carry the main bending loads",
+   "They attach the ailerons only"
+  ],
+  "stem": "What is the function of wing ribs?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "Wing construction is based on one of three fundamental designs: monospar, multispar, and box beam.",
+  "id": "AMA-IIA-017",
+  "options": [
+   "Truss, monocoque, and semimonocoque",
+   "Cantilever, semicantilever, and braced",
+   "Monospar, multispar, and box beam"
+  ],
+  "stem": "What are the three fundamental wing construction designs?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "The box beam wing uses two main longitudinal members with connecting bulkheads to furnish additional strength and give contour to the wing. Air transport category aircraft often use box beam wing construction.",
+  "id": "AMA-IIA-018",
+  "options": [
+   "External struts and wires only",
+   "Two main longitudinal members with connecting bulkheads",
+   "One main spar only"
+  ],
+  "stem": "How is a box beam wing constructed?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "In an I-beam spar, the top and bottom of the I-beam are called the caps and the vertical section is called the web. Together they carry the loads caused by wing bending.",
+  "id": "AMA-IIA-019",
+  "options": [
+   "The caps are the top and bottom; the web is the vertical section",
+   "The caps are the vertical section; the web is the top",
+   "The caps and web are the same member"
+  ],
+  "stem": "In an I-beam wing spar, what are the caps and the web?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "Fail-safe means that should one member of a complex structure fail, some other part assumes the load of the failed member and permits continued operation. A fail-safe spar is made in two sections spliced together, so if either breaks, the other can still carry the load.",
+  "id": "AMA-IIA-020",
+  "options": [
+   "The structure is guaranteed never to fail",
+   "The failed member is automatically replaced",
+   "Another part of the structure assumes the load of the failed member"
+  ],
+  "stem": "What does fail-safe construction mean in a wing spar?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "As a rule, a wing has two spars: one near the front of the wing and the other about two-thirds of the distance toward the trailing edge.",
+  "id": "AMA-IIA-021",
+  "options": [
+   "One at the root and one at the tip",
+   "One near the front and one about two-thirds toward the trailing edge",
+   "Both at the trailing edge"
+  ],
+  "stem": "Where are the two spars of a typical wing located?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "False spars are longitudinal members like spars but do not extend the entire spanwise length of the wing. They are often used as hinge supports for control surfaces.",
+  "id": "AMA-IIA-022",
+  "options": [
+   "Longitudinal members that do not extend the full span, often used as hinge supports",
+   "Spars that are not structural",
+   "Spars made of false material"
+  ],
+  "stem": "What is a false spar in a wing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "The dihedral angle \u2014 the angle of the wing up or down from the horizontal plane of the fuselage \u2014 affects the lateral stability of the aircraft.",
+  "id": "AMA-IIA-023",
+  "options": [
+   "Longitudinal stability",
+   "Directional stability",
+   "Lateral stability"
+  ],
+  "stem": "What does the wing dihedral angle affect?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "Full cantilever wings have no external bracing and are supported internally by structural members and the skin. Semicantilever wings use external struts or wires to assist in supporting the wing.",
+  "id": "AMA-IIA-024",
+  "options": [
+   "Both types are identical",
+   "Full cantilever wings have no external bracing; semicantilever wings use struts or wires",
+   "Full cantilever wings use wires; semicantilever wings use no bracing"
+  ],
+  "stem": "What is the difference between full cantilever and semicantilever wings?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Short, nearly vertical supports called jury struts are found on struts that attach to the wings a great distance from the fuselage, to subdue strut movement and oscillation caused by air flowing around the strut.",
+  "id": "AMA-IIA-025",
+  "options": [
+   "To subdue strut movement and oscillation",
+   "To attach the landing gear",
+   "To support the engine mount"
+  ],
+  "stem": "What is the purpose of a jury strut?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "Left and right on an aircraft are oriented to the perspective of a pilot seated in the flight deck.",
+  "id": "AMA-IIA-026",
+  "options": [
+   "The perspective of someone facing the nose",
+   "The perspective of someone behind the aircraft",
+   "The perspective of a pilot seated in the flight deck"
+  ],
+  "stem": "How are the left and right wings of an aircraft determined?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "The tail cone serves to close and streamline the aft end of the fuselage.",
+  "id": "AMA-IIA-027",
+  "options": [
+   "To support the horizontal stabilizer",
+   "To close and streamline the aft end of the fuselage",
+   "To house the rudder controls"
+  ],
+  "stem": "What is the purpose of the tail cone?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 0,
+  "explanation": "Wooden spars are usually made from spruce and can be classified by cross-section as solid, box-shaped, partly hollow, or I-beam. Lamination is often used to increase strength.",
+  "id": "AMA-IIA-028",
+  "options": [
+   "Spruce",
+   "Balsa only",
+   "Oak"
+  ],
+  "stem": "What wood is most commonly used for wooden wing spars?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 2,
+  "explanation": "The empennage includes the fixed surfaces \u2014 the horizontal stabilizer and vertical stabilizer \u2014 and the movable control surfaces attached to them.",
+  "id": "AMA-IIA-029",
+  "options": [
+   "The wings and fuselage",
+   "The landing gear and nacelles",
+   "The horizontal and vertical stabilizers"
+  ],
+  "stem": "What are the fixed surfaces of the empennage?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 1",
+  "correctIndex": 1,
+  "explanation": "The earliest aircraft were constructed primarily of wood, then steel tubing, and are now most commonly made of aluminum. Many newly certified aircraft are built from molded composite materials such as carbon fiber.",
+  "id": "AMA-IIA-030",
+  "options": [
+   "Composites, then aluminum, then wood",
+   "Wood, then steel tubing, then aluminum",
+   "Aluminum, then wood, then steel"
+  ],
+  "stem": "In what order did aircraft structural materials evolve?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "Sheet metal made of aluminum alloys is generally used in aircraft structures because of its strength-to-weight ratio and corrosion resistance.",
+  "id": "AMA-IIA-031",
+  "options": [
+   "Aluminum alloys",
+   "Cast iron",
+   "Copper"
+  ],
+  "stem": "What material is generally used for sheet metal in aircraft structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "Damage to metal aircraft structures is often caused by fatigue, corrosion, and accidental damage, and repairs must restore the original strength.",
+  "id": "AMA-IIA-032",
+  "options": [
+   "Only bird strikes",
+   "Only lightning strikes",
+   "Fatigue, corrosion, and accidental damage"
+  ],
+  "stem": "What commonly causes damage to metal aircraft structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "Alloy 2024 is higher in strength than 2017, and alloy 7075 is higher in strength than 2024. The T6 temper of 7075 should be avoided in corrosive environments, while T7351 improves resistance to exfoliation corrosion.",
+  "id": "AMA-IIA-033",
+  "options": [
+   "2017",
+   "7075",
+   "2024"
+  ],
+  "stem": "Which aluminum alloy has the highest strength of the three: 2017, 2024, or 7075?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "The T6 temper of 7075 should be avoided in corrosive environments. The T7351 temper is used to improve the resistance of 7075 to exfoliation corrosion.",
+  "id": "AMA-IIA-034",
+  "options": [
+   "T7351",
+   "T6",
+   "T4"
+  ],
+  "stem": "Which temper of 7075 aluminum improves its resistance to exfoliation corrosion?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "Alloy 3003 is similar to 1100 and is generally used where weight economy and corrosion resistance are desired, and it is weldable.",
+  "id": "AMA-IIA-035",
+  "options": [
+   "Alloy 7075",
+   "Alloy 2024",
+   "Alloy 3003"
+  ],
+  "stem": "Which aluminum alloy is generally used where weight economy and corrosion resistance are desired?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "The universal head (MS20470) and countersunk head (MS20426) rivets are the most commonly used in aircraft construction.",
+  "id": "AMA-IIA-036",
+  "options": [
+   "Blind rivets only",
+   "Universal head and countersunk head",
+   "Flat head and round head only"
+  ],
+  "stem": "Which two rivet head types are most commonly used in aircraft construction?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "The countersunk head angle can vary from 60\u00b0 to 120\u00b0, but 100\u00b0 is the most common angle used in aircraft work.",
+  "id": "AMA-IIA-037",
+  "options": [
+   "100\u00b0",
+   "60\u00b0",
+   "120\u00b0"
+  ],
+  "stem": "What is the most common countersunk rivet head angle used in aircraft work?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "The 2117-T rivet is used for general repair work because it can be installed in the received condition. DD rivets (2024-T4) are too hard to drive in the received condition and must be annealed first.",
+  "id": "AMA-IIA-038",
+  "options": [
+   "2024-T4 (DD)",
+   "2017-T4",
+   "2117-T"
+  ],
+  "stem": "Which rivet is used for general repair work because it can be driven in the received condition?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "DD rivets (alloy 2024-T4) are too hard to drive in the received condition and must be annealed before they can be driven.",
+  "id": "AMA-IIA-039",
+  "options": [
+   "They are only used for nonstructural work",
+   "They must be annealed before driving",
+   "They can be driven cold without treatment"
+  ],
+  "stem": "What must be done to 2024-T4 (DD) rivets before they can be driven?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "The rivet code identifies the alloy and head shape: for example, 'AD' indicates 2117-T4 aluminum and the head shape is shown by the MS number (MS20470 universal, MS20426 countersunk). The code is followed by two numbers separated by a dash giving diameter and length.",
+  "id": "AMA-IIA-040",
+  "options": [
+   "The alloy and head shape, followed by diameter and length",
+   "The manufacturer and date of production",
+   "The strength and weight only"
+  ],
+  "stem": "What does a rivet identification code tell the mechanic?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "Edge distance (edge margin) is the distance from the center of the rivet hole to the edge of the sheet. For countersunk rivets the minimum edge distance is 2.5 times the rivet diameter.",
+  "id": "AMA-IIA-041",
+  "options": [
+   "1.5 times the rivet diameter",
+   "4 times the rivet diameter",
+   "2.5 times the rivet diameter"
+  ],
+  "stem": "What is the minimum edge distance for countersunk rivets?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "Rivet pitch is the distance between rivet centers in the same row. The pitch for countersunk rivets is larger than for universal head rivets, with a minimum pitch of about 4 rivet diameters.",
+  "id": "AMA-IIA-042",
+  "options": [
+   "About 8 rivet diameters",
+   "About 4 rivet diameters",
+   "About 2 rivet diameters"
+  ],
+  "stem": "What is the minimum rivet pitch (spacing between rivets in a row) for countersunk rivets?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "A rivet spacer is used to make a quick and accurate rivet layout, marking evenly spaced rivet locations.",
+  "id": "AMA-IIA-043",
+  "options": [
+   "To make a quick and accurate rivet layout",
+   "To remove rivets",
+   "To measure rivet length"
+  ],
+  "stem": "What is a rivet spacer used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "Countersunk rivets should be driven so the head is within 0.002 inch of flush with the skin surface, without damaging the skin.",
+  "id": "AMA-IIA-044",
+  "options": [
+   "Within 0.020 inch of flush",
+   "Within 0.100 inch of flush",
+   "Within 0.002 inch of flush"
+  ],
+  "stem": "How flush must a driven countersunk rivet head be with the aircraft skin?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "A bucking bar is held against the rivet shank while the rivet gun drives the head, forming the shop head (bucktail). Bucking bars come in various shapes to fit different access situations.",
+  "id": "AMA-IIA-045",
+  "options": [
+   "To remove the rivet head",
+   "To form the shop head on the rivet shank",
+   "To drill the rivet hole"
+  ],
+  "stem": "What is a bucking bar used for when driving rivets?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "If the bucking bar is not held square to the rivet, the shank bends with the first blows and a defective rivet results.",
+  "id": "AMA-IIA-046",
+  "options": [
+   "The rivet shank bends and the rivet is defective",
+   "The rivet drives faster",
+   "The rivet becomes stronger"
+  ],
+  "stem": "What happens if the bucking bar is not held square to the rivet during driving?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "Flat sets are used for countersunk and flathead rivets, while cupped sets are used for universal head rivets.",
+  "id": "AMA-IIA-047",
+  "options": [
+   "Cupped sets",
+   "Drive punches",
+   "Flat sets"
+  ],
+  "stem": "What rivet set is used to drive countersunk head rivets?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "Pneumatic drill motors are recommended for repair work because they are lighter, run cooler, and are less likely to damage the structure than electric drills.",
+  "id": "AMA-IIA-048",
+  "options": [
+   "Hand drills only",
+   "Pneumatic drill motors",
+   "Electric drills only"
+  ],
+  "stem": "What type of drill motor is recommended for use on aircraft sheet metal repairs?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "A chip chaser is designed to remove chips and burrs lodged under the skin or in holes after drilling.",
+  "id": "AMA-IIA-049",
+  "options": [
+   "To remove chips and burrs lodged in holes or under the skin",
+   "To enlarge the hole",
+   "To deburr the drill bit"
+  ],
+  "stem": "What is a chip chaser used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "The squaring shear provides the airframe technician with a means of cutting straight lines in sheet metal, and is available as a manual, hydraulic, or pneumatic model.",
+  "id": "AMA-IIA-050",
+  "options": [
+   "To bend sheet metal into curves",
+   "To punch holes in metal",
+   "To cut straight lines in sheet metal"
+  ],
+  "stem": "What is a squaring shear used for in the sheet metal shop?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "The box and pan brake, often called the finger brake, is used to form boxes, pans, and channels, and can do everything a cornice brake can do plus more, thanks to its removable fingers.",
+  "id": "AMA-IIA-051",
+  "options": [
+   "To roll sheet metal into cylinders",
+   "To form boxes, pans, and channels",
+   "To cut sheet metal"
+  ],
+  "stem": "What is a box and pan brake used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "The press brake is the most common machine tool used to form sheet metal bends in the repair shop.",
+  "id": "AMA-IIA-052",
+  "options": [
+   "The press brake",
+   "The English wheel",
+   "The planishing hammer"
+  ],
+  "stem": "What is the most common machine tool used to form bends in sheet metal?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "The English wheel is used for shaping low crowns on large sheet metal panels.",
+  "id": "AMA-IIA-053",
+  "options": [
+   "To cut holes in sheet metal",
+   "To drive rivets",
+   "To shape low crowns on large panels"
+  ],
+  "stem": "What is an English wheel used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "The rubber pad hydropress can be used to form many parts from sheet metal using a rubber pad to press the metal into a form block.",
+  "id": "AMA-IIA-054",
+  "options": [
+   "The metal is heated and poured into a mold",
+   "A rubber pad presses the metal into a form block",
+   "Hydraulic fluid is sprayed on the metal"
+  ],
+  "stem": "How does hydropress forming work?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "A drive punch is made with a flat face instead of a point, so it can drive out a rivet or pin without spreading the metal.",
+  "id": "AMA-IIA-055",
+  "options": [
+   "It has a flat face instead of a point",
+   "It has a pointed tip",
+   "It is used to mark hole locations"
+  ],
+  "stem": "How does a drive punch differ from a prick punch?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "A pin punch is used to drive out pins and rivets after the head has been removed, because its straight shank fits the hole without enlarging it.",
+  "id": "AMA-IIA-056",
+  "options": [
+   "To mark center locations",
+   "To countersink holes",
+   "To drive out pins and rivets after the head is removed"
+  ],
+  "stem": "What is a pin punch used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "Twist drill bits are the standard bits for drilling rivet holes in aircraft sheet metal, and drill lubrication should be used to prevent overheating and to produce clean holes.",
+  "id": "AMA-IIA-057",
+  "options": [
+   "Masonry bits",
+   "Twist drill bits",
+   "Spade bits"
+  ],
+  "stem": "What type of drill bit is standard for drilling rivet holes in aircraft sheet metal?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "Special tooling has been developed to drill large holes to close tolerances, such as hole saws and adjustable reamers, and drill bushing holders guide the bit to keep holes true.",
+  "id": "AMA-IIA-058",
+  "options": [
+   "Special tooling such as hole saws and reamers guided by drill bushings",
+   "A standard twist drill only",
+   "A hammer and chisel"
+  ],
+  "stem": "How are large holes drilled accurately in aircraft structure?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "A repair patch for a non-pressurized area must be designed with the correct rivet pattern, edge distance, and overlap so the repair restores the strength of the damaged area without introducing stress concentrations.",
+  "id": "AMA-IIA-059",
+  "options": [
+   "The largest possible patch",
+   "The thinnest available material",
+   "Correct rivet pattern, edge distance, and overlap"
+  ],
+  "stem": "What must a sheet metal repair patch be designed with to restore the strength of a damaged area?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "As discussed in the fabric chapter, sheet metal repairs on fabric-covered aircraft must account for the fabric covering, and the repair must not damage the underlying structure.",
+  "id": "AMA-IIA-060",
+  "options": [
+   "The fabric must be removed permanently",
+   "The repair must not damage the underlying structure or fabric attachment",
+   "Only metal patches may be used"
+  ],
+  "stem": "What must be considered when making a sheet metal repair on a fabric-covered aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "Rivet holes in repair may be drilled with either a light drill or a heavy drill, but hole sizes for other fasteners are normally found on the work instructions or in the maintenance manual.",
+  "id": "AMA-IIA-061",
+  "options": [
+   "The maintenance manual or work instructions",
+   "The rivet manufacturer's catalog only",
+   "The mechanic's judgment alone"
+  ],
+  "stem": "Where are hole sizes for fasteners other than rivets normally found?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "Throatless shears made by the Beverly Shear company are used in the airframe repair shop to cut curves and irregular shapes in sheet metal.",
+  "id": "AMA-IIA-062",
+  "options": [
+   "To cut straight lines only",
+   "To bend sheet metal",
+   "To cut curves and irregular shapes in sheet metal"
+  ],
+  "stem": "What are throatless shears used for in the sheet metal shop?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 1,
+  "explanation": "Most stakes have machined, polished surfaces that have been hardened, and are used as forming tools to shape sheet metal over their surfaces.",
+  "id": "AMA-IIA-063",
+  "options": [
+   "Measuring tools for rivet spacing",
+   "Forming tools with machined, polished surfaces for shaping sheet metal",
+   "Cutting tools for trimming skin"
+  ],
+  "stem": "What are dollies and stakes used for in sheet metal work?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 0,
+  "explanation": "Hardwood form blocks can be constructed to duplicate the shape of a part, and sheet metal is formed over them.",
+  "id": "AMA-IIA-064",
+  "options": [
+   "To duplicate the shape of a part for forming sheet metal over",
+   "To store tools",
+   "To test rivet strength"
+  ],
+  "stem": "What are hardwood form blocks used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 4",
+  "correctIndex": 2,
+  "explanation": "The burring tool is used to remove burrs from drilled holes so rivets seat properly and stress concentrations are avoided.",
+  "id": "AMA-IIA-065",
+  "options": [
+   "To enlarge holes",
+   "To countersink holes",
+   "To remove burrs from drilled holes"
+  ],
+  "stem": "What is a burring tool used for?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 1,
+  "explanation": "Gas welding is accomplished by heating the ends or edges of the metal with a flame from burning acetylene and oxygen until the metal melts and fuses together.",
+  "id": "AMA-IIA-066",
+  "options": [
+   "Gluing the metal together with adhesive",
+   "Heating the metal with an oxy-acetylene flame until it melts and fuses",
+   "Passing electric current through the metal only"
+  ],
+  "stem": "How is gas welding accomplished?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 0,
+  "explanation": "When the electrode is touched to the metal to be welded, an arc is struck; the flux melts and releases an inert gas that shields the molten metal, and the molten flux hardens to an airtight slag covering.",
+  "id": "AMA-IIA-067",
+  "options": [
+   "The flux releases an inert gas that shields the molten metal",
+   "The electrode melts into the joint",
+   "The base metal evaporates"
+  ],
+  "stem": "In shielded metal arc welding, what does the flux do?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 2,
+  "explanation": "In a plasma welding torch, a nonconsumable tungsten electrode is used, and the plasma gas is usually argon. Plasma cutting machines can rapidly and precisely cut metal.",
+  "id": "AMA-IIA-068",
+  "options": [
+   "A consumable steel wire",
+   "A carbon rod only",
+   "A nonconsumable tungsten electrode"
+  ],
+  "stem": "What type of electrode is used in a plasma welding torch?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 1,
+  "explanation": "Before installing a regulator on a gas cylinder, the cylinder valve should be opened briefly (cracked) to blow out dust and dirt that could damage the regulator.",
+  "id": "AMA-IIA-069",
+  "options": [
+   "Open the acetylene valve fully first",
+   "Open the cylinder valve briefly to blow out dust and dirt",
+   "Tighten the regulator as hard as possible"
+  ],
+  "stem": "What must be done before installing a regulator on a gas welding cylinder?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 0,
+  "explanation": "As a safety precaution, flashback arrestors are recommended on gas welding equipment to prevent a flame from traveling back into the hoses and cylinders.",
+  "id": "AMA-IIA-070",
+  "options": [
+   "To prevent a flame from traveling back into the hoses and cylinders",
+   "To increase the gas pressure",
+   "To filter the gas"
+  ],
+  "stem": "What is the purpose of a flashback arrestor on oxy-acetylene welding equipment?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 2,
+  "explanation": "With each size of tip, a neutral, carburizing, or oxidizing flame can be produced by adjusting the gas mixture. A carburizing flame has excess acetylene and makes the metal more hardenable by adding carbon.",
+  "id": "AMA-IIA-071",
+  "options": [
+   "Hot, warm, or cold",
+   "Long, medium, or short",
+   "Neutral, carburizing, or oxidizing"
+  ],
+  "stem": "What three types of flame can be produced with an oxy-acetylene torch?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 1,
+  "explanation": "A carburizing flame makes the metal more hardenable by adding carbon to the surface of the weld.",
+  "id": "AMA-IIA-072",
+  "options": [
+   "It has no effect on the metal",
+   "It adds carbon and makes the metal more hardenable",
+   "It removes carbon and softens the metal"
+  ],
+  "stem": "What effect does a carburizing flame have on the metal being welded?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 0,
+  "explanation": "Cutting ferrous metals by the oxy-acetylene process works because the oxygen jet oxidizes (burns) the heated iron. The size of the cutting tip is determined by the thickness of the metal being cut.",
+  "id": "AMA-IIA-073",
+  "options": [
+   "The thickness of the metal being cut",
+   "The type of gas used",
+   "The length of the hose"
+  ],
+  "stem": "What determines the size of the cutting tip used in oxy-acetylene cutting?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 2,
+  "explanation": "When light-gauge metal is welded, the torch is usually held at a specific angle and moved steadily; the best angle depends on the type of weld and the amount of penetration needed. Welding can be performed by pointing the torch flame in the direction of travel (forehand) or against it (backhand).",
+  "id": "AMA-IIA-074",
+  "options": [
+   "Upward and downward only",
+   "Left-handed and right-handed",
+   "Forehand and backhand"
+  ],
+  "stem": "What are the two basic torch techniques used in gas welding?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 1,
+  "explanation": "The filler rod is added to the puddle in the amount that provides the proper reinforcement without excessive buildup, and the rod is dipped into the puddle rather than melted by the flame directly.",
+  "id": "AMA-IIA-075",
+  "options": [
+   "Hold the rod far from the puddle",
+   "Dip the rod into the puddle in the amount needed for proper reinforcement",
+   "Melt the rod with the flame before it touches the puddle"
+  ],
+  "stem": "How is filler rod correctly added to the weld puddle in gas welding?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 0,
+  "explanation": "Gas welding of certain aluminum alloys can be accomplished, but it is usually confined to thin material, and tip selection for aluminum is always one size larger than for steel of the same thickness.",
+  "id": "AMA-IIA-076",
+  "options": [
+   "One size larger than for steel of the same thickness",
+   "One size smaller than for steel",
+   "The same size as for steel"
+  ],
+  "stem": "When gas welding aluminum, what tip size is selected compared with steel of the same thickness?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 2,
+  "explanation": "Brazing requires less heat than welding and can be used to join metals without melting the base metal. In brazing, the base metal parts are heated and the filler metal is drawn into the joint by capillary action; a brazing flux is necessary to obtain a good union.",
+  "id": "AMA-IIA-077",
+  "options": [
+   "More heat than welding, and the base metal melts",
+   "The same heat as welding",
+   "Less heat than welding, and the base metal is not melted"
+  ],
+  "stem": "How does brazing differ from welding in terms of heat and the base metal?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 1,
+  "explanation": "Argon is preferred for manual TIG welding because of its better arc stability and cleaning action compared with other shielding gases.",
+  "id": "AMA-IIA-078",
+  "options": [
+   "Acetylene",
+   "Argon",
+   "Oxygen"
+  ],
+  "stem": "Which shielding gas is preferred for manual TIG welding?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 0,
+  "explanation": "A good indication of weld quality for titanium is the color of the weld: a bright silver color indicates proper shielding, while blue or straw discoloration indicates contamination by oxygen.",
+  "id": "AMA-IIA-079",
+  "options": [
+   "The color of the weld \u2014 bright silver indicates proper shielding",
+   "The weight of the weld",
+   "The smell of the weld"
+  ],
+  "stem": "What is a good indication of weld quality for titanium?",
+  "test": "airframe"
+ },
+ {
+  "area": "Metallic Structures",
+  "areaCode": "AM.II.A",
+  "citation": "FAA-H-8083-31, Ch. 5",
+  "correctIndex": 2,
+  "explanation": "There are four types of welds commonly used in flat position welding: bead, butt, lap, and fillet (corner) welds. Groove and fillet welds in heavy metals often require multiple passes.",
+  "id": "AMA-IIA-080",
+  "options": [
+   "Spot, seam, and plug only",
+   "Tack and stitch only",
+   "Bead, butt, lap, and fillet"
+  ],
+  "stem": "What are the four types of welds commonly used in flat position welding?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The primary controls are the ailerons, elevator, and rudder, which provide the aerodynamic force to make the aircraft follow a desired flightpath.",
+  "id": "AMA-IIC-001",
+  "options": [
+   "Trim tabs, servo tabs, and balance tabs",
+   "Ailerons, elevator, and rudder",
+   "Flaps, slats, and spoilers"
+  ],
+  "stem": "What are the three primary flight controls?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Lateral control is the banking or roll movement controlled by the ailerons. Longitudinal control is pitch, controlled by the elevator, and directional control is yaw, controlled by the rudder.",
+  "id": "AMA-IIC-002",
+  "options": [
+   "The ailerons",
+   "The elevator",
+   "The rudder"
+  ],
+  "stem": "Which primary control provides lateral control (roll) of the aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Longitudinal control is the climb and dive movement, or pitch, of an aircraft, controlled by the elevator.",
+  "id": "AMA-IIC-003",
+  "options": [
+   "The elevator",
+   "The rudder",
+   "The ailerons"
+  ],
+  "stem": "Which primary control provides longitudinal control (pitch) of the aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Directional control is the left and right movement, or yaw, of an aircraft, controlled by the rudder, normally operated by foot pedals.",
+  "id": "AMA-IIC-004",
+  "options": [
+   "The rudder",
+   "The ailerons",
+   "The elevator"
+  ],
+  "stem": "Which primary control provides directional control (yaw) of the aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Trim tabs are small airfoils recessed into the trailing edges of the primary control surfaces. Their purpose is to enable the pilot to trim out any unbalanced condition during flight without exerting pressure on the primary controls.",
+  "id": "AMA-IIC-005",
+  "options": [
+   "To trim out an unbalanced condition without holding pressure on the primary controls",
+   "To move the primary control surface directly",
+   "To increase lift on takeoff"
+  ],
+  "stem": "What is the purpose of a trim tab?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Servo tabs, sometimes called flight tabs, are used primarily on large main control surfaces. They aid in moving the main control surface and holding it in the desired position; only the servo tab moves in response to pilot movement of the primary controls.",
+  "id": "AMA-IIC-006",
+  "options": [
+   "They correct the aircraft's trim only",
+   "They act as speed brakes",
+   "They aid in moving the main control surface and holding it in position"
+  ],
+  "stem": "What is the purpose of a servo tab?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Balance tabs are designed to move in the opposite direction of the primary flight control, so aerodynamic forces acting on the tab assist in moving the primary control surface.",
+  "id": "AMA-IIC-007",
+  "options": [
+   "They do not move at all",
+   "In the opposite direction of the primary control surface",
+   "In the same direction as the primary control surface"
+  ],
+  "stem": "In which direction does a balance tab move relative to the primary control surface?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Spring tabs are similar in appearance to trim tabs but serve a different purpose: they aid the pilot in moving the primary control surface, like hydraulic actuators, using a spring cartridge.",
+  "id": "AMA-IIC-008",
+  "options": [
+   "To aid the pilot in moving the primary control surface",
+   "To trim the aircraft in cruise",
+   "To lock the control surface in place"
+  ],
+  "stem": "What is the purpose of a spring tab?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Flaps are located on the trailing edge of the wing and are movable to increase the wing area, thereby increasing lift on takeoff and decreasing speed during landing.",
+  "id": "AMA-IIC-009",
+  "options": [
+   "To decrease lift and increase speed",
+   "To control roll only",
+   "To increase wing area and lift on takeoff, and decrease speed on landing"
+  ],
+  "stem": "What is the purpose of wing flaps?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The lift-augmenting devices are the flaps (trailing edge and leading edge/slats) and slots. The lift-decreasing devices are speed brakes and spoilers.",
+  "id": "AMA-IIC-010",
+  "options": [
+   "Trim tabs and balance tabs",
+   "Flaps, slats, and slots",
+   "Speed brakes and spoilers"
+  ],
+  "stem": "Which auxiliary lift devices are primarily lift-augmenting?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Slats are movable control surfaces attached to the leading edge of the wing. When open (extended forward), a slot is created between the slat and the wing leading edge, which increases lift and improves handling at low airspeeds.",
+  "id": "AMA-IIC-011",
+  "options": [
+   "They create a slot that increases lift and improves low-speed handling",
+   "They decrease lift to slow the aircraft",
+   "They control yaw"
+  ],
+  "stem": "What do leading edge slats do when extended?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "A Fowler flap moves aft and down, increasing both the wing area and the camber, which increases lift more than a plain flap.",
+  "id": "AMA-IIC-012",
+  "options": [
+   "It splits into two halves",
+   "It only increases camber, not area",
+   "It moves aft and down, increasing wing area and camber"
+  ],
+  "stem": "How does a Fowler flap differ from a plain flap?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "A split flap is a portion of the lower skin that extends into the airstream, increasing drag and lift, while the upper surface remains unchanged.",
+  "id": "AMA-IIC-013",
+  "options": [
+   "The flap extends forward from the leading edge",
+   "Only the lower surface extends into the airstream",
+   "The entire flap rotates downward"
+  ],
+  "stem": "What is a split flap?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "The ground spoiler is extended only after the aircraft is on the ground, assisting in braking action by destroying lift. The flight spoiler assists in lateral control by extending whenever the aileron on that wing rotates up.",
+  "id": "AMA-IIC-014",
+  "options": [
+   "The ground spoiler extends only after landing to assist braking",
+   "The ground spoiler is used in flight for roll control",
+   "Both spoilers work identically"
+  ],
+  "stem": "What is the difference between a ground spoiler and a flight spoiler?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "When actuated as speed brakes, the spoiler panels on both wings raise up together to increase drag and decrease lift.",
+  "id": "AMA-IIC-015",
+  "options": [
+   "Only one wing's spoiler raises",
+   "The spoilers extend downward",
+   "The spoiler panels on both wings raise up together"
+  ],
+  "stem": "How do spoilers function as speed brakes?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Winglets are near-vertical extensions of the wingtip that reduce the aerodynamic drag associated with vortices at the wingtips, reducing induced drag, fuel consumption, and extending range.",
+  "id": "AMA-IIC-016",
+  "options": [
+   "To support the ailerons",
+   "To reduce induced drag from wingtip vortices",
+   "To increase the wing area for more lift"
+  ],
+  "stem": "What is the purpose of winglets?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "A canard wing aircraft has a small wing or horizontal airfoil ahead of the main lifting surfaces, rather than behind them as in a conventional aircraft. Examples are the Rutan VariEze and Beechcraft 2000 Starship.",
+  "id": "AMA-IIC-017",
+  "options": [
+   "A small wing ahead of the main lifting surfaces",
+   "A wing behind the main surfaces",
+   "A wing mounted on top of the fuselage"
+  ],
+  "stem": "What is a canard wing configuration?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Wing fences are flat metal vertical plates fixed to the upper surface of the wing. They obstruct spanwise airflow and prevent the entire wing from stalling at once, providing better slow-speed handling and stall characteristics.",
+  "id": "AMA-IIC-018",
+  "options": [
+   "To increase the wing's lift",
+   "To reduce the aircraft's weight",
+   "To obstruct spanwise airflow and prevent the whole wing stalling at once"
+  ],
+  "stem": "What is the purpose of wing fences?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The mechanical control system can include cables, push-pull tubes, and torque tubes. The cable system is the most widely used because deflections of the structure do not affect its operation.",
+  "id": "AMA-IIC-019",
+  "options": [
+   "Electrical wiring only",
+   "Cables, push-pull tubes, and torque tubes",
+   "Hydraulic lines only"
+  ],
+  "stem": "What components can a mechanical flight control system include?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "The cable system is the most widely used mechanical control system because deflections of the structure to which it is attached do not affect its operation.",
+  "id": "AMA-IIC-020",
+  "options": [
+   "Structural deflections do not affect its operation",
+   "It is the cheapest system",
+   "It requires no maintenance"
+  ],
+  "stem": "Why is the cable system the most widely used mechanical flight control system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "In a hydromechanical system, the pilot's movement opens servo valves, directing hydraulic fluid to actuators that convert hydraulic pressure into control surface movement. Because the pilot cannot feel the aerodynamic forces, artificial feel systems provide increased resistance at higher speeds.",
+  "id": "AMA-IIC-021",
+  "options": [
+   "The pilot moves the surfaces directly by muscle power",
+   "Electric motors move the surfaces",
+   "Hydraulic actuators move the surfaces, and artificial feel systems give the pilot resistance"
+  ],
+  "stem": "How does a hydromechanical flight control system work, and why does it need artificial feel?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Some aircraft with hydraulically powered controls are fitted with a stick shaker, which provides an artificial stall warning to the pilot.",
+  "id": "AMA-IIC-022",
+  "options": [
+   "To warn of low fuel",
+   "To provide an artificial stall warning",
+   "To shake the controls free of ice"
+  ],
+  "stem": "What is the purpose of a stick shaker?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Fly-by-wire employs electrical signals that transmit the pilot's actions from the flight deck through a computer to the flight control actuators. The computers can be programmed to prevent stalling and spinning, and the system reduces weight and maintenance cost.",
+  "id": "AMA-IIC-023",
+  "options": [
+   "Electrical signals through a computer to the actuators",
+   "Steel cables to the surfaces",
+   "Hydraulic lines only"
+  ],
+  "stem": "How does a fly-by-wire control system transmit the pilot's commands?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "The Airbus A-320 was the first commercial airliner to use fly-by-wire controls. Boeing used them in the 777 and newer designs, and the Dassault Falcon 7X was the first business jet with FBW.",
+  "id": "AMA-IIC-024",
+  "options": [
+   "The Boeing 747",
+   "The Cessna 172",
+   "The Airbus A-320"
+  ],
+  "stem": "What was the first commercial airliner to use fly-by-wire controls?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Longitudinal stability refers to motion in pitch. The horizontal stabilizer is the primary surface that controls longitudinal stability.",
+  "id": "AMA-IIC-025",
+  "options": [
+   "The ailerons",
+   "The horizontal stabilizer",
+   "The vertical stabilizer"
+  ],
+  "stem": "Which surface is the primary control for longitudinal stability?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Stability about the vertical axis is directional stability. The aircraft should be designed so that in straight-and-level flight it remains on its course heading.",
+  "id": "AMA-IIC-026",
+  "options": [
+   "Directional stability",
+   "Longitudinal stability",
+   "Lateral stability"
+  ],
+  "stem": "What is stability about the vertical axis called?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Mach number is the ratio of the speed of the aircraft to the local speed of sound, and it determines the magnitude of many compressibility effects.",
+  "id": "AMA-IIC-027",
+  "options": [
+   "The speed of the aircraft in knots",
+   "The altitude in feet",
+   "The ratio of aircraft speed to the local speed of sound"
+  ],
+  "stem": "What is the Mach number?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Subsonic conditions occur for Mach numbers less than one (100\u2013350 mph), where compressibility can be ignored at the lowest speeds.",
+  "id": "AMA-IIC-028",
+  "options": [
+   "Greater than Mach 5",
+   "Less than Mach 1",
+   "Between Mach 1 and Mach 3"
+  ],
+  "stem": "Subsonic flight conditions occur at what Mach numbers?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Supersonic conditions occur for Mach numbers greater than 1 but less than Mach 3 (760\u20132,280 mph). Hypersonic is greater than Mach 5.",
+  "id": "AMA-IIC-029",
+  "options": [
+   "Greater than Mach 1 but less than Mach 3",
+   "Less than Mach 1",
+   "Greater than Mach 5"
+  ],
+  "stem": "Supersonic flight conditions occur at what Mach numbers?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "A gust lock limits external wind forces from damaging the aircraft while it is parked or tied down, by locking the control surfaces in place.",
+  "id": "AMA-IIC-030",
+  "options": [
+   "To lock the controls during flight",
+   "To trim the aircraft in cruise",
+   "To prevent wind damage to control surfaces while parked"
+  ],
+  "stem": "What is the purpose of a control surface gust lock?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Rigging is broken into three major steps: placing the control system in a specific position and adjusting linkages, placing control surfaces in a reference position using a rigging jig or protractor, and setting the maximum range of travel.",
+  "id": "AMA-IIC-031",
+  "options": [
+   "Replace all cables",
+   "Position the control system, position the control surfaces, and set the range of travel",
+   "Adjust the engine only"
+  ],
+  "stem": "What are the three major steps in rigging a helicopter flight control system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "After static rigging, a functional check must be done, including verifying that the direction of movement of the main and tail rotor blades is correct in relation to pilot control movement.",
+  "id": "AMA-IIC-032",
+  "options": [
+   "The direction of blade movement is correct relative to pilot control movement",
+   "The paint is the correct color",
+   "The fuel tanks are full"
+  ],
+  "stem": "After static rigging of a helicopter, what must the functional check verify first?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Upon completion of rigging, all bolts, nuts, and rod ends should be properly secured and safetied as specified in the manufacturer's maintenance and service instructions.",
+  "id": "AMA-IIC-033",
+  "options": [
+   "All paint is touched up",
+   "The aircraft is washed",
+   "All bolts, nuts, and rod ends are properly secured and safetied"
+  ],
+  "stem": "What must be checked after completing flight control rigging?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "An autogyro is an aircraft with a free-spinning horizontal rotor that turns due to passage of air upward through the rotor, created by forward motion from a tractor or pusher engine/propeller.",
+  "id": "AMA-IIC-034",
+  "options": [
+   "A fixed wing with no rotor",
+   "A free-spinning rotor turned by air passing upward through it",
+   "A powered rotor driven by the engine"
+  ],
+  "stem": "What is an autogyro?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "A single rotor helicopter has one horizontal main rotor providing lift and direction, with a secondary rotor (tail rotor) mounted vertically on the tail to counteract the torque of the main rotor.",
+  "id": "AMA-IIC-035",
+  "options": [
+   "A tail rotor counteracts the main rotor torque",
+   "A second main rotor provides lift",
+   "The fuselage rotates to counteract torque"
+  ],
+  "stem": "How does a single rotor helicopter counteract main rotor torque?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "A dual rotor helicopter has two horizontal rotors that are counterrotating to balance aerodynamic torque, eliminating the need for a separate antitorque system.",
+  "id": "AMA-IIC-036",
+  "options": [
+   "A tail rotor is used",
+   "The rotors spin in the same direction",
+   "The two rotors are counterrotating, balancing the torque"
+  ],
+  "stem": "Why does a dual rotor helicopter not need a tail rotor?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "A fully articulated rotor is found on aircraft with more than two blades and allows each blade to move in three directions: rotate about the pitch axis, lead and lag, and flap up and down through a hinge.",
+  "id": "AMA-IIC-037",
+  "options": [
+   "Only two blades are used",
+   "Each blade can pitch, lead/lag, and flap independently",
+   "The blades are rigidly fixed"
+  ],
+  "stem": "What characterizes a fully articulated rotor system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "The semirigid rotor design is found on aircraft with two rotor blades. The blades are connected so that as one blade flaps up, the opposite blade flaps down.",
+  "id": "AMA-IIC-038",
+  "options": [
+   "Two blades connected so one flaps up as the other flaps down",
+   "Three or more blades with individual hinges",
+   "A rigid rotor with no flapping"
+  ],
+  "stem": "What characterizes a semirigid rotor system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "The collective pitch control changes the pitch angle of all main rotor blades simultaneously, controlling altitude. The cyclic controls attitude and direction, the throttle controls rpm, and the pedals maintain heading.",
+  "id": "AMA-IIC-039",
+  "options": [
+   "The cyclic stick",
+   "The throttle grip",
+   "The collective pitch stick"
+  ],
+  "stem": "Which helicopter control changes the pitch of all main rotor blades at once to control altitude?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The cyclic control stick controls the attitude and direction of flight by changing the pitch of the rotor blades cyclically as they rotate.",
+  "id": "AMA-IIC-040",
+  "options": [
+   "Engine rpm only",
+   "Attitude and direction of flight",
+   "Altitude only"
+  ],
+  "stem": "What does the helicopter cyclic control stick control?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "When an aircraft is repainted, the balance of the control surfaces must be checked, because added paint weight can change the balance. Rebalancing concerns both static and dynamic balance.",
+  "id": "AMA-IIC-041",
+  "options": [
+   "The balance of the control surfaces must be rechecked",
+   "No action is needed",
+   "Only the paint color must be checked"
+  ],
+  "stem": "Why must control surface balance be checked after an aircraft is repainted?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Rebalancing a control surface concerns both static balance (the surface's weight distribution about its hinge) and dynamic balance (its behavior in motion). Trim tabs should be secured in the neutral position during the procedure.",
+  "id": "AMA-IIC-042",
+  "options": [
+   "Static balance only",
+   "Dynamic balance only",
+   "Both static and dynamic balance"
+  ],
+  "stem": "What two types of balance are involved when rebalancing a control surface?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The scale method of balancing a control surface requires a support stand and balancing jigs, with the surface placed on level supports and the trim tab secured in neutral.",
+  "id": "AMA-IIC-043",
+  "options": [
+   "No special equipment",
+   "A support stand and balancing jigs, with the surface on level supports",
+   "A bathroom scale only"
+  ],
+  "stem": "What equipment is required for the scale method of balancing a control surface?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Aircraft manufacturers use different materials, such as lead, to balance control surfaces, adding weight ahead of the hinge line to achieve the correct balance.",
+  "id": "AMA-IIC-044",
+  "options": [
+   "Lead weights",
+   "Aluminum shims",
+   "Steel cables"
+  ],
+  "stem": "What material is commonly used to balance a control surface?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "The angle of incidence is the acute angle the wing chord makes with the longitudinal axis of the aircraft.",
+  "id": "AMA-IIC-045",
+  "options": [
+   "The angle of the aileron deflection",
+   "The angle of the propeller blade",
+   "The angle between the wing chord and the longitudinal axis"
+  ],
+  "stem": "What is the angle of incidence of a wing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The boundary layer is the thin layer of air next to the surface of the wing where the airflow is slowed by friction. Its behavior affects lift and drag.",
+  "id": "AMA-IIC-046",
+  "options": [
+   "The air far above the wing",
+   "The thin layer of air next to the wing surface slowed by friction",
+   "The layer of paint on the wing"
+  ],
+  "stem": "What is the boundary layer in aerodynamics?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "A larger wingspan compared with the chord (higher aspect ratio) reduces induced drag, while a shorter, wider wing has higher induced drag.",
+  "id": "AMA-IIC-047",
+  "options": [
+   "A larger wingspan compared with the chord reduces induced drag",
+   "A shorter wingspan always reduces drag",
+   "Wingspan has no effect on drag"
+  ],
+  "stem": "How does wingspan affect induced drag?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "An antiservo tab moves in the same direction as the control surface (opposite to a servo tab) and creates a force that resists the pilot's input, giving the pilot a feel for the control. On some aircraft with a movable horizontal stabilizer, the antiservo tab is tied through the control linkage.",
+  "id": "AMA-IIC-048",
+  "options": [
+   "It moves opposite the surface to assist the pilot",
+   "It locks the surface in place",
+   "It moves with the control surface and creates resistance to give the pilot feel"
+  ],
+  "stem": "What does an antiservo tab do?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "A chordwise barrier on the upper surface of the wing, called a stall strip, is designed to make the wing root stall before the tip, preserving aileron effectiveness at the stall.",
+  "id": "AMA-IIC-049",
+  "options": [
+   "To reduce drag at high speed",
+   "To make the wing root stall before the tip",
+   "To increase lift at the tip"
+  ],
+  "stem": "What is the purpose of a stall strip on the upper surface of a wing?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "A gap can exist between the stationary trailing edge and the control surface; if the gap is too large, airflow leaks through and reduces control effectiveness, so gap seals are used.",
+  "id": "AMA-IIC-050",
+  "options": [
+   "It reduces control effectiveness by letting air leak through",
+   "It increases lift",
+   "It has no effect"
+  ],
+  "stem": "Why is a gap between a control surface and the fixed trailing edge a concern?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "The maximum and minimum pitch angles of the main rotor blades must be within specified limits, including fore-and-aft and lateral cyclic pitch and collective pitch blade angles, verified during rigging.",
+  "id": "AMA-IIC-051",
+  "options": [
+   "The color of the rotor blades",
+   "The fuel flow rate",
+   "Maximum and minimum pitch angles of the main rotor blades"
+  ],
+  "stem": "What must be verified during helicopter rigging regarding the main rotor blades?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The tracking of the main rotor blades must be correct \u2014 all blades must follow the same tip path plane \u2014 or vibration will result.",
+  "id": "AMA-IIC-052",
+  "options": [
+   "All blades are the same weight",
+   "All blades follow the same tip path plane",
+   "All blades are the same color"
+  ],
+  "stem": "What does correct main rotor blade tracking mean?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "When dual controls are provided, they must function correctly and in synchronization, so both sets of controls move together without binding.",
+  "id": "AMA-IIC-053",
+  "options": [
+   "They function correctly and in synchronization",
+   "Only one set works at a time",
+   "They move in opposite directions"
+  ],
+  "stem": "What must be verified about dual controls during a helicopter rigging check?",
+  "test": "airframe"
+ },
+ {
+  "id": "AMA-IIC-054",
+  "test": "airframe",
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "stem": "What is standard atmospheric pressure at sea level?",
+  "options": [
+   "14.7 psi",
+   "29.92 psi",
+   "10.5 psi"
+  ],
+  "correctIndex": 0,
+  "explanation": "A column of air one square inch in cross-section, extending from sea level to the top of the atmosphere, weighs approximately 14.7 pounds, so standard atmospheric pressure at sea level is 14.7 psi. The figure 29.92 is the standard sea-level pressure in inches of mercury, not psi.",
+  "citation": "FAA-H-8083-31, Ch. 2"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "In vertical flight, if lift and thrust are greater than weight and drag, the helicopter climbs; if less, it descends.",
+  "id": "AMA-IIC-055",
+  "options": [
+   "Drag is greater than thrust",
+   "Lift and thrust are greater than weight and drag",
+   "Weight is greater than lift"
+  ],
+  "stem": "In vertical flight, what condition causes a helicopter to climb?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "A correlator is a mechanical connection between the throttle and the collective pitch control that automatically increases engine power as collective pitch is increased.",
+  "id": "AMA-IIC-056",
+  "options": [
+   "A mechanical connection between the throttle and collective pitch",
+   "A type of rotor blade",
+   "A vibration damper"
+  ],
+  "stem": "What is a correlator in a helicopter control system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Extreme low frequency vibration in helicopters is often caused by rotor imbalance or tracking problems and is felt as a slow shaking of the airframe.",
+  "id": "AMA-IIC-057",
+  "options": [
+   "Engine overheating",
+   "Low fuel pressure",
+   "Rotor imbalance or blade tracking problems"
+  ],
+  "stem": "What commonly causes extreme low frequency vibration in a helicopter?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Helicopter vibration can be categorized by frequency, and the source is identified by matching the vibration frequency to the rotor speed and its harmonics.",
+  "id": "AMA-IIC-058",
+  "options": [
+   "By listening to the radio",
+   "By matching the vibration frequency to rotor speed and harmonics",
+   "By checking the fuel quantity"
+  ],
+  "stem": "How is the source of a helicopter vibration identified?",
+  "test": "airframe"
+ },
+ {
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "citation": "FAA-H-8083-31, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "The transmission system transfers power from the engine to the main rotor, tail rotor, and accessories, reducing engine rpm to rotor rpm through gearing.",
+  "id": "AMA-IIC-059",
+  "options": [
+   "To transfer power from the engine to the rotors and accessories",
+   "To store fuel",
+   "To cool the engine"
+  ],
+  "stem": "What is the function of a helicopter transmission system?",
+  "test": "airframe"
+ },
+ {
+  "id": "AMA-IIC-060",
+  "test": "airframe",
+  "area": "Flight Controls",
+  "areaCode": "AM.II.C",
+  "stem": "Which control surface is an example of a dual-purpose flight control surface?",
+  "options": [
+   "Elevons, which perform the combined functions of the ailerons and the elevator",
+   "Flaps, which increase lift at low speeds",
+   "Spoilers, which reduce lift and increase drag"
+  ],
+  "correctIndex": 0,
+  "explanation": "Some aircraft are designed with a control surface that serves a dual purpose. Elevons perform the combined functions of the ailerons and the elevator; ruddervators similarly combine the rudder and the elevator. The ailerons, elevator, and rudder themselves are the conventional primary control surfaces, not dual-purpose ones.",
+  "citation": "FAA-H-8083-31, Ch. 1"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "Inspections are visual examinations and manual checks to determine the condition of an aircraft or component, ranging from a casual walk around to a detailed inspection involving complete disassembly and complex inspection aids.",
+  "id": "AMA-IID-001",
+  "options": [
+   "Only a flight test",
+   "Visual examinations and manual checks to determine the condition of an aircraft or component",
+   "Only a review of the logbooks"
+  ],
+  "stem": "What is an aircraft inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Thorough and repeated inspections must be considered the backbone of a good maintenance program. Irregular and haphazard inspections invariably result in gradual and certain deterioration of an aircraft.",
+  "id": "AMA-IID-002",
+  "options": [
+   "Thorough and repeated inspections are the backbone of a good maintenance program",
+   "Inspections are only needed after an accident",
+   "Inspections can be skipped if the aircraft flies well"
+  ],
+  "stem": "Why are regularly scheduled inspections important?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "Aircraft may be inspected using a flight hours inspection system, a calendar inspection system, or a combination of both.",
+  "id": "AMA-IID-003",
+  "options": [
+   "Flight hours only",
+   "Calendar time only",
+   "Flight hours, calendar time, or a combination of both"
+  ],
+  "stem": "What inspection systems can be used to schedule aircraft inspections?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "Before starting an inspection, be certain all plates, access doors, fairings, and cowling have been opened or removed and the structure cleaned. When opening them, note any oil or other evidence of fluid leakage before cleaning the area.",
+  "id": "AMA-IID-004",
+  "options": [
+   "Wash the aircraft first and inspect later",
+   "Open or remove all plates, access doors, fairings, and cowling, and clean the structure",
+   "Start by removing the engine"
+  ],
+  "stem": "What must be done before starting a detailed aircraft inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "The aircraft logbooks must be reviewed to provide background information and a maintenance history of the particular aircraft before conducting the inspection.",
+  "id": "AMA-IID-005",
+  "options": [
+   "To provide background information and maintenance history of the aircraft",
+   "To check the aircraft's paint color",
+   "To verify the pilot's license"
+  ],
+  "stem": "Why must the aircraft logbooks be reviewed before an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "Always use a checklist when performing an inspection. The checklist may be of your own design, one provided by the manufacturer, or one from another source, and it ensures no items are forgotten or overlooked.",
+  "id": "AMA-IID-006",
+  "options": [
+   "To save time by skipping items",
+   "To replace the maintenance manual",
+   "To ensure no items are forgotten or overlooked"
+  ],
+  "stem": "Why must a checklist always be used when performing an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "When the inspections are completed, appropriate entries must be made in the aircraft logbook certifying that the aircraft is in an airworthy condition and may be returned to service.",
+  "id": "AMA-IID-007",
+  "options": [
+   "Recording the weather",
+   "Certifying the aircraft is airworthy and may be returned to service",
+   "Listing the tools used"
+  ],
+  "stem": "What logbook entry must be made when an inspection is completed?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "The fuselage and hull group inspection covers fabric and skin for deterioration, distortion, other evidence of failure, and defective or insecure attachment of fittings.",
+  "id": "AMA-IID-008",
+  "options": [
+   "Fabric and skin for deterioration, distortion, and insecure fittings",
+   "Only the paint color",
+   "Only the interior carpet"
+  ],
+  "stem": "What is checked in the fuselage and hull group during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "The cabin and cockpit group inspection covers seats and safety belts for condition and security, windows and windshields for deterioration and breakage, and instruments for condition, mounting, and marking.",
+  "id": "AMA-IID-009",
+  "options": [
+   "Only the radio equipment",
+   "Only the cabin lights",
+   "Seats, safety belts, windows, and instruments"
+  ],
+  "stem": "What is checked in the cabin and cockpit group during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "The engine section is checked for visual evidence of excessive oil, fuel, and hydraulic leaks and their sources, and the internal engine is checked for cylinder compression and for metal particles on screens and sump drain plugs.",
+  "id": "AMA-IID-010",
+  "options": [
+   "Only the propeller spinner",
+   "Evidence of oil, fuel, and hydraulic leaks, and cylinder compression",
+   "Only the paint on the cowling"
+  ],
+  "stem": "What is checked in the engine and nacelle group during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "The landing gear group inspection covers shock absorbing devices for proper oleo fluid level, linkage and members for wear and distortion, and the retracting and locking mechanism for proper operation.",
+  "id": "AMA-IID-011",
+  "options": [
+   "Shock absorbers for proper oleo fluid level and the retracting mechanism for proper operation",
+   "Only the tire pressure",
+   "Only the brake pedals"
+  ],
+  "stem": "What is checked in the landing gear group during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "The wing and center section inspection covers internal structure (spars, ribs, compression members) for cracks, bends, and security, and control cables for proper tension, fraying, wear, and routing through fairleads and pulleys.",
+  "id": "AMA-IID-012",
+  "options": [
+   "Only the wingtip lights",
+   "Only the fuel quantity",
+   "Internal structure for cracks and bends, and control cables for tension and fraying"
+  ],
+  "stem": "What is checked in the wing and center section group during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "The empennage group inspection covers fixed surfaces for damage, loose fasteners, and security of attachment, and movable surfaces for damage and proper travel.",
+  "id": "AMA-IID-013",
+  "options": [
+   "Only the navigation lights",
+   "Fixed surfaces for damage and loose fasteners, and movable surfaces for proper travel",
+   "Only the tail cone paint"
+  ],
+  "stem": "What is checked in the empennage group during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Liquid penetrant inspection is used to detect surface cracks and defects in nonporous materials. Eddy current inspection detects surface and near-surface flaws and changes in conductivity, while ultrasonic inspection uses sound waves to locate internal defects.",
+  "id": "AMA-IID-014",
+  "options": [
+   "Liquid penetrant inspection",
+   "Radiographic inspection",
+   "Magnetic particle inspection"
+  ],
+  "stem": "Which nondestructive inspection method is used to detect surface cracks in nonporous materials?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "Eddy current inspection uses a coil carrying alternating current; flaws in the material disturb the flow of eddy currents and change the impedance of the coil, which the instrument displays. It can frequently be performed without removing paint or coatings.",
+  "id": "AMA-IID-015",
+  "options": [
+   "The material becomes magnetic",
+   "X-rays pass through the material",
+   "Flaws disturb the eddy currents and change the coil impedance"
+  ],
+  "stem": "How does eddy current inspection detect a flaw?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "Ultrasonic inspection is an NDI technique that uses sound waves to locate internal defects, used with straight line or angle beam testing. A layer of couplant is required to couple the transducer to the part.",
+  "id": "AMA-IID-016",
+  "options": [
+   "Magnetic fields to attract particles",
+   "Sound waves to locate internal defects",
+   "X-rays to create an image"
+  ],
+  "stem": "What does ultrasonic inspection use to locate internal defects?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "A layer of couplant is required to couple the ultrasonic transducer to the part so the sound waves can enter the material without an air gap.",
+  "id": "AMA-IID-017",
+  "options": [
+   "To couple the transducer to the part so sound waves enter the material",
+   "To clean the surface",
+   "To mark the defect location"
+  ],
+  "stem": "Why is a couplant required in ultrasonic inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "Magnetic particle inspection is used on ferromagnetic materials to detect surface and near-surface cracks. The part is magnetized and magnetic particles are applied, which gather at cracks where the magnetic field leaks.",
+  "id": "AMA-IID-018",
+  "options": [
+   "Aluminum alloys",
+   "Composite materials",
+   "Ferromagnetic materials"
+  ],
+  "stem": "Magnetic particle inspection can only be used on what type of material?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "Radiographic inspection techniques are used to locate internal defects, and the method produces a permanent test record (the film or digital image). It requires a high degree of skill for exposure and interpretation.",
+  "id": "AMA-IID-019",
+  "options": [
+   "It gives immediate results with no skill needed",
+   "It produces a permanent test record",
+   "It requires no part preparation"
+  ],
+  "stem": "What is an advantage of radiographic inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Demagnetizing a part involves decreasing the magnetizing force, using a solenoid coil energized by AC while the part is moved away from the coil, so residual magnetism is removed.",
+  "id": "AMA-IID-020",
+  "options": [
+   "Move the part away from an AC-energized solenoid coil while decreasing the field",
+   "Heat the part to a high temperature",
+   "Strike the part with a hammer"
+  ],
+  "stem": "How is a part demagnetized after magnetic particle inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "Ultrasonic inspection requires a high degree of skill and experience for interpretation, and through-transmission ultrasonic (TTU) testing is one technique used, especially for composite structures.",
+  "id": "AMA-IID-021",
+  "options": [
+   "Liquid penetrant",
+   "Visual inspection only",
+   "Through-transmission ultrasonic (TTU)"
+  ],
+  "stem": "Which ultrasonic technique is commonly used to inspect composite structures?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "Aeronautical publications \u2014 manufacturers' service bulletins, manuals, and catalogs; FAA regulations; airworthiness directives; advisory circulars; and aircraft, engine, and propeller specifications \u2014 guide mechanics in operation and maintenance.",
+  "id": "AMA-IID-022",
+  "options": [
+   "Only the aircraft logbooks",
+   "Manufacturers' bulletins, FAA regulations, ADs, and advisory circulars",
+   "Only the pilot's operating handbook"
+  ],
+  "stem": "What publications guide aviation mechanics in the operation and maintenance of aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Service bulletins or service instructions are issued by airframe, engine, and component manufacturers and may include information on inspections, modifications, and improvements.",
+  "id": "AMA-IID-023",
+  "options": [
+   "The airframe, engine, and component manufacturers",
+   "The FAA only",
+   "The aircraft owner only"
+  ],
+  "stem": "Who issues service bulletins and service instructions?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "The aircraft logbook is the record where all data concerning the aircraft is recorded, including compliance with FAA airworthiness directives and manufacturers' service bulletins, and it reflects a history of all significant events.",
+  "id": "AMA-IID-024",
+  "options": [
+   "Only the flight hours",
+   "Only the fuel purchases",
+   "All data concerning the aircraft, including AD compliance and significant events"
+  ],
+  "stem": "What information is recorded in the aircraft logbook?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "Under the calendar inspection system, the appropriate inspection is performed on the expiration of a specified number of calendar weeks, and scheduled replacement of components with hourly limitations is normally done during the calendar inspection nearest the hourly limitation.",
+  "id": "AMA-IID-025",
+  "options": [
+   "Only when the owner requests it",
+   "On the expiration of a specified number of calendar weeks",
+   "When the aircraft reaches a specified number of flight hours"
+  ],
+  "stem": "When is an inspection performed under the calendar inspection system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Under the flight hour system, aircraft are inspected when a specified number of flight hours are accumulated, and components with hourly operating limitations are normally replaced during the inspection nearest the hourly limitation.",
+  "id": "AMA-IID-026",
+  "options": [
+   "When a specified number of flight hours are accumulated",
+   "Every calendar month",
+   "Only after 100 flights"
+  ],
+  "stem": "When is an inspection performed under the flight hour inspection system?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "A ground run-up and functional check checks all powerplant controls and systems for correct response and all instruments for proper operation and indication.",
+  "id": "AMA-IID-027",
+  "options": [
+   "Only the engine oil level",
+   "Only the radio operation",
+   "All powerplant controls and systems for correct response, and instruments for proper operation"
+  ],
+  "stem": "What is checked during the ground run-up and functional check in the engine group?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "If cylinder compression is weak, the mechanic should check for improper internal condition and improper internal tolerances.",
+  "id": "AMA-IID-028",
+  "options": [
+   "Ignore it if the engine runs smoothly",
+   "Check for improper internal condition and tolerances",
+   "Replace the spark plugs only"
+  ],
+  "stem": "During an inspection, a cylinder shows weak compression. What should the mechanic do?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Batteries are checked for proper installation and charge during the cabin and cockpit group inspection.",
+  "id": "AMA-IID-029",
+  "options": [
+   "Proper installation and charge",
+   "Only the color of the terminals",
+   "Only the electrolyte color"
+  ],
+  "stem": "What is checked about the battery during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "Wheels are checked for cracks, defects, and condition of bearings; tires for wear and cuts; and brakes for proper adjustment.",
+  "id": "AMA-IID-030",
+  "options": [
+   "Only the tire pressure",
+   "Only the wheel color",
+   "Wheels for cracks and bearing condition, tires for wear and cuts, brakes for adjustment"
+  ],
+  "stem": "What is checked about the wheels, tires, and brakes during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "The autopilot system is inspected for general condition, security of attachment, and proper operation.",
+  "id": "AMA-IID-031",
+  "options": [
+   "Only the autopilot's weight",
+   "General condition, security of attachment, and proper operation",
+   "Only the autopilot computer's software version"
+  ],
+  "stem": "What is checked about the autopilot system during an inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Parachutes, life rafts, flares, and similar equipment must be inspected in accordance with the manufacturer's recommendations.",
+  "id": "AMA-IID-032",
+  "options": [
+   "In accordance with the manufacturer's recommendations",
+   "Only when they are used",
+   "Never, they are not part of the inspection"
+  ],
+  "stem": "How are parachutes, life rafts, and flares inspected?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "The airframe and engine manufacturer's instructions should be consulted when establishing inspection intervals, since intervals vary with aircraft model and type of operation.",
+  "id": "AMA-IID-033",
+  "options": [
+   "The pilot's preference",
+   "The airport's schedule",
+   "The airframe and engine manufacturer's instructions"
+  ],
+  "stem": "What should be consulted when establishing inspection intervals for an aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 1,
+  "explanation": "When making logbook entries, exercise care to ensure the entry can be clearly understood by anyone who needs to read it in the future, and if handwritten, use good penmanship and write legibly.",
+  "id": "AMA-IID-034",
+  "options": [
+   "The entry can use any abbreviations",
+   "The entry must be clearly understood by anyone reading it in the future",
+   "The entry should be as brief as possible"
+  ],
+  "stem": "What is important about the wording of aircraft logbook entries?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 0,
+  "explanation": "Eddy current inspection can frequently be performed without removing paint or coatings, and gives immediate results, but requires skill and training.",
+  "id": "AMA-IID-035",
+  "options": [
+   "It can often be performed without removing paint, and gives immediate results",
+   "It requires no training",
+   "It works on any material including wood"
+  ],
+  "stem": "What is an advantage of eddy current inspection?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "The FAA regulations governing today's aircraft are found in Title 14 of the Code of Federal Regulations (14 CFR), often called FARs, though the FAA now refers to them by the term '14 CFR part XX.'",
+  "id": "AMA-IID-036",
+  "options": [
+   "Title 49 of the U.S. Code",
+   "Title 10 of the Code of Federal Regulations",
+   "Title 14 of the Code of Federal Regulations (14 CFR)"
+  ],
+  "stem": "Where are the FAA regulations governing today's aircraft found?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "Per 14 CFR part 3, 'airworthy' means the aircraft conforms to its type design and is in a condition for safe operation.",
+  "id": "AMA-IID-037",
+  "options": [
+   "The aircraft is new from the factory",
+   "The aircraft conforms to its type design and is in a condition for safe operation",
+   "The aircraft has just passed an annual inspection"
+  ],
+  "stem": "How does 14 CFR part 3 define 'airworthy'?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "The regulations can be separated into three categories: administrative, airworthiness certification, and airworthiness operation.",
+  "id": "AMA-IID-038",
+  "options": [
+   "Administrative, airworthiness certification, and airworthiness operation",
+   "Pilot licensing, air traffic control, and airport operations",
+   "Manufacturing, sales, and import only"
+  ],
+  "stem": "What are the three categories of FAA regulations?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Special Federal Aviation Regulations (SFARs) are frequently focused very specifically on a unique situation and are usually given a limited length of time for effectiveness. The SFAR number is purely sequential and has no relevance to the regulation it addresses.",
+  "id": "AMA-IID-039",
+  "options": [
+   "They are permanent regulations",
+   "They apply to all aircraft equally",
+   "They address a unique situation for a limited time"
+  ],
+  "stem": "What is a Special Federal Aviation Regulation (SFAR)?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "The Standard Airworthiness Certificate (FAA Form 8100-2) is required to be visibly placed on board each civil aircraft.",
+  "id": "AMA-IID-040",
+  "options": [
+   "FAA Form 8130-3",
+   "FAA Form 8100-2, Standard Airworthiness Certificate",
+   "FAA Form 337"
+  ],
+  "stem": "What document must be visibly placed on board each civil aircraft?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "Most regulations and the sections within are odd numbered, because the FAA realized in 1958 that it would be necessary to add regulations later, so even numbers were left available.",
+  "id": "AMA-IID-041",
+  "options": [
+   "So that new regulations could be added later in the even-numbered spaces",
+   "Because even numbers were reserved for military rules",
+   "Because the numbering was random"
+  ],
+  "stem": "Why are most FAA regulations odd numbered?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 2,
+  "explanation": "Airworthiness can be divided into original airworthiness and recurrent airworthiness. There are three primary regulations that govern the airworthiness of an aircraft.",
+  "id": "AMA-IID-042",
+  "options": [
+   "Manufacturing airworthiness only",
+   "Operational airworthiness only",
+   "Original airworthiness and recurrent airworthiness"
+  ],
+  "stem": "What are the two areas into which airworthiness can be divided?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 1,
+  "explanation": "A 'record' means any writing, drawing, map, recording, tape, film, photograph, or other documentary material by which information is preserved or conveyed in any format, including electronic format.",
+  "id": "AMA-IID-043",
+  "options": [
+   "Only electronic records",
+   "Any writing, drawing, recording, or other documentary material in any format",
+   "Only paper logbooks"
+  ],
+  "stem": "How does 14 CFR part 3 define a 'record'?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 2",
+  "correctIndex": 0,
+  "explanation": "A 'product' means an aircraft, aircraft engine, or aircraft propeller under 14 CFR part 3 definitions.",
+  "id": "AMA-IID-044",
+  "options": [
+   "An aircraft, aircraft engine, or aircraft propeller",
+   "Only a complete aircraft",
+   "Any aviation part including nuts and bolts"
+  ],
+  "stem": "How does 14 CFR part 3 define a 'product'?",
+  "test": "airframe"
+ },
+ {
+  "area": "Airframe Inspection",
+  "areaCode": "AM.II.D",
+  "citation": "FAA-H-8083-30, Ch. 10",
+  "correctIndex": 2,
+  "explanation": "The organization, comprehensiveness, and appearance of the aircraft logbooks have an impact on the value of the aircraft \u2014 high quality logbooks can mean a higher value.",
+  "id": "AMA-IID-045",
+  "options": [
+   "Logbooks have no effect on value",
+   "Only the total flight hours matter",
+   "High quality logbooks can mean a higher aircraft value"
+  ],
+  "stem": "How do the aircraft logbooks affect the value of an aircraft?",
+  "test": "airframe"
+ }
+]

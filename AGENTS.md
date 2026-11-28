@@ -10,7 +10,11 @@ Powerplant mechanic exams (General, Airframe, Powerplant).
 - **Zustand** + `@react-native-async-storage/async-storage` for state
   (progress, mistakes, settings, flags)
 - **react-native-purchases** (RevenueCat v11) for the one-time unlock
-- **Offline-first**: all content is local JSON under `content/`
+- **Offline-first**: bundled JSON under `content/`, plus optional
+  downloaded content (see "Remote content" below)
+- Fonts: Literata (reading) + Manrope (UI) via per-weight
+  `@expo-google-fonts/*/<weight>` imports (the package index bundles
+  every weight, ~4 MB — don't import from it)
 - Builds run on **Codemagic** (`codemagic.yaml`, manual trigger only).
   Do NOT use EAS: the free-plan build quota is exhausted until Dec 1,
   2026. Do NOT create `android/` or `ios/` directories by hand — Expo
@@ -32,6 +36,7 @@ an Expo, EAS, or React Native API:
 
 ```bash
 npx expo install <package>  # ALWAYS use instead of npm/yarn/pnpm/bun add — resolves SDK-compatible versions
+                            # (if api.expo.dev is unreachable: npm install <pkg>@<version from node_modules/expo/bundledNativeModules.json>)
 npx expo start              # start the dev server
 npx expo lint               # lint
 npx tsc --noEmit            # typecheck
@@ -56,7 +61,7 @@ Defined exactly in `src/content/types.ts`:
 ```ts
 Question {
   id: string;              // e.g. "GEN-MATH-001"; samples use "SAMPLE-<TEST>-NNN"
-  test: "general" | "airframe" | "powerplant";
+  test: string;            // a test id: built-in general/airframe/powerplant, or a remote test
   area: string;            // ACS area name, e.g. "Mathematics"
   areaCode: string | null; // e.g. "AM.I.A", or null when unknown
   stem: string;
@@ -82,13 +87,42 @@ grounded in the public-domain FAA handbooks (FAA-H-8083-30/-31/-32).
 Content is AI-drafted and spot-checked, NOT reviewed by a certificated
 A&P mechanic — a mechanic review is recommended before launch.
 
-## Theme — readability-first
+## Remote content — new questions and tests without a store update
 
-Warm paper background `#FAF6EF` (never harsh pure white), dark ink text
-`#1A1A18`, base font ~18px, question text 19–20px, lineHeight ~1.6x,
-generous spacing, minimum 48dp tap targets, one primary action per
-screen. Dark mode is a warm dark `#161513` with `#EDE8DF` text, toggled
-in Home / Progress and persisted in settings (`src/theme.ts`).
+`src/content/remote.ts`. The app downloads DATA only (never code) from
+`https://teemopower.github.io/amp-test-prep/content/`:
+`manifest.json` = `{ schema: 1, version, tests: [{ id, label,
+examQuestions, examMinutes, passMark, file }] }` plus one `Question[]`
+file per test. Rules for publishers:
+
+- Bump `version` (must be greater than the bundled `content/manifest.json`
+  version) on every change; older/equal manifests are ignored.
+- Keep existing questions in order and APPEND new ones — the free tier is
+  the first 50 in bank order, so reordering would change what's free.
+- A remote bank replaces a bundled one only if it has at least as many
+  valid questions. Invalid questions are skipped (validated on download
+  and again on every launch from the cache).
+- New test ids must match `^[a-z0-9][a-z0-9-]{1,31}$`; max 12 tests,
+  8 MB per file. A new test gets Study areas and a mock exam automatically.
+- The download is cached on device (expo-file-system) and loads offline.
+  Users can also tap Progress → "Check for new questions". Skipped on web.
+
+## Design — readability-first (`src/theme.ts`, `src/components/ui.tsx`)
+
+Warm paper `#F7F3EA`, ink `#17171A`, one accent (indigo `#2F45D3`),
+success green / danger red only for answer states. Question text in
+Literata 21px × user text scale (S/M/L/XL), lineHeight 1.6; UI in
+Manrope. 48dp minimum tap targets, one primary action per screen,
+focus mode (no tab bar) while answering. Dark mode: warm `#161513`,
+text `#EDE8DF`, accent `#9AA8FF`. Design boards live in a Claude
+Design canvas (owner has the link).
+
+## Navigation
+
+Four tabs: Today · Study · Exam · Progress. Stack screens: Session
+(focus-mode practice for an area / review / Quick 10 / id list),
+ExamRun, Results, Paywall (modal), About, Flagged. Session queues are
+built in `src/sessions.ts` — all gating happens there via `playableIds`.
 
 ## State & honesty rules (`src/store.ts`)
 
@@ -97,9 +131,11 @@ in Home / Progress and persisted in settings (`src/theme.ts`).
   flatters the user.
 - **Mistakes bank / spaced repetition**: wrong → review tomorrow, then
   3 days, then 7 days on each correct re-answer, then it graduates.
-- **Flagged questions**: the "Flag this question" button under every
-  question stores the ID locally; flagged items are listed in the
-  Mistakes tab so users can report errors after launch.
+- **Flagged questions**: the flag icon in the session/exam header stores
+  the ID locally; Progress → Flagged lists them with "Report a problem"
+  (mailto with question id + content version) and "Practice these".
+- **Streak / daily goal / exam date** live in settings + `dailyLog`
+  (local dates). Today shows streak, goal and days-to-exam.
 
 ## Payments (`src/payments.ts`)
 
@@ -114,10 +150,12 @@ in Home / Progress and persisted in settings (`src/theme.ts`).
 
 ## Mock exams
 
-Real conditions: General 60 questions, Airframe 100, Powerplant 100,
-2-hour countdown, 70% pass mark, results with pass/fail and per-area
-breakdown. When the bank is smaller than the exam size, the exam uses a
-shuffled subset of everything available and says so.
+Settings come from each test's definition (General 60 / Airframe 100 /
+Powerplant 100, 120 min, 70%). The exam is persisted in
+`examInProgress` with a wall-clock `endsAt`, so it survives the app being
+killed and the clock keeps running; an exam whose time ran out is graded
+when reopened. Results: pass/fail, per-area breakdown (weakest first),
+"Review the N I missed". Requires Full Access.
 
 ## Building with Codemagic
 
@@ -154,5 +192,6 @@ gate must be enforced where the pool is built, not only in QuestionCard:
 Practice shuffled the whole bank and served locked questions as "Question
 1", and Mock Exam rendered options directly with no lock check at all
 (paywall bypass). Fixed: Practice restricts the pool to playable questions
-and Mock Exam requires Pro before starting. QuestionCard's lock stays as
-a backstop only.
+and Mock Exam requires Pro before starting. Since the Nov 27 redesign,
+every session pool is built in `src/sessions.ts` through `playableIds`
+(per question's own test for mixed lists) — keep it that way.

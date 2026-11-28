@@ -1,88 +1,114 @@
 /**
- * Theme — readability-first for long study sessions.
+ * Theme — readability-first for long study sessions (2026 redesign).
  *
- * Warm paper background (NOT harsh pure white), dark ink text, base font
- * ~18px, question text 19–20px, lineHeight ~1.6x, generous spacing,
- * minimum tap target 48dp, one primary action per screen, minimal clutter.
+ * Warm paper ground (never harsh pure white), near-black ink, one cobalt
+ * accent for actions. Green only ever means "correct", coral only "wrong".
+ * Reading text (questions, options, explanations) is Literata, a serif made
+ * for long on-screen reading; UI text is Manrope.
  *
- * Dark mode is a warm dark (#161513), not a cold blue-black, so long
- * night sessions stay comfortable. The mode is persisted in settings
- * (see src/store.ts) — this module only defines the palettes.
+ * Dark mode is a warm dark (#161513 / #EDE8DF), not a cold blue-black.
+ * The user picks mode and text size; both persist in settings (store.ts).
  */
 
 export type ThemeMode = 'light' | 'dark';
 
 export interface ThemePalette {
   mode: ThemeMode;
-  /** Page background. */
   background: string;
-  /** Card / surface background. */
   surface: string;
-  /** Lower-emphasis surface (dividers, input backgrounds). */
+  /** Tracks, chips, segmented-control wells. */
   surfaceMuted: string;
-  /** Primary text. */
   text: string;
-  /** Secondary text. */
   muted: string;
-  /** Borders and dividers. */
   border: string;
-  /** Primary accent (buttons, active tab, correct answers). */
   accent: string;
-  /** Text on a filled accent surface. */
+  accentSoft: string;
   onAccent: string;
-  /** Wrong-answer / danger. */
-  danger: string;
-  /** Warning / review-due. */
-  warning: string;
-  /** Success / correct. */
   success: string;
+  successSoft: string;
+  onSuccess: string;
+  danger: string;
+  dangerSoft: string;
+  onDanger: string;
+  warning: string;
 }
 
 export const lightTheme: ThemePalette = {
   mode: 'light',
-  background: '#FAF6EF',
-  surface: '#FFFFFF',
-  surfaceMuted: '#F1EBDD',
-  text: '#1A1A18',
-  muted: '#6B655A',
-  border: '#DDD5C3',
-  accent: '#1F5C46',
+  background: '#F7F3EA',
+  surface: '#FFFDF8',
+  surfaceMuted: '#EFE9DC',
+  text: '#17171A',
+  muted: '#66625A',
+  border: '#E7E0D2',
+  accent: '#2F45D3',
+  accentSoft: '#E6E9FB',
   onAccent: '#FFFFFF',
-  danger: '#B3261E',
+  success: '#1B7F52',
+  successSoft: '#E2F2E9',
+  onSuccess: '#FFFFFF',
+  danger: '#C2412F',
+  dangerSoft: '#FBE5E1',
+  onDanger: '#FFFFFF',
   warning: '#8A5A00',
-  success: '#1F5C46',
 };
 
 export const darkTheme: ThemePalette = {
   mode: 'dark',
   background: '#161513',
-  surface: '#221F1C',
-  surfaceMuted: '#2E2A26',
+  surface: '#201E1B',
+  surfaceMuted: '#2A2723',
   text: '#EDE8DF',
-  muted: '#A79E90',
-  border: '#3D3831',
-  accent: '#7FBFA4',
-  onAccent: '#122019',
-  danger: '#F28B82',
+  muted: '#A69E90',
+  border: '#34302A',
+  accent: '#9AA8FF',
+  accentSoft: '#262B4A',
+  onAccent: '#141526',
+  success: '#6FCF9B',
+  successSoft: '#1E2F25',
+  onSuccess: '#10241A',
+  danger: '#F08A7B',
+  dangerSoft: '#3A221E',
+  onDanger: '#2A1310',
   warning: '#F2C94C',
-  success: '#7FBFA4',
 };
 
 export function getTheme(mode: ThemeMode): ThemePalette {
   return mode === 'dark' ? darkTheme : lightTheme;
 }
 
-/** Type scale. Base body text is ~18px; questions are 19–20px. */
+/** Font family names as registered in App.tsx (one family per weight on Android). */
+export const fonts = {
+  read: 'Literata_400Regular',
+  readMedium: 'Literata_500Medium',
+  readSemi: 'Literata_600SemiBold',
+  ui: 'Manrope_500Medium',
+  uiSemi: 'Manrope_600SemiBold',
+  uiBold: 'Manrope_700Bold',
+  uiHeavy: 'Manrope_800ExtraBold',
+} as const;
+
+/** Text sizes the user can pick (Progress → Text size). */
+export const TEXT_SCALES = [0.9, 1, 1.15, 1.3] as const;
+export type TextScale = (typeof TEXT_SCALES)[number];
+
+/** Reading sizes, scaled by the user's text size. UI chrome stays fixed. */
+export function readingType(scale: number) {
+  return {
+    stem: Math.round(21 * scale),
+    option: Math.round(17 * scale),
+    explanation: Math.round(16 * scale),
+    lineHeight: 1.6,
+  };
+}
+
+/** Fixed UI type scale. */
 export const type = {
-  body: 18,
-  question: 20,
-  option: 18,
-  small: 15,
-  caption: 13,
-  title: 24,
+  title: 30,
   heading: 20,
-  /** Line height multiplier for running text (~1.6x). */
-  lineHeightMultiplier: 1.6,
+  body: 16,
+  small: 14,
+  caption: 13,
 } as const;
 
 /** Spacing scale (dp). Generous by design. */
@@ -90,8 +116,15 @@ export const spacing = {
   xs: 6,
   sm: 10,
   md: 16,
-  lg: 24,
-  xl: 32,
+  lg: 20,
+  xl: 28,
+} as const;
+
+export const radius = {
+  sm: 10,
+  md: 16,
+  lg: 20,
+  xl: 24,
 } as const;
 
 /** Minimum tap target (dp) — every tappable control must be >= this. */

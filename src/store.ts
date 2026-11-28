@@ -1,25 +1,24 @@
 /**
  * App state — Zustand + AsyncStorage (persisted).
  *
- * Per-question progress (seen / correct / incorrect), a mistakes bank
- * with simple spaced repetition, per-test readiness, settings (theme,
- * timed mode), purchase state, and flagged question IDs.
+ * READINESS — deliberately honest: readiness(test) is the percentage of the
+ * bank answered correctly AT LEAST ONCE. It only climbs on correct answers
+ * and never decreases.
  *
- * READINESS — deliberately honest: readiness(test) is the percentage of
- * the bank the user has answered correctly AT LEAST ONCE. It only climbs
- * on correct answers and never decreases — a wrong answer simply doesn't
- * move it. It never flatters: 100% means every question in the bank has
- * been answered correctly at least once.
+ * SPACED REPETITION — a wrong answer puts the question in the mistakes bank,
+ * due tomorrow. Each correct re-answer advances the interval 1 → 3 → 7 days,
+ * then the question graduates.
  *
- * SPACED REPETITION — a wrong answer puts the question in the mistakes
- * bank with next review tomorrow. Each correct re-answer advances the
- * interval: 1 day → 3 days → 7 days (then it stays at 7 days and the
- * question leaves the due queue until it comes due again).
+ * STREAK / DAILY GOAL — answers are counted per local calendar day.
+ *
+ * MOCK EXAM RESUME — an exam in progress is saved after every change, so it
+ * survives the app closing. Its clock is wall-clock (endsAt), like the real test.
  */
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import type { ThemeMode } from './theme';
+import type { TextScale, ThemeMode } from './theme';
+import type { TestId } from './content/types';
 
 export interface QuestionProgress {
   seen: number;
@@ -29,39 +28,69 @@ export interface QuestionProgress {
 }
 
 export interface MistakeEntry {
-  /** Days until the next review after the last correct re-answer. */
   intervalDays: number;
-  /** ISO date string of the next due review. */
+  /** Local date (YYYY-MM-DD) of the next due review. */
   nextReview: string;
-  /** Consecutive correct re-answers. */
   streak: number;
 }
 
-/** Spaced-repetition intervals in days: wrong → 1, then 3, then 7. */
 export const REVIEW_INTERVALS = [1, 3, 7] as const;
+export const DAILY_GOAL_CHOICES = [10, 20, 30, 50] as const;
 
 export interface Settings {
   theme: ThemeMode;
-  timedMode: boolean;
+  textScale: TextScale;
+  /** Test shown on Today and pre-selected in Study / Exam. */
+  selectedTest: TestId;
+  /** Planned test date (YYYY-MM-DD) or null. */
+  examDate: string | null;
+  dailyGoal: number;
+}
+
+export interface LastSession {
+  test: TestId;
+  area: string;
+}
+
+export interface ExamInProgress {
+  test: TestId;
+  ids: string[];
+  answers: Record<string, number>;
+  flagged: string[];
+  index: number;
+  /** Epoch ms when time runs out. */
+  endsAt: number;
+  startedAt: number;
 }
 
 interface AppState {
-  /** Progress keyed by question ID. */
   progress: Record<string, QuestionProgress>;
-  /** Mistakes bank keyed by question ID. */
   mistakes: Record<string, MistakeEntry>;
-  /** Question IDs the user flagged for review (see QuestionCard). */
   flaggedIds: string[];
   settings: Settings;
-  /** True once the user owns the full-access entitlement. Stubbed false until payments are wired. */
+  /** Answers per local day, for streak and daily goal. */
+  dailyLog: Record<string, number>;
+  lastSession: LastSession | null;
+  examInProgress: ExamInProgress | null;
+  /** Mirrors the RevenueCat entitlement (see payments.ts); RevenueCat stays the source of truth. */
   isPro: boolean;
 
   recordAnswer: (questionId: string, correct: boolean) => void;
   toggleFlag: (questionId: string) => void;
-  setTheme: (theme: ThemeMode) => void;
-  setTimedMode: (timed: boolean) => void;
+  updateSettings: (patch: Partial<Settings>) => void;
+  setLastSession: (s: LastSession) => void;
+  setExam: (exam: ExamInProgress | null) => void;
+  patchExam: (patch: Partial<ExamInProgress>) => void;
   setPro: (isPro: boolean) => void;
   resetProgress: () => void;
+}
+
+/** Local calendar date, YYYY-MM-DD. */
+export function localDate(d: Date = new Date()): string {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
 }
 
 function addDays(date: Date, days: number): Date {
@@ -70,9 +99,13 @@ function addDays(date: Date, days: number): Date {
   return d;
 }
 
-function isoDate(date: Date): string {
-  return date.toISOString().slice(0, 10);
-}
+export const DEFAULT_SETTINGS: Settings = {
+  theme: 'light',
+  textScale: 1,
+  selectedTest: 'general',
+  examDate: null,
+  dailyGoal: 20,
+};
 
 export const useAppStore = create<AppState>()(
   persist(
@@ -80,17 +113,15 @@ export const useAppStore = create<AppState>()(
       progress: {},
       mistakes: {},
       flaggedIds: [],
-      settings: { theme: 'light', timedMode: false },
+      settings: DEFAULT_SETTINGS,
+      dailyLog: {},
+      lastSession: null,
+      examInProgress: null,
       isPro: false,
 
       recordAnswer: (questionId, correct) => {
         const now = new Date();
-        const prev = get().progress[questionId] ?? {
-          seen: 0,
-          correct: 0,
-          incorrect: 0,
-          lastAnsweredAt: null,
-        };
+        const prev = get().progress[questionId] ?? { seen: 0, correct: 0, incorrect: 0, lastAnsweredAt: null };
         const next: QuestionProgress = {
           seen: prev.seen + 1,
           correct: prev.correct + (correct ? 1 : 0),
@@ -100,14 +131,12 @@ export const useAppStore = create<AppState>()(
 
         const mistakes = { ...get().mistakes };
         if (!correct) {
-          // Wrong: (re)enter the mistakes bank, due tomorrow, streak reset.
           mistakes[questionId] = {
             intervalDays: REVIEW_INTERVALS[0],
-            nextReview: isoDate(addDays(now, REVIEW_INTERVALS[0])),
+            nextReview: localDate(addDays(now, REVIEW_INTERVALS[0])),
             streak: 0,
           };
         } else if (mistakes[questionId]) {
-          // Correct re-answer: advance the interval, or graduate the question.
           const entry = mistakes[questionId];
           const nextStreak = entry.streak + 1;
           if (nextStreak >= REVIEW_INTERVALS.length) {
@@ -116,13 +145,15 @@ export const useAppStore = create<AppState>()(
             const interval = REVIEW_INTERVALS[nextStreak];
             mistakes[questionId] = {
               intervalDays: interval,
-              nextReview: isoDate(addDays(now, interval)),
+              nextReview: localDate(addDays(now, interval)),
               streak: nextStreak,
             };
           }
         }
 
-        set({ progress: { ...get().progress, [questionId]: next }, mistakes });
+        const today = localDate(now);
+        const dailyLog = { ...get().dailyLog, [today]: (get().dailyLog[today] ?? 0) + 1 };
+        set({ progress: { ...get().progress, [questionId]: next }, mistakes, dailyLog });
       },
 
       toggleFlag: (questionId) => {
@@ -134,52 +165,65 @@ export const useAppStore = create<AppState>()(
         });
       },
 
-      setTheme: (theme) => set({ settings: { ...get().settings, theme } }),
-      setTimedMode: (timed) => set({ settings: { ...get().settings, timedMode: timed } }),
+      updateSettings: (patch) => set({ settings: { ...get().settings, ...patch } }),
+      setLastSession: (s) => set({ lastSession: s }),
+      setExam: (exam) => set({ examInProgress: exam }),
+      patchExam: (patch) => {
+        const exam = get().examInProgress;
+        if (exam) set({ examInProgress: { ...exam, ...patch } });
+      },
       setPro: (isPro) => set({ isPro }),
-      resetProgress: () => set({ progress: {}, mistakes: {} }),
+      resetProgress: () => set({ progress: {}, mistakes: {}, dailyLog: {}, lastSession: null }),
     }),
     {
       name: 'amp-test-prep-store-v1',
+      version: 2,
       storage: createJSONStorage(() => AsyncStorage),
-      // Only persist data — actions are functions and must not be stored.
       partialize: (state) => ({
         progress: state.progress,
         mistakes: state.mistakes,
         flaggedIds: state.flaggedIds,
         settings: state.settings,
+        dailyLog: state.dailyLog,
+        lastSession: state.lastSession,
+        examInProgress: state.examInProgress,
         isPro: state.isPro,
       }),
+      // v1 stored settings as { theme, timedMode }: keep the theme, fill the new fields.
+      migrate: (persisted) => persisted as AppState,
+      merge: (persisted, current) => {
+        const p = (persisted ?? {}) as Partial<AppState>;
+        return {
+          ...current,
+          ...p,
+          settings: { ...DEFAULT_SETTINGS, ...(p.settings ?? {}) },
+          dailyLog: p.dailyLog ?? {},
+        };
+      },
     },
   ),
 );
 
 /** Mistakes due for review today (or overdue), oldest first. */
-export function dueMistakes(
-  mistakes: Record<string, MistakeEntry>,
-  today: Date = new Date(),
-): string[] {
-  const todayStr = isoDate(today);
+export function dueMistakes(mistakes: Record<string, MistakeEntry>, today: Date = new Date()): string[] {
+  const todayStr = localDate(today);
   return Object.entries(mistakes)
     .filter(([, entry]) => entry.nextReview <= todayStr)
     .sort((a, b) => a[1].nextReview.localeCompare(b[1].nextReview))
     .map(([id]) => id);
 }
 
-/**
- * Readiness for one test: % of the bank answered correctly at least once.
- * Only climbs on correct answers; never decreases; never flatters.
- */
-export function readinessForTest(
-  progress: Record<string, QuestionProgress>,
-  questionIds: string[],
-): number {
+/** % of the given questions answered correctly at least once. Never decreases. */
+export function readinessForTest(progress: Record<string, QuestionProgress>, questionIds: string[]): number {
   if (questionIds.length === 0) return 0;
   const correctCount = questionIds.filter((id) => (progress[id]?.correct ?? 0) > 0).length;
   return Math.round((correctCount / questionIds.length) * 100);
 }
 
-/** Per-area accuracy: { answered, correct } for the given question IDs. */
+export function correctOnceCount(progress: Record<string, QuestionProgress>, questionIds: string[]): number {
+  return questionIds.filter((id) => (progress[id]?.correct ?? 0) > 0).length;
+}
+
 export function accuracyForQuestions(
   progress: Record<string, QuestionProgress>,
   questionIds: string[],
@@ -194,4 +238,27 @@ export function accuracyForQuestions(
     }
   }
   return { answered, correct, accuracy: answered > 0 ? correct / answered : null };
+}
+
+/** Consecutive days with at least one answer, ending today (or yesterday if nothing yet today). */
+export function streakDays(dailyLog: Record<string, number>, today: Date = new Date()): number {
+  let day = new Date(today);
+  if (!dailyLog[localDate(day)]) day = addDays(day, -1);
+  let n = 0;
+  while ((dailyLog[localDate(day)] ?? 0) > 0) {
+    n += 1;
+    day = addDays(day, -1);
+  }
+  return n;
+}
+
+/** Whole days from today until the exam date (0 = today), or null when unset or past. */
+export function daysUntil(examDate: string | null, today: Date = new Date()): number | null {
+  if (!examDate) return null;
+  const [y, m, d] = examDate.split('-').map(Number);
+  if (!y || !m || !d) return null;
+  const target = new Date(y, m - 1, d);
+  const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const days = Math.round((target.getTime() - start.getTime()) / 86_400_000);
+  return days >= 0 ? days : null;
 }

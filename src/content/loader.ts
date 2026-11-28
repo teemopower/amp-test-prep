@@ -1,149 +1,186 @@
 /**
- * Content loader — reads the local JSON question banks.
+ * Content loader — builds the live question bank.
  *
- * Offline-first: all content is bundled local JSON, no network.
+ * Offline-first: the three FAA writtens ship as bundled JSON and are always
+ * available. A newer bank downloaded from the content site (see remote.ts)
+ * can replace a test's questions or add whole new tests; it is validated
+ * question by question and cached on the phone, so it also works offline.
  *
- *   content/general.json, content/airframe.json, content/powerplant.json
- *     — the real banks. They start EMPTY ([]) and are filled in by the
- *     content agents. When a real bank is empty, the loader falls back to
- *     that test's SAMPLE questions from content/sample-content.json so the
- *     app runs and every screen can be exercised now. Real content replaces
- *     samples automatically: as soon as a bank file has valid questions,
- *     the samples for that test stop loading.
+ * The live bank sits in a small Zustand store (`useContentStore`) so screens
+ * re-render when a download lands. `loadContent()` returns the current bank
+ * for code outside React.
  *
- * Every question is validated (see types.ts). Invalid questions are
- * skipped and reported — a bad row in a content file must never crash
- * the app. `loadContent()` returns the questions plus counts and any
- * errors, so the UI (and the coordinator) can see exactly what loaded.
- *
- * Manifest check: content/manifest.json declares the expected counts.
- * The loader warns (console.warn) when the manifest disagrees with what
- * actually loaded — content agents must keep the manifest in sync.
+ * FREE GATE: the first FREE_QUESTIONS_PER_TEST questions of each test, in bank
+ * order, are free. Remote banks must keep existing questions in the same
+ * order and append new ones, so the free set never shifts under a user.
  */
-
-// Metro bundles JSON with static require() — the files must exist at
-// build time. `require` with a variable path is NOT supported, hence
-// one explicit require per file.
+import { create } from 'zustand';
 import manifestData from '../../content/manifest.json';
 import generalData from '../../content/general.json';
 import airframeData from '../../content/airframe.json';
 import powerplantData from '../../content/powerplant.json';
 import sampleData from '../../content/sample-content.json';
 import {
+  BUILTIN_TESTS,
   isSampleQuestion,
+  parseTestDef,
   validateQuestion,
-  TEST_IDS,
   type ContentError,
   type ContentManifest,
   type Question,
+  type TestDef,
   type TestId,
 } from './types';
 
 export interface LoadedContent {
-  /** All valid questions, real + sample fallback, in bank order. */
+  /** Tests in display order. */
+  tests: TestDef[];
+  /** All valid questions, grouped by test, each test in bank order. */
   questions: Question[];
-  /** Questions per test (what actually loaded). */
+  /** Questions per test id, plus total. */
   counts: Record<TestId, number> & { total: number };
-  /** Per-test source: 'real' when the bank file supplied questions, 'sample' otherwise. */
-  sources: Record<TestId, 'real' | 'sample'>;
-  /** Validation failures (invalid questions were skipped). */
+  /** Per-test source: bundled bank, downloaded bank, or sample fallback. */
+  sources: Record<TestId, 'bundled' | 'remote' | 'sample'>;
   errors: ContentError[];
-  /** The manifest as declared in content/manifest.json. */
-  manifest: ContentManifest;
-  /** True when any test is still running on sample content. */
+  /** Content version: bundled manifest version, or the downloaded one when newer. */
+  version: number;
   hasSamples: boolean;
 }
 
-function asQuestionArray(raw: unknown, file: string, errors: ContentError[]): Question[] {
+/** A downloaded bank that passed validation, as cached by remote.ts. */
+export interface RemoteBank {
+  version: number;
+  tests: TestDef[];
+  /** Questions per test id. Validated on download and again in buildContent. */
+  banks: Record<TestId, Question[]>;
+}
+
+export function asQuestionArray(
+  raw: unknown,
+  file: string,
+  testIds: readonly string[],
+  errors: ContentError[],
+): Question[] {
   if (!Array.isArray(raw)) {
     errors.push({ file, questionId: '(file)', message: 'file root must be a JSON array' });
     return [];
   }
   const out: Question[] = [];
+  const seen = new Set<string>();
   for (const item of raw) {
-    const problems = validateQuestion(item, file);
+    const problems = validateQuestion(item, file, testIds);
     if (problems.length > 0) {
       errors.push(...problems);
       continue;
     }
-    out.push(item as Question);
+    const q = item as Question;
+    if (seen.has(q.id)) {
+      errors.push({ file, questionId: q.id, message: 'duplicate id' });
+      continue;
+    }
+    seen.add(q.id);
+    out.push(q);
   }
   return out;
 }
 
-function manifestCounts(manifest: ContentManifest): Record<TestId, number> & { total: number } {
-  return {
-    general: manifest.counts.general,
-    airframe: manifest.counts.airframe,
-    powerplant: manifest.counts.powerplant,
-    total: manifest.counts.total,
-  };
-}
+const BUILTIN_IDS = BUILTIN_TESTS.map((t) => t.id);
 
-let cachedContent: LoadedContent | null = null;
-
-/** Load and validate all banks. Pure and synchronous — safe to call at startup. */
-export function loadContent(): LoadedContent {
-  if (cachedContent) return cachedContent;
+/** The bundled banks, validated once. */
+function bundled(): { banks: Record<TestId, Question[]>; samples: Question[]; errors: ContentError[] } {
   const errors: ContentError[] = [];
-  const manifest = manifestData as ContentManifest;
-
-  const realByTest: Record<TestId, Question[]> = {
-    general: asQuestionArray(generalData, 'content/general.json', errors),
-    airframe: asQuestionArray(airframeData, 'content/airframe.json', errors),
-    powerplant: asQuestionArray(powerplantData, 'content/powerplant.json', errors),
+  const banks: Record<TestId, Question[]> = {
+    general: asQuestionArray(generalData, 'content/general.json', BUILTIN_IDS, errors),
+    airframe: asQuestionArray(airframeData, 'content/airframe.json', BUILTIN_IDS, errors),
+    powerplant: asQuestionArray(powerplantData, 'content/powerplant.json', BUILTIN_IDS, errors),
   };
-  const samples = asQuestionArray(sampleData, 'content/sample-content.json', errors).filter(
+  const samples = asQuestionArray(sampleData, 'content/sample-content.json', BUILTIN_IDS, errors).filter(
     isSampleQuestion,
   );
+  return { banks, samples, errors };
+}
+
+let bundledCache: ReturnType<typeof bundled> | null = null;
+
+/** Build the live bank from bundled content plus an optional downloaded bank. */
+export function buildContent(remote: RemoteBank | null): LoadedContent {
+  bundledCache ??= bundled();
+  const base = bundledCache;
+  const manifest = manifestData as ContentManifest;
+  const errors = [...base.errors];
+
+  // Re-check everything from a downloaded bank: the cached copy is read back from disk.
+  const remoteTests = (remote?.tests ?? []).map((t) => parseTestDef(t)).filter((t): t is TestDef => t !== null);
+
+  // Tests: built-ins first (a remote entry may retune their exam settings), then new remote tests.
+  const tests: TestDef[] = BUILTIN_TESTS.map((t) => remoteTests.find((r) => r.id === t.id) ?? t);
+  for (const t of remoteTests) {
+    if (!tests.some((x) => x.id === t.id)) tests.push(t);
+  }
+  const testIds = tests.map((t) => t.id);
 
   const questions: Question[] = [];
-  const sources: Record<TestId, 'real' | 'sample'> = {
-    general: 'real',
-    airframe: 'real',
-    powerplant: 'real',
-  };
-  for (const test of TEST_IDS) {
-    if (realByTest[test].length > 0) {
-      questions.push(...realByTest[test]);
+  const sources: Record<TestId, 'bundled' | 'remote' | 'sample'> = {};
+  const counts = { total: 0 } as Record<TestId, number> & { total: number };
+  for (const t of tests) {
+    const rawRemote = remote?.banks[t.id];
+    const remoteBank = rawRemote
+      ? asQuestionArray(rawRemote, `remote:${t.id}`, testIds, errors).filter((q) => q.test === t.id)
+      : undefined;
+    const own = base.banks[t.id] ?? [];
+    let bank: Question[];
+    if (remoteBank && remoteBank.length >= own.length) {
+      bank = remoteBank;
+      sources[t.id] = 'remote';
+    } else if (own.length > 0) {
+      bank = own;
+      sources[t.id] = 'bundled';
     } else {
-      sources[test] = 'sample';
-      questions.push(...samples.filter((q) => q.test === test));
+      bank = base.samples.filter((q) => q.test === t.id);
+      sources[t.id] = 'sample';
     }
+    questions.push(...bank);
+    counts[t.id] = bank.length;
+    counts.total += bank.length;
   }
 
-  const counts: Record<TestId, number> & { total: number } = {
-    general: questions.filter((q) => q.test === 'general').length,
-    airframe: questions.filter((q) => q.test === 'airframe').length,
-    powerplant: questions.filter((q) => q.test === 'powerplant').length,
-    total: questions.length,
-  };
-
-  // The manifest describes the REAL banks, not the sample fallback, so
-  // only compare when a test actually has real content.
-  const expected = manifestCounts(manifest);
-  for (const test of TEST_IDS) {
-    if (sources[test] === 'real' && expected[test] !== counts[test]) {
-      console.warn(
-        `[content] manifest mismatch for ${test}: manifest says ${expected[test]}, ` +
-          `loaded ${counts[test]}. Update content/manifest.json.`,
-      );
-    }
-  }
-  if (errors.length > 0) {
-    console.warn(`[content] ${errors.length} invalid question(s) skipped:`, errors);
-  }
-
-  const loaded: LoadedContent = {
+  // Hide tests that ended up with nothing to show.
+  const liveTests = tests.filter((t) => counts[t.id] > 0);
+  const version = Math.max(manifest.version, remote?.version ?? 0);
+  if (errors.length > 0) console.warn(`[content] ${errors.length} invalid question(s) skipped`);
+  return {
+    tests: liveTests,
     questions,
     counts,
     sources,
     errors,
-    manifest,
-    hasSamples: TEST_IDS.some((t) => sources[t] === 'sample'),
+    version,
+    hasSamples: liveTests.some((t) => sources[t.id] === 'sample'),
   };
-  cachedContent = loaded;
-  return loaded;
+}
+
+interface ContentState {
+  content: LoadedContent;
+  setRemote: (remote: RemoteBank | null) => void;
+}
+
+export const useContentStore = create<ContentState>((set) => ({
+  content: buildContent(null),
+  setRemote: (remote) => set({ content: buildContent(remote) }),
+}));
+
+/** Current live bank, for code outside React. Screens should use useContent(). */
+export function loadContent(): LoadedContent {
+  return useContentStore.getState().content;
+}
+
+/** Live bank hook: re-renders when a downloaded update lands. */
+export function useContent(): LoadedContent {
+  return useContentStore((s) => s.content);
+}
+
+export function testById(content: LoadedContent, id: TestId): TestDef | undefined {
+  return content.tests.find((t) => t.id === id);
 }
 
 /** Questions for one test, in bank order (the order that defines the free-50 gate). */
@@ -165,12 +202,22 @@ export function areasForTest(content: LoadedContent, test: TestId): string[] {
 }
 
 /** Questions for one test + area, in bank order. */
-export function questionsForArea(
-  content: LoadedContent,
-  test: TestId,
-  area: string,
-): Question[] {
+export function questionsForArea(content: LoadedContent, test: TestId, area: string): Question[] {
   return questionsForTest(content, test).filter((q) => q.area === area);
+}
+
+/**
+ * The questions a user may play in one test: everything with Full Access,
+ * otherwise only the first FREE_QUESTIONS_PER_TEST in bank order. This is THE
+ * paywall gate — every session and exam pool is built through it.
+ */
+export function playableIds(content: LoadedContent, test: TestId, isPro: boolean, freeCount: number): Set<string> {
+  const bank = questionsForTest(content, test);
+  return new Set((isPro ? bank : bank.slice(0, freeCount)).map((q) => q.id));
+}
+
+export function questionById(content: LoadedContent, id: string): Question | undefined {
+  return content.questions.find((q) => q.id === id);
 }
 
 /** Fisher–Yates shuffle (returns a new array; the bank is never mutated). */

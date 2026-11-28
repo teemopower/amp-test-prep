@@ -1,124 +1,109 @@
 /**
- * Paywall — one-time Full Access unlock ($4.99): every question in all
- * three tests, all mock exams, no limits. The free tier is the first 50
- * questions per test.
- *
- * Payments are NOT wired yet (no RevenueCat project / Play product /
- * public key). The Buy button reports that honestly instead of failing;
- * see src/payments.ts.
+ * Paywall — one-time Full Access unlock. Free tier is the first
+ * FREE_QUESTIONS_PER_TEST questions of each test. Payments report honestly
+ * when RevenueCat is not configured yet (see src/payments.ts).
  */
 import { useState } from 'react';
-import { ScrollView, StyleSheet, Text } from 'react-native';
+import { Text, View } from 'react-native';
+import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import { FREE_QUESTIONS_PER_TEST } from '../content/types';
-import {
-  FULL_ACCESS_PRICE,
-  purchaseFullAccess,
-  restorePurchases,
-  UNCONFIGURED_MESSAGE,
-} from '../payments';
+import { useContent } from '../content/loader';
+import { FULL_ACCESS_PRICE, purchaseFullAccess, restorePurchases, UNCONFIGURED_MESSAGE } from '../payments';
 import { useAppStore } from '../store';
-import { getTheme, spacing, type } from '../theme';
-import { Card, PrimaryButton, SecondaryButton, SectionTitle } from '../components/ui';
+import { fonts, spacing } from '../theme';
+import { Button, Card, Icon, IconButton, Screen, useTheme } from '../components/ui';
+import type { RootStackParamList } from '../navigation/AppNavigator';
+
+function Perk({ title, body }: { title: string; body: string }) {
+  const theme = useTheme();
+  return (
+    <View style={{ flexDirection: 'row', gap: 14 }}>
+      <View style={{ width: 28, height: 28, borderRadius: 14, backgroundColor: theme.accentSoft, alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+        <Icon name="check" color={theme.accent} size={16} stroke={2.4} />
+      </View>
+      <View style={{ flex: 1 }}>
+        <Text style={{ fontFamily: fonts.uiBold, fontSize: 16, color: theme.text }}>{title}</Text>
+        <Text style={{ fontFamily: fonts.ui, fontSize: 15, lineHeight: 22, color: theme.muted, marginTop: 2 }}>{body}</Text>
+      </View>
+    </View>
+  );
+}
 
 export default function PaywallScreen() {
-  const theme = getTheme(useAppStore((s) => s.settings.theme));
+  const navigation = useNavigation();
+  const { params } = useRoute<RouteProp<RootStackParamList, 'Paywall'>>();
+  const theme = useTheme();
+  const content = useContent();
   const isPro = useAppStore((s) => s.isPro);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
+  const total = content.questions.length;
+  const testNames = content.tests.map((t) => t.label).join(', ');
 
   const buy = async () => {
     setBusy(true);
     setMessage(null);
-    const result = await purchaseFullAccess();
-    if (result.ok) {
-      setMessage('Full Access unlocked — thank you! The whole bank is yours.');
-    } else if (result.reason === 'cancelled') {
-      setMessage('Purchase cancelled — no charge was made.');
-    } else {
-      setMessage(result.message ?? UNCONFIGURED_MESSAGE);
-    }
+    const r = await purchaseFullAccess();
     setBusy(false);
+    if (r.ok) setMessage('Full Access unlocked. Thank you!');
+    else if (r.reason === 'cancelled') setMessage('Purchase cancelled. You were not charged.');
+    else setMessage(r.message ?? UNCONFIGURED_MESSAGE);
   };
 
   const restore = async () => {
     setBusy(true);
     setMessage(null);
-    const result = await restorePurchases();
-    if (result.ok) {
-      setMessage(
-        result.isPro
-          ? 'Full Access restored — welcome back!'
-          : 'No previous purchase found for this account.',
-      );
-    } else {
-      setMessage(result.message ?? UNCONFIGURED_MESSAGE);
-    }
+    const r = await restorePurchases();
     setBusy(false);
+    if (r.ok) setMessage(r.isPro ? 'Full Access restored. Welcome back.' : 'No earlier purchase found on this Google account.');
+    else setMessage(r.message ?? UNCONFIGURED_MESSAGE);
   };
 
   return (
-    <ScrollView
-      style={{ backgroundColor: theme.background }}
-      contentContainerStyle={styles.container}
+    <Screen
+      footer={
+        isPro ? (
+          <View style={{ paddingHorizontal: spacing.md, paddingTop: 10 }}>
+            <Button label="Done" variant="ink" onPress={() => navigation.goBack()} />
+          </View>
+        ) : (
+          <View style={{ paddingHorizontal: spacing.md, paddingTop: 10, gap: 6 }}>
+            <Button label={busy ? 'Working…' : `Unlock for ${FULL_ACCESS_PRICE}`} onPress={buy} disabled={busy} />
+            <Button label="Restore purchase" variant="ghost" onPress={restore} disabled={busy} />
+          </View>
+        )
+      }
     >
-      <Text style={[styles.title, { color: theme.text }]}>Full Access</Text>
-      {isPro ? (
-        <Card theme={theme}>
-          <Text style={[styles.body, { color: theme.text }]}>
-            You already have Full Access — every question in all three tests is unlocked.
-          </Text>
-        </Card>
-      ) : (
-        <>
-          <Card theme={theme} style={{ marginBottom: spacing.md }}>
-            <SectionTitle theme={theme}>One-time {FULL_ACCESS_PRICE}</SectionTitle>
-            <Text style={[styles.body, { color: theme.text }]}>✓ All questions — General, Airframe & Powerplant</Text>
-            <Text style={[styles.body, { color: theme.text }]}>✓ All mock exams under real conditions</Text>
-            <Text style={[styles.body, { color: theme.text }]}>✓ Mistakes review & spaced repetition</Text>
-            <Text style={[styles.body, { color: theme.text }]}>✓ No subscription — pay once, keep it</Text>
-            <Text style={[styles.body, { color: theme.muted }]}>
-              Free tier: the first {FREE_QUESTIONS_PER_TEST} questions per test.
+      <View style={{ flexDirection: 'row', paddingHorizontal: 8, paddingTop: 8 }}>
+        <IconButton icon="close" label="Close" onPress={() => navigation.goBack()} />
+      </View>
+      <View style={{ paddingHorizontal: spacing.lg, gap: spacing.md }}>
+        <Text style={{ fontFamily: fonts.uiHeavy, fontSize: 13, letterSpacing: 0.5, color: theme.accent }}>
+          {(params?.reason ?? 'Full Access').toUpperCase()}
+        </Text>
+        <Text style={{ fontFamily: fonts.readSemi, fontSize: 32, lineHeight: 40, color: theme.text }}>
+          {isPro ? 'You have Full Access.' : 'Study the whole bank, once and for all.'}
+        </Text>
+        {isPro ? (
+          <Text style={{ fontFamily: fonts.ui, fontSize: 16, lineHeight: 24, color: theme.muted }}>Every question and every mock exam is unlocked on this account.</Text>
+        ) : (
+          <>
+            <Card style={{ gap: 18 }}>
+              <Perk title={`All ${total.toLocaleString()} questions`} body={`${testNames}, including every new question we add.`} />
+              <Perk title="Timed mock exams" body="Real question counts, time limits and pass marks." />
+              <Perk title="Pay once" body={`${FULL_ACCESS_PRICE}, no subscription, no ads.`} />
+            </Card>
+            <Text style={{ fontFamily: fonts.ui, fontSize: 14, lineHeight: 21, color: theme.muted, textAlign: 'center' }}>
+              Free: the first {FREE_QUESTIONS_PER_TEST} questions of every test.
             </Text>
+          </>
+        )}
+        {message ? (
+          <Card tone="accent">
+            <Text style={{ fontFamily: fonts.uiBold, fontSize: 15, lineHeight: 22, color: theme.onAccent }}>{message}</Text>
           </Card>
-          <PrimaryButton
-            label={busy ? 'Working…' : `Unlock Full Access — ${FULL_ACCESS_PRICE}`}
-            onPress={buy}
-            theme={theme}
-            disabled={busy}
-          />
-          <SecondaryButton
-            label="Restore Purchases"
-            onPress={restore}
-            theme={theme}
-            style={{ marginTop: spacing.sm }}
-          />
-          {message !== null && (
-            <Text style={[styles.message, { color: theme.muted }]}>{message}</Text>
-          )}
-        </>
-      )}
-    </ScrollView>
+        ) : null}
+      </View>
+    </Screen>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    padding: spacing.lg,
-    paddingBottom: spacing.xl,
-  },
-  title: {
-    fontSize: 28,
-    fontWeight: '800',
-    marginBottom: spacing.md,
-  },
-  body: {
-    fontSize: type.body,
-    lineHeight: type.body * 1.5,
-    marginBottom: spacing.xs,
-  },
-  message: {
-    fontSize: type.body,
-    lineHeight: type.body * 1.5,
-    marginTop: spacing.md,
-  },
-});

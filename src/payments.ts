@@ -7,7 +7,7 @@
  * ownership locally.
  *
  * UNCONFIGURED STATE: no RevenueCat project, no Play product, and no
- * public key exist yet. The Play product (amp_full_access, $29.99
+ * public key exist yet. The Play product (amp_full_access, $4.99
  * one-time) and the RevenueCat dashboard wiring happen later with the
  * user. Until then every function here reports "payments unconfigured"
  * as a value instead of crashing or throwing, and the app runs fully
@@ -28,7 +28,7 @@ export const PRODUCT_ID = 'amp_full_access';
 /** RevenueCat entitlement ID for full access. */
 export const ENTITLEMENT_ID = 'full_access';
 /** Display price of the one-time unlock (store price wins once live). */
-export const FULL_ACCESS_PRICE = '$29.99';
+export const FULL_ACCESS_PRICE = '$4.99';
 
 export type PaymentsStatus = 'initializing' | 'ready' | 'unconfigured' | 'error';
 

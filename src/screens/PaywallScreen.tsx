@@ -1,5 +1,5 @@
 /**
- * Paywall — one-time Full Access unlock ($29.99): every question in all
+ * Paywall — one-time Full Access unlock ($4.99): every question in all
  * three tests, all mock exams, no limits. The free tier is the first 50
  * questions per test.
  *

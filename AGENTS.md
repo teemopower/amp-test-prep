@@ -103,7 +103,7 @@ in Home / Progress and persisted in settings (`src/theme.ts`).
 
 ## Payments (`src/payments.ts`)
 
-- Product `amp_full_access`, entitlement `full_access`, **$29.99 one-time**.
+- Product `amp_full_access`, entitlement `full_access`, **$4.99 one-time**.
 - Gating: the first **50 questions per test are free**; the rest require Pro.
 - No RevenueCat project, Play product, or public key exists yet. The
   code guards `Purchases.configure` so the app never crashes when

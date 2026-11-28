@@ -207,7 +207,7 @@ export default function PracticeScreen() {
             <Card theme={theme} style={{ marginTop: spacing.md }}>
               <Text style={[styles.body, { color: theme.text }]}>{notice}</Text>
               <PrimaryButton
-                label="See Full Access — $29.99"
+                label="See Full Access — $4.99"
                 onPress={() => navigation.navigate('Paywall')}
                 theme={theme}
                 style={{ marginTop: spacing.md }}

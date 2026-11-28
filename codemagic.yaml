@@ -35,7 +35,7 @@
 #      put the RevenueCat public key in it (secure):
 #        EXPO_PUBLIC_REVENUECAT_ANDROID_KEY = <RevenueCat public key>
 #      The key exists only after the RevenueCat project + Play product
-#      (amp_full_access, $29.99 one-time) are created with the user.
+#      (amp_full_access, $4.99 one-time) are created with the user.
 #      Until the key is set, the build still succeeds but the paywall
 #      reports "payments unconfigured" and nothing can be bought.
 #   4. In the app's settings, scan for this codemagic.yaml on branch

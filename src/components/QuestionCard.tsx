@@ -56,7 +56,7 @@ export function QuestionCard({
           this test. Unlock full access to study the whole bank.
         </Text>
         <PrimaryButton
-          label="See Full Access — $29.99"
+          label="See Full Access — $4.99"
           onPress={() => onLockedPress?.()}
           theme={theme}
         />

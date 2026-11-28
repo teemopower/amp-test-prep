@@ -72,7 +72,7 @@ export default function HomeScreen() {
             </Text>
             {!isPro && (
               <PrimaryButton
-                label="Unlock Full Access — $29.99"
+                label="Unlock Full Access — $4.99"
                 onPress={() => navigation.navigate('Paywall')}
                 theme={theme}
                 style={{ marginTop: spacing.sm }}

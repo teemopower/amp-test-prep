@@ -129,7 +129,7 @@ the AAB is downloaded and submitted by a human with the user's go-ahead.
 Release keystore (created Nov 28, 2026): `~/workspace/keystores/amp-test-prep-release.keystore`
 (mode 600), alias `amp-test-prep`, RSA 2048, valid until Apr 15, 2054,
 SHA256 `29:DB:69:2B:03:0C:51:7E:9C:54:0B:C5:82:DD:7C:3E:A8:F0:0A:FF:B6:5C:7F:00:D8:24:23:78:8E:41:71:C0`.
-Password is user-held (delivered only in the Nov 28 handoff report, stored in no file).
+Password is in mode-600 file ~/workspace/keystores/amp-test-prep-release.keystore.password (never in chat or memory).
 
 ## Local AAB build (fallback — BLOCKED in this VM, Nov 28, 2026)
 

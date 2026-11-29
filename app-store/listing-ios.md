@@ -67,7 +67,7 @@ Full Access ($4.99 non-consumable in-app purchase "amp_full_access") unlocks eve
 
 Question updates: on launch (or Progress > "Check for new questions") the app downloads question data files (JSON text) from our website, teemopower.github.io. These are data only: no executable code is downloaded and app behavior does not change.
 
-Content: original practice questions written from the FAA's public-domain handbooks (FAA-H-8083-30, -31, -32). The app is an independent study aid, not affiliated with or endorsed by the FAA, and says so in the app (Progress > About) and in the description.
+Content: original practice questions written from the FAA's public-domain handbooks (FAA-H-8083-30, -31, -32). The app is an independent study aid, not affiliated with or endorsed by the FAA, and says so in the app (Progress > "About & sources") and in the description.
 
 ## Screenshots (this folder)
 - iphone69-1-today … iphone69-6-dark: 1320x2868 (6.9"), captions: See how ready you are / Every answer

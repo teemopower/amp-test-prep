@@ -96,8 +96,8 @@ reports invalid ones instead of crashing. Keep `content/manifest.json`
 counts in sync with the real banks — the loader warns on mismatch.
 Target bank: ~2,500 questions across the three tests and 40 ACS areas,
 grounded in the public-domain FAA handbooks (FAA-H-8083-30/-31/-32).
-Content is AI-drafted and spot-checked, NOT reviewed by a certificated
-A&P mechanic — a mechanic review is recommended before launch.
+Content is drafted against the handbooks and spot-checked, NOT reviewed by a
+certificated A&P mechanic — a mechanic review is still recommended.
 
 ## Remote content — new questions and tests without a store update
 
@@ -129,8 +129,8 @@ success green / danger red only for answer states. Question text in
 Literata 21px × user text scale (S/M/L/XL), lineHeight 1.6; UI in
 Manrope. 48dp minimum tap targets, one primary action per screen,
 focus mode (no tab bar) while answering. Dark mode: warm `#161513`,
-text `#EDE8DF`, accent `#9AA8FF`. Design boards live in a Claude
-Design canvas (owner has the link).
+text `#EDE8DF`, accent `#9AA8FF`. Design boards live in a design
+canvas (owner has the link).
 
 ## Navigation
 
@@ -156,12 +156,12 @@ built in `src/sessions.ts` — all gating happens there via `playableIds`.
 
 - Product `amp_full_access`, entitlement `full_access`, **$4.99 one-time**.
 - Gating: the first **50 questions per test are free**; the rest require Pro.
-- No RevenueCat project, Play product, or public key exists yet. The
-  code guards `Purchases.configure` so the app never crashes when
-  unconfigured, and the paywall reports that honestly. The Play product
-  and RevenueCat dashboard wiring happen later with the user — the key
-  goes in the Codemagic env group `amp-test-prep` as
-  `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY`.
+- RevenueCat project 41a935bc: Play app (live) and App Store app. Keys in the
+  Codemagic env group `amp-test-prep`: `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY`,
+  `EXPO_PUBLIC_REVENUECAT_IOS_KEY`. Without a key for the platform the app
+  never crashes; the paywall says purchases aren't available.
+- App Store: product `amp_full_access` (non-consumable), app 6840505528.
+  Listing, review notes and screenshots: `app-store/`.
 
 ## Mock exams
 

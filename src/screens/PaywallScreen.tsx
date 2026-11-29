@@ -1,14 +1,25 @@
 /**
  * Paywall — one-time Full Access unlock. Free tier is the first
- * FREE_QUESTIONS_PER_TEST questions of each test. Payments report honestly
- * when RevenueCat is not configured yet (see src/payments.ts).
+ * FREE_QUESTIONS_PER_TEST questions of each test. The price shown is the
+ * store's localized price once it loads. The review-code entry exists on
+ * Android only (see REVIEW_CODE_ENABLED in src/payments.ts).
  */
-import { useState } from 'react';
-import { Pressable, Text, TextInput, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import { Linking, Pressable, Text, TextInput, View } from 'react-native';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import { FREE_QUESTIONS_PER_TEST } from '../content/types';
 import { useContent } from '../content/loader';
-import { FULL_ACCESS_PRICE, isReviewCode, purchaseFullAccess, restorePurchases, UNCONFIGURED_MESSAGE } from '../payments';
+import {
+  FULL_ACCESS_PRICE,
+  fullAccessPrice,
+  isReviewCode,
+  purchaseFullAccess,
+  restorePurchases,
+  REVIEW_CODE_ENABLED,
+  STORE_ACCOUNT,
+  UNCONFIGURED_MESSAGE,
+} from '../payments';
+import { SITE } from './AboutScreen';
 import { useAppStore } from '../store';
 import { fonts, radius, spacing } from '../theme';
 import { Button, Card, Icon, IconButton, Screen, useTheme } from '../components/ui';
@@ -40,6 +51,17 @@ export default function PaywallScreen() {
   const [codeOpen, setCodeOpen] = useState(false);
   const [code, setCode] = useState('');
   const unlockWithCode = useAppStore((s) => s.unlockWithCode);
+  const [price, setPrice] = useState(FULL_ACCESS_PRICE);
+
+  useEffect(() => {
+    let live = true;
+    fullAccessPrice().then((p) => {
+      if (live && p) setPrice(p);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
 
   const applyCode = () => {
     if (isReviewCode(code)) {
@@ -68,7 +90,7 @@ export default function PaywallScreen() {
     setMessage(null);
     const r = await restorePurchases();
     setBusy(false);
-    if (r.ok) setMessage(r.isPro ? 'Full Access restored. Welcome back.' : 'No earlier purchase found on this Google account.');
+    if (r.ok) setMessage(r.isPro ? 'Full Access restored. Welcome back.' : `No earlier purchase found on this ${STORE_ACCOUNT}.`);
     else setMessage(r.message ?? UNCONFIGURED_MESSAGE);
   };
 
@@ -81,7 +103,7 @@ export default function PaywallScreen() {
           </View>
         ) : (
           <View style={{ paddingHorizontal: spacing.md, paddingTop: 10, gap: 6 }}>
-            <Button label={busy ? 'Working…' : `Unlock for ${FULL_ACCESS_PRICE}`} onPress={buy} disabled={busy} />
+            <Button label={busy ? 'Working…' : `Unlock for ${price}`} onPress={buy} disabled={busy} />
             <Button label="Restore purchase" variant="ghost" onPress={restore} disabled={busy} />
           </View>
         )
@@ -104,12 +126,12 @@ export default function PaywallScreen() {
             <Card style={{ gap: 18 }}>
               <Perk title={`All ${total.toLocaleString()} questions`} body={`${testNames}, including every new question we add.`} />
               <Perk title="Timed mock exams" body="Real question counts, time limits and pass marks." />
-              <Perk title="Pay once" body={`${FULL_ACCESS_PRICE}, no subscription, no ads.`} />
+              <Perk title="Pay once" body={`${price}, one-time purchase. No subscription, no ads.`} />
             </Card>
             <Text style={{ fontFamily: fonts.ui, fontSize: 14, lineHeight: 21, color: theme.muted, textAlign: 'center' }}>
               Free: the first {FREE_QUESTIONS_PER_TEST} questions of every test.
             </Text>
-            {codeOpen ? (
+            {!REVIEW_CODE_ENABLED ? null : codeOpen ? (
               <View style={{ flexDirection: 'row', gap: 8 }}>
                 <TextInput
                   value={code}
@@ -147,6 +169,14 @@ export default function PaywallScreen() {
             <Text style={{ fontFamily: fonts.uiBold, fontSize: 15, lineHeight: 22, color: theme.onAccent }}>{message}</Text>
           </Card>
         ) : null}
+        <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 20, paddingBottom: spacing.sm }}>
+          <Pressable accessibilityRole="link" onPress={() => Linking.openURL(`${SITE}/terms/`)} hitSlop={10}>
+            <Text style={{ fontFamily: fonts.uiSemi, fontSize: 13, color: theme.muted, textDecorationLine: 'underline' }}>Terms of Use</Text>
+          </Pressable>
+          <Pressable accessibilityRole="link" onPress={() => Linking.openURL(`${SITE}/privacy/`)} hitSlop={10}>
+            <Text style={{ fontFamily: fonts.uiSemi, fontSize: 13, color: theme.muted, textDecorationLine: 'underline' }}>Privacy Policy</Text>
+          </Pressable>
+        </View>
       </View>
     </Screen>
   );

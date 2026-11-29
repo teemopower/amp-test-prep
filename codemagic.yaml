@@ -1,15 +1,17 @@
-# A&P Test Prep — FAA Mechanic — Codemagic builds (Android AAB only).
+# A&P Test Prep — FAA Mechanic — Codemagic builds (Android AAB + iOS IPA).
 #
 # Why Codemagic: the EAS free-plan build quota is exhausted until
 # Dec 1, 2026, and GitHub Actions is blocked account-wide on the
 # teemopower account (billing issue). Codemagic is the free backup:
 # 500 free Mac mini M2 minutes a month, no credit card required.
 #
-# ANDROID ONLY — there is deliberately NO iOS workflow. The user's
-# ScoreUp iOS app was rejected under App Store Guideline 4.3(a), so
-# this app has no iOS target, no ios config, and no iOS references.
-# Do not add an iOS workflow here.
-#
+# iOS: added Nov 28, 2026 at the owner's request (workflow ios-app-store
+# below). The app's code shares nothing with the earlier ScoreUp iOS app
+# (similarity checked file by file); the App Store build has NO review-code
+# entry (App Store purchases only). Uploading a build to App Store Connect
+# does NOT submit it for review; submission is done by a human with the
+# owner's go-ahead.
+
 # Manual trigger only — no `triggering` section means builds start only
 # from the Codemagic UI (Start new build) or API, never on push.
 # The AAB is downloaded and submitted to Google Play by a human with
@@ -17,6 +19,8 @@
 #
 # Workflow:
 #   android-production-aab — signed release AAB (versionCode 3).
+#   ios-app-store          — signed App Store IPA, uploaded to App Store
+#                            Connect (TestFlight). Build number = ios.buildNumber.
 #
 # Required Codemagic setup (UI, once — parent agent does this in the browser):
 #   1. Sign in to Codemagic (GitHub SSO as teemopower) and add the
@@ -43,6 +47,8 @@
 #
 # Version bumps: bump `versionCode` in app.json AND the "Verify generated
 # versionCode" step below together (they must match or the build fails).
+# iOS: bump expo.ios.buildNumber in app.json AND the "Verify iOS version"
+# step of ios-app-store together.
 
 workflows:
   android-production-aab:
@@ -146,3 +152,83 @@ workflows:
     artifacts:
       - android/app/build/outputs/bundle/release/app-release.aab
       - android/app/build/outputs/apk/release/app-release.apk
+
+  ios-app-store:
+    name: iOS App Store IPA (build 1)
+    max_build_duration: 90
+    instance_type: mac_mini_m2
+    integrations:
+      # Apple Developer Portal / App Store Connect API key, connected in
+      # Codemagic (Settings -> Integrations -> Developer Portal).
+      app_store_connect: Fold & Fly ASC API key
+    environment:
+      node: 24
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.adaptationapps.amprep
+      # EXPO_PUBLIC_REVENUECAT_IOS_KEY (RevenueCat Apple public SDK key)
+      # lives in the variable group "amp-test-prep".
+      groups:
+        - amp-test-prep
+      vars:
+        EXPO_NO_TELEMETRY: "1"
+    scripts:
+      - name: Install dependencies
+        script: |
+          npm ci
+
+      - name: Typecheck
+        script: |
+          npx tsc --noEmit
+
+      - name: Lint
+        script: |
+          npx expo lint
+
+      - name: Require the RevenueCat iOS key
+        # Without it the App Store build could not sell Full Access, and
+        # App Review would reject a paywall that can't complete a purchase.
+        script: |
+          if [ -z "$EXPO_PUBLIC_REVENUECAT_IOS_KEY" ]; then
+            echo "ERROR: EXPO_PUBLIC_REVENUECAT_IOS_KEY is not set in group amp-test-prep" >&2
+            exit 1
+          fi
+
+      - name: Generate native iOS project
+        script: |
+          npx expo prebuild --platform ios --non-interactive
+
+      - name: Verify iOS version, bundle ID and privacy manifest
+        script: |
+          PLIST=$(ls ios/*/Info.plist | head -1)
+          /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$PLIST" | grep -x "1"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$PLIST" | grep -x "1.0.0"
+          /usr/libexec/PlistBuddy -c "Print :ITSAppUsesNonExemptEncryption" "$PLIST" | grep -x "false"
+          grep -q 'PRODUCT_BUNDLE_IDENTIFIER = "com.adaptationapps.amprep"' ios/*.xcodeproj/project.pbxproj
+          grep -q 'TARGETED_DEVICE_FAMILY = "1"' ios/*.xcodeproj/project.pbxproj
+          ls ios/*/PrivacyInfo.xcprivacy
+
+      - name: Install pods
+        script: |
+          cd ios && pod install
+
+      - name: Apply signing profiles
+        script: |
+          xcode-project use-profiles
+
+      - name: Build IPA
+        script: |
+          xcode-project build-ipa \
+            --workspace "$(ls -d ios/*.xcworkspace | head -1)" \
+            --scheme "$(basename "$(ls -d ios/*.xcworkspace | head -1)" .xcworkspace)"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        # Upload only. Never submit to TestFlight beta review or App Review here.
+        submit_to_testflight: false
+        submit_to_app_store: false

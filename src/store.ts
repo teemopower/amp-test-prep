@@ -14,6 +14,7 @@
  * MOCK EXAM RESUME — an exam in progress is saved after every change, so it
  * survives the app closing. Its clock is wall-clock (endsAt), like the real test.
  */
+import { Platform } from 'react-native';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -74,7 +75,7 @@ interface AppState {
   examInProgress: ExamInProgress | null;
   /** Mirrors the RevenueCat entitlement (see payments.ts); RevenueCat stays the source of truth. */
   isPro: boolean;
-  /** Full Access unlocked with the review code (Play reviewers can't make purchases). */
+  /** Full Access unlocked with the review code (Android only: Play reviewers can't make purchases). */
   codeUnlocked: boolean;
 
   recordAnswer: (questionId: string, correct: boolean) => void;
@@ -179,8 +180,11 @@ export const useAppStore = create<AppState>()(
         if (exam) set({ examInProgress: { ...exam, ...patch } });
       },
       // A store refresh must not take away a code unlock.
-      setPro: (isPro) => set({ isPro: isPro || get().codeUnlocked }),
-      unlockWithCode: () => set({ codeUnlocked: true, isPro: true }),
+      setPro: (isPro) => set({ isPro: isPro || (Platform.OS === 'android' && get().codeUnlocked) }),
+      unlockWithCode: () => {
+        if (Platform.OS !== 'android') return; // App Store: purchases only
+        set({ codeUnlocked: true, isPro: true });
+      },
       resetProgress: () => set({ progress: {}, mistakes: {}, dailyLog: {}, lastSession: null }),
     }),
     {

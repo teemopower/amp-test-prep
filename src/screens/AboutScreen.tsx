@@ -11,7 +11,7 @@ import { SUPPORT_EMAIL } from '../components/QuestionView';
 import { fonts, spacing } from '../theme';
 import { Card, Eyebrow, IconButton, Row, Screen, useTheme } from '../components/ui';
 
-const SITE = 'https://teemopower.github.io/amp-test-prep';
+export const SITE = 'https://teemopower.github.io/amp-test-prep';
 
 const SOURCES = [
   { title: 'Aviation Maintenance Technician Handbook — General', code: 'FAA-H-8083-30B', url: 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amt_general_handbook' },

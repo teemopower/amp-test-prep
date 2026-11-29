@@ -1,5 +1,5 @@
 /**
- * A&P Test Prep — FAA Mechanic. Android-only Expo app (SDK 58).
+ * A&P Test Prep — FAA Mechanic. Expo app (SDK 58) for Android and iPhone.
  *
  * Startup: load fonts and any previously downloaded question bank, then show
  * the app. A check for new questions runs in the background (content only —

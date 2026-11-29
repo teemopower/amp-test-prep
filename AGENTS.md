@@ -1,6 +1,6 @@
 # A&P Test Prep — FAA Mechanic
 
-Android-only Expo / React Native test-prep app for the FAA Airframe &
+Expo / React Native test-prep app (Android + iPhone) for the FAA Airframe &
 Powerplant mechanic exams (General, Airframe, Powerplant).
 
 ## Stack
@@ -46,13 +46,25 @@ npx expo install --fix      # fix incompatible package versions
 
 Run lint and typecheck before declaring any task done.
 
-## Android-only — deliberately no iOS
+## Platforms: Android and iOS (iPhone only)
 
-The user's ScoreUp iOS app was rejected under App Store Guideline 4.3(a)
-(Apple flagged a similar binary/metadata/concept to other developers'
-apps). This app therefore has **no iOS target**: no `ios` config in
-`app.json`, no iOS workflow in `codemagic.yaml`, no iOS references in
-code, and no iOS RevenueCat key. Do not add any of these.
+iOS was added on Nov 28, 2026 at the owner's request. Notes:
+
+- The user's earlier ScoreUp (SAT prep) iOS app was rejected under App Store
+  Guideline 4.3(a). This app's code was compared file by file against
+  ScoreUp and the owner's other apps (max 0.33 similarity, excluding Expo's
+  stock index.ts / eslint.config.js). Never copy code from other apps in.
+- iPhone only (`ios.supportsTablet: false`).
+- The review code (TORQUE-26) is Android only: `REVIEW_CODE_ENABLED` in
+  `src/payments.ts` is false on iOS, the paywall hides the code field, and
+  `setPro` ignores `codeUnlocked` on iOS. App Store rule 3.1.1: paid
+  content unlocks only through In-App Purchase.
+- The paywall shows the store's localized price (`fullAccessPrice()`),
+  Restore, and Terms / Privacy links.
+- RevenueCat keys: `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY` and
+  `EXPO_PUBLIC_REVENUECAT_IOS_KEY` (Codemagic group `amp-test-prep`).
+- Build: Codemagic workflow `ios-app-store` (uploads to App Store Connect,
+  never submits for review).
 
 ## Content schema (the contract content agents follow)
 

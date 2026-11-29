@@ -1,34 +1,31 @@
 /**
- * Payments — RevenueCat placeholder (react-native-purchases v11).
+ * Payments — RevenueCat (react-native-purchases v11), Android and iOS.
  *
- * Pattern mirrors Boba Buddies mobile (src/payments/revenuecat.ts):
- * configure once with the platform public key, listen for CustomerInfo
- * updates, derive entitlement state from RevenueCat — never persist
- * ownership locally.
+ * Configure once with the platform's public SDK key, listen for
+ * CustomerInfo updates, and derive entitlement state from RevenueCat —
+ * ownership is never stored locally (except the Android-only review code,
+ * see isReviewCode).
  *
- * UNCONFIGURED STATE: no RevenueCat project, no Play product, and no
- * public key exist yet. The Play product (amp_full_access, $4.99
- * one-time) and the RevenueCat dashboard wiring happen later with the
- * user. Until then every function here reports "payments unconfigured"
- * as a value instead of crashing or throwing, and the app runs fully
- * in its free tier (first 50 questions per test). Nothing in this
- * module ever throws to the UI, and Purchases.configure is never called
- * without a real key — the app must never crash when unconfigured.
- *
- * The public key comes from EXPO_PUBLIC_REVENUECAT_ANDROID_KEY
- * (Codemagic env group "amp-test-prep"). There is deliberately NO iOS
- * key — this app is Android-only.
+ * Keys come from Codemagic env group "amp-test-prep":
+ *   EXPO_PUBLIC_REVENUECAT_ANDROID_KEY (Google Play)
+ *   EXPO_PUBLIC_REVENUECAT_IOS_KEY     (App Store)
+ * With no key for the platform every function here reports "unconfigured"
+ * as a value; nothing throws to the UI and the app runs in its free tier
+ * (first 50 questions per test).
  */
 import { Platform } from 'react-native';
 import Purchases, { type CustomerInfo } from 'react-native-purchases';
 import { useAppStore } from './store';
 
-/** Google Play product ID for the one-time full-access unlock. */
+/** Store product ID (Google Play and App Store) for the one-time full-access unlock. */
 export const PRODUCT_ID = 'amp_full_access';
 /** RevenueCat entitlement ID for full access. */
 export const ENTITLEMENT_ID = 'full_access';
-/** Display price of the one-time unlock (store price wins once live). */
+/** Fallback price label, used only until the store's localized price has loaded. */
 export const FULL_ACCESS_PRICE = '$4.99';
+
+/** Name of the store account purchases belong to, for restore messages. */
+export const STORE_ACCOUNT = Platform.OS === 'ios' ? 'Apple Account' : 'Google account';
 
 export type PaymentsStatus = 'initializing' | 'ready' | 'unconfigured' | 'error';
 
@@ -52,14 +49,23 @@ function fnv1a(text: string): number {
   return h >>> 0;
 }
 
-/** True when `input` is the Play review code. Spaces, dashes and case are ignored. */
+/**
+ * Google Play reviewers can't make purchases, so Android accepts a review
+ * code. The App Store does not allow unlocking paid content outside In-App
+ * Purchase, so on iOS there is no code entry and this is always false
+ * (Apple's reviewers test the purchase in the sandbox).
+ */
+export const REVIEW_CODE_ENABLED = Platform.OS === 'android';
+
+/** True when `input` is the Play review code (Android only). Spaces, dashes and case are ignored. */
 export function isReviewCode(input: string): boolean {
+  if (!REVIEW_CODE_ENABLED) return false;
   const normalized = input.toUpperCase().replace(/[^A-Z0-9]/g, '');
   return normalized.length > 0 && fnv1a(normalized) === REVIEW_CODE_HASH;
 }
 
 export const UNCONFIGURED_MESSAGE =
-  'Payments are not set up yet — the RevenueCat project and the Play product still need to be created.';
+  "Purchases aren't available right now. Please try again later.";
 
 let sdkConfigured = false;
 let configurePromise: Promise<{ ok: boolean; message?: string }> | null = null;
@@ -68,7 +74,10 @@ function currentPublicKey(): string | null {
   if (Platform.OS === 'android') {
     return process.env.EXPO_PUBLIC_REVENUECAT_ANDROID_KEY?.trim() || null;
   }
-  // Web / other platforms have no store billing. (No iOS target.)
+  if (Platform.OS === 'ios') {
+    return process.env.EXPO_PUBLIC_REVENUECAT_IOS_KEY?.trim() || null;
+  }
+  // Web has no store billing.
   return null;
 }
 
@@ -145,8 +154,7 @@ export async function configurePayments(): Promise<{ ok: boolean; message?: stri
 /**
  * Buy the one-time full-access unlock. Returns a value for every
  * outcome — cancelled, unconfigured, error — and never throws.
- * Until the Play product exists, getProducts returns nothing and this
- * reports the product as unavailable.
+ * If the store has no such product, this reports it as unavailable.
  */
 export async function purchaseFullAccess(): Promise<PurchaseResult> {
   if (!sdkConfigured) {
@@ -212,5 +220,30 @@ export async function refreshEntitlement(): Promise<void> {
     applyCustomerInfo(info);
   } catch (error) {
     console.warn('[payments] refresh failed:', errorMessage(error));
+  }
+}
+
+let cachedPrice: string | null = null;
+
+/**
+ * The store's localized price for Full Access (e.g. "$4.99", "4,99 €"),
+ * or null when it can't be loaded. Never throws.
+ */
+export async function fullAccessPrice(): Promise<string | null> {
+  if (cachedPrice) return cachedPrice;
+  if (!sdkConfigured) {
+    const result = await configurePayments();
+    if (!result.ok) return null;
+  }
+  try {
+    const products = await Purchases.getProducts(
+      [PRODUCT_ID],
+      Purchases.PRODUCT_CATEGORY.NON_SUBSCRIPTION,
+    );
+    cachedPrice = products[0]?.priceString ?? null;
+    return cachedPrice;
+  } catch (error) {
+    console.warn('[payments] price lookup failed:', errorMessage(error));
+    return null;
   }
 }

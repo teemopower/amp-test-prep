@@ -9,7 +9,7 @@ import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { questionsForTest, useContent } from '../content/loader';
 import { checkForContentUpdate } from '../content/remote';
-import { restorePurchases, UNCONFIGURED_MESSAGE } from '../payments';
+import { restorePurchases, STORE_ACCOUNT, UNCONFIGURED_MESSAGE } from '../payments';
 import {
   accuracyForQuestions,
   DAILY_GOAL_CHOICES,
@@ -82,7 +82,7 @@ export default function ProgressScreen() {
 
   const restore = async () => {
     const r = await restorePurchases();
-    if (r.ok) Alert.alert(r.isPro ? 'Full Access restored' : 'No purchase found', r.isPro ? 'Every question is unlocked.' : 'There is no earlier purchase on this Google account.');
+    if (r.ok) Alert.alert(r.isPro ? 'Full Access restored' : 'No purchase found', r.isPro ? 'Every question is unlocked.' : `There is no earlier purchase on this ${STORE_ACCOUNT}.`);
     else Alert.alert('Could not restore', r.message ?? UNCONFIGURED_MESSAGE);
   };
 
